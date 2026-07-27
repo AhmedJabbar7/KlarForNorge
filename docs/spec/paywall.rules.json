@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0",
+  "app": "KlarForNorge",
+  "description": "Freemium gating rules and paywall configuration. Defines what's free vs paid and when to intercept users.",
+  "lastUpdated": "2025-10-24",
+  "freemium": {
+    "free": {
+      "description": "Features available to all authenticated users (free tier)",
+      "features": [
+        "Account creation and profile management",
+        "Email verification",
+        "Language toggle (NO/EN)",
+        "Exam selector",
+        "1 diagnostic quiz per exam",
+        "View diagnostic results",
+        "1 demo mock exam (15 questions)",
+        "Access to dashboard",
+        "View mocks hub (list only)",
+        "Billing settings page"
+      ],
+      "routes": [
+        "/app",
+        "/app/exams",
+        "/app/diagnostic/start",
+        "/app/diagnostic/:sessionId/results",
+        "/app/mocks",
+        "/app/mocks/demo",
+        "/app/settings/profile",
+        "/app/settings/billing",
+        "/app/billing/portal"
+      ],
+      "limits": {
+        "mockExams": 1,
+        "mockQuestions": 15,
+        "diagnosticQuizzes": 1,
+        "studyPlanAccess": false,
+        "questionBankAccess": false,
+        "explanationsAccess": false,
+        "fullMocksAccess": false,
+        "progressTrackingAccess": false,
+        "bookmarksAccess": false
+      }
+    },
+    "paid": {
+      "description": "Features available to paying subscribers",
+      "features": [
+        "All free features",
+        "Full question bank (400-600 questions)",
+        "All mock exams (3 per exam type = 6 total)",
+        "Unlimited mock attempts",
+        "Detailed explanations with sources",
+        "Personalized study plan",
+        "Progress tracking and analytics",
+        "Readiness score",
+        "Bookmarks and favorites",
+        "Timed and review modes for mocks"
+      ],
+      "routes": [
+        "/app/study-plan",
+        "/app/study-plan/units/:unitId",
+        "/app/questions",
+        "/app/questions/search",
+        "/app/questions/:questionId",
+        "/app/explanations/:questionId",
+        "/app/mocks/:examSlug",
+        "/app/mocks/:examSlug/:mockId/start",
+        "/app/mocks/:examSlug/:sessionId/review",
+        "/app/bookmarks",
+        "/app/progress",
+        "/app/readiness"
+      ],
+      "subscriptionTiers": [
+        {
+          "id": "monthly",
+          "name": "Monthly",
+          "price": 199,
+          "currency": "NOK",
+          "interval": "month",
+          "stripeProductId": "TBD",
+          "stripePriceId": "TBD"
+        },
+        {
+          "id": "3-month",
+          "name": "3-Month Bundle",
+          "price": 549,
+          "currency": "NOK",
+          "interval": "3-months",
+          "savings": "8%",
+          "stripeProductId": "TBD",
+          "stripePriceId": "TBD"
+        }
+      ]
+    }
+  },
+  "paywall": {
+    "triggerRoutes": [
+      {
+        "route": "/app/study-plan",
+        "message": "Unlock your personalized study plan",
+        "context": "study-plan"
+      },
+      {
+        "route": "/app/questions",
+        "message": "Access the full question bank",
+        "context": "question-bank"
+      },
+      {
+        "route": "/app/questions/:questionId",
+        "message": "View detailed explanations",
+        "context": "explanation"
+      },
+      {
+        "route": "/app/explanations/:questionId",
+        "message": "View detailed explanations with sources",
+        "context": "explanation"
+      },
+      {
+        "route": "/app/mocks/:examSlug",
+        "message": "Access all mock exams",
+        "context": "mock-exams"
+      },
+      {
+        "route": "/app/mocks/:examSlug/:mockId/start",
+        "message": "Take full mock exams",
+        "context": "mock-exam"
+      },
+      {
+        "route": "/app/bookmarks",
+        "message": "Save and review bookmarked questions",
+        "context": "bookmarks"
+      },
+      {
+        "route": "/app/progress",
+        "message": "Track your progress",
+        "context": "progress"
+      },
+      {
+        "route": "/app/readiness",
+        "message": "Check your exam readiness",
+        "context": "readiness"
+      }
+    ],
+    "redirectTo": "/paywall",
+    "queryParams": {
+      "from": "Route user was trying to access",
+      "exam": "Exam type (if applicable)",
+      "context": "Feature context for messaging"
+    },
+    "behavior": {
+      "showPreview": true,
+      "previewDescription": "Show blurred/limited preview of locked content before redirecting",
+      "allowBackNavigation": true,
+      "rememberIntendedDestination": true,
+      "redirectAfterPurchase": true
+    }
+  },
+  "middleware": {
+    "description": "Server-side middleware rules for route protection",
+    "rules": [
+      {
+        "pattern": "/app/study-plan*",
+        "requiresAuth": true,
+        "requiresSubscription": true,
+        "redirectTo": "/paywall?from=study-plan"
+      },
+      {
+        "pattern": "/app/questions*",
+        "requiresAuth": true,
+        "requiresSubscription": true,
+        "redirectTo": "/paywall?from=questions"
+      },
+      {
+        "pattern": "/app/explanations*",
+        "requiresAuth": true,
+        "requiresSubscription": true,
+        "redirectTo": "/paywall?from=explanations"
+      },
+      {
+        "pattern": "/app/mocks/:examSlug",
+        "requiresAuth": true,
+        "requiresSubscription": true,
+        "excludePaths": ["/app/mocks/demo"],
+        "redirectTo": "/paywall?from=mocks&exam={examSlug}"
+      },
+      {
+        "pattern": "/app/bookmarks",
+        "requiresAuth": true,
+        "requiresSubscription": true,
+        "redirectTo": "/paywall?from=bookmarks"
+      },
+      {
+        "pattern": "/app/progress",
+        "requiresAuth": true,
+        "requiresSubscription": true,
+        "redirectTo": "/paywall?from=progress"
+      },
+      {
+        "pattern": "/app/readiness",
+        "requiresAuth": true,
+        "requiresSubscription": true,
+        "redirectTo": "/paywall?from=readiness"
+      },
+      {
+        "pattern": "/admin*",
+        "requiresAuth": true,
+        "requiresRole": "admin",
+        "redirectTo": "/app"
+      }
+    ]
+  },
+  "upsellTriggers": {
+    "description": "In-app prompts to encourage upgrades",
+    "triggers": [
+      {
+        "id": "demo-mock-complete",
+        "event": "finish_mock",
+        "condition": "mockId === 'demo'",
+        "message": "Great job! Upgrade to access 6 full mock exams and track your progress.",
+        "cta": "Upgrade Now",
+        "timing": "immediately"
+      },
+      {
+        "id": "diagnostic-complete",
+        "event": "finish_diagnostic",
+        "message": "Your personalized study plan is ready! Upgrade to unlock it.",
+        "cta": "See My Study Plan",
+        "timing": "immediately"
+      },
+      {
+        "id": "third-session",
+        "event": "page_view",
+        "condition": "sessionCount >= 3 && subscriptionStatus === 'free'",
+        "message": "You're making progress! Unlock all features to maximize your exam prep.",
+        "cta": "View Plans",
+        "timing": "after 30 seconds"
+      },
+      {
+        "id": "explanation-preview",
+        "event": "view_explanation_preview",
+        "message": "Get detailed explanations with sources for every question.",
+        "cta": "Unlock Explanations",
+        "timing": "immediately"
+      }
+    ]
+  },
+  "refundPolicy": {
+    "description": "Refund and cancellation policy per Norwegian consumer law",
+    "rules": [
+      "14-day right of withdrawal for digital services (if not substantially used)",
+      "Cancellation takes effect at end of current billing period",
+      "No refunds for partially used periods",
+      "Refund requests processed within 14 days"
+    ],
+    "cancellationFlow": "User cancels via Stripe Customer Portal → subscription remains active until period end → status changes to 'cancelled' → access removed at expiry"
+  }
+}
+

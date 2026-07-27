@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "title": "KlarForNorge — Øv til statsborgerprøven og samfunnskunnskapsprøven",
+    "description": "Øv med eksamenslignende spørsmål, mock-prøver og tydelige forklaringer. Gratis demo — på norsk og engelsk."
+  },
+  "nav": {
+    "brand": "KlarForNorge",
+    "examGuides": "Prøveguider",
+    "sampleQuestions": "Eksempelspørsmål",
+    "pricing": "Priser",
+    "cta": "Prøv gratis",
+    "langNo": "NO",
+    "langEn": "EN"
+  },
+  "hero": {
+    "headline": "Klar for Norge?",
+    "subhead": "Øv til statsborgerprøven og samfunnskunnskapsprøven med spørsmål som ligner på den ekte prøven — på norsk og engelsk.",
+    "cta": "Prøv en gratis prøve",
+    "trust": "Gratis · Ingen kort · Norsk & engelsk"
+  },
+  "quiz": {
+    "eyebrow": "Prøv deg selv",
+    "title": "Ta en gratis mini-prøve",
+    "subtitle": "Svar på {count} spørsmål og se om du er klar. Du får umiddelbar tilbakemelding.",
+    "questionOf": "Spørsmål {current} av {total}",
+    "check": "Sjekk svar",
+    "next": "Neste spørsmål",
+    "seeResults": "Se resultat",
+    "correct": "Riktig!",
+    "wrong": "Ikke denne gangen",
+    "explanation": "Forklaring",
+    "scoreTitle": "Du klarte {score} av {total}!",
+    "scoreGood": "Sterk start! Fortsett å øve for å bli klar til prøvedagen.",
+    "scoreOk": "Bra jobbet. Litt mer øving, så er du klar.",
+    "scoreLow": "Ingen stress — det er derfor vi øver. La oss bygge opp kunnskapen din.",
+    "ctaSignup": "Lås opp hele 15-spørsmål demo",
+    "retry": "Prøv igjen"
+  },
+  "features": {
+    "title": "Alt du trenger for å bestå",
+    "subtitle": "Enkelt, tydelig og laget for dem som skal ta prøven.",
+    "items": [
+      {
+        "title": "Ekte eksamensspørsmål",
+        "body": "Hundrevis av spørsmål tilpasset samfunnskunnskap og statsborgerprøven — med kilder."
+      },
+      {
+        "title": "Tydelige forklaringer",
+        "body": "Forstå hvert svar. Korte forklaringer på enkelt språk, på norsk og engelsk."
+      },
+      {
+        "title": "Følg fremgangen din",
+        "body": "Se hvor klar du er, finn svake temaer, og øv mer der det trengs."
+      }
+    ]
+  },
+  "exams": {
+    "title": "To prøver. Én app.",
+    "subtitle": "Rask oversikt over det du trenger å vite.",
+    "social": {
+      "name": "Samfunnskunnskapsprøven",
+      "facts": [
+        "38 spørsmål",
+        "Minst 26 riktige for å bestå",
+        "60 minutter",
+        "Flere språk, inkludert engelsk"
+      ]
+    },
+    "citizenship": {
+      "name": "Statsborgerprøven",
+      "facts": [
+        "36 spørsmål",
+        "Minst 24 riktige for å bestå",
+        "60 minutter",
+        "På bokmål eller nynorsk"
+      ]
+    }
+  },
+  "how": {
+    "title": "Slik fungerer det",
+    "steps": [
+      {
+        "title": "Start gratis",
+        "body": "Ta mini-prøven — ingen kort, ingen forpliktelse."
+      },
+      {
+        "title": "Se hva du kan",
+        "body": "Få umiddelbar tilbakemelding og korte forklaringer."
+      },
+      {
+        "title": "Øv mer",
+        "body": "Mock-prøver, spørsmål og studieplan når du er klar."
+      },
+      {
+        "title": "Bestå prøven",
+        "body": "Gå til prøvedagen med mer selvtillit."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Klar til å starte?",
+    "subtitle": "Ta den gratis mini-prøven nå — det tar bare noen minutter.",
+    "cta": "Prøv en gratis prøve"
+  },
+  "footer": {
+    "privacy": "Personvern",
+    "terms": "Vilkår",
+    "contact": "Kontakt",
+    "faq": "FAQ",
+    "rights": "© {year} KlarForNorge. Alle rettigheter reservert."
+  },
+  "signup": {
+    "title": "Kommer snart",
+    "body": "Full demo med 15 spørsmål er på vei. Takk for interessen!",
+    "back": "Tilbake til forsiden"
+  },
+  "questions": [
+    {
+      "prompt": "Hvor mange spørsmål er det på samfunnskunnskapsprøven?",
+      "options": ["28", "38", "48", "58"],
+      "correctIndex": 1,
+      "explanation": "Samfunnskunnskapsprøven har 38 spørsmål. Du må ha minst 26 riktige for å bestå, og du har 60 minutter."
+    },
+    {
+      "prompt": "Når er Norges nasjonaldag?",
+      "options": ["1. mai", "17. mai", "7. juni", "25. desember"],
+      "correctIndex": 1,
+      "explanation": "17. mai er Norges nasjonaldag. Den markerer grunnloven fra 1814 og feires ofte som barnas dag."
+    },
+    {
+      "prompt": "Hvem har stemmerett ved stortingsvalg i Norge?",
+      "options": [
+        "Alle som bor i Norge",
+        "Norske statsborgere som er 18 år eller eldre",
+        "Bare de som eier bolig",
+        "Bare de som betaler skatt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ved stortingsvalg kan norske statsborgere som er 18 år eller eldre stemme."
+    },
+    {
+      "prompt": "Hva er Stortinget?",
+      "options": [
+        "Norges høyeste domstol",
+        "Norges nasjonalforsamling",
+        "Regjeringens kontor",
+        "Kongens råd"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stortinget er Norges nasjonalforsamling. Der vedtas lover og statsbudsjettet."
+    }
+  ]
+}

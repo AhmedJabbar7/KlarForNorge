@@ -1,0 +1,633 @@
+{
+  "schemaVersion": "1.0",
+  "app": "KlarForNorge",
+  "description": "Database schema and content models for KlarForNorge MVP. Defines structure for questions, lessons, mocks, users, and sessions.",
+  "lastUpdated": "2025-10-24",
+  "models": [
+    {
+      "name": "User",
+      "table": "users",
+      "description": "User accounts and profiles",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique user identifier"
+        },
+        "email": {
+          "type": "string",
+          "unique": true,
+          "required": true,
+          "description": "User email address"
+        },
+        "passwordHash": {
+          "type": "string",
+          "required": false,
+          "description": "Hashed password (null if magic link only)"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "description": "User display name"
+        },
+        "locale": {
+          "type": "enum",
+          "values": ["no", "en"],
+          "default": "no",
+          "description": "Preferred UI language"
+        },
+        "role": {
+          "type": "enum",
+          "values": ["user", "admin"],
+          "default": "user",
+          "description": "User role for access control"
+        },
+        "subscriptionStatus": {
+          "type": "enum",
+          "values": ["free", "active", "cancelled", "expired"],
+          "default": "free",
+          "description": "Current subscription status"
+        },
+        "subscriptionTier": {
+          "type": "enum",
+          "values": ["free", "monthly", "3-month"],
+          "default": "free",
+          "description": "Subscription plan tier"
+        },
+        "stripeCustomerId": {
+          "type": "string",
+          "unique": true,
+          "required": false,
+          "description": "Stripe customer ID"
+        },
+        "stripeSubscriptionId": {
+          "type": "string",
+          "required": false,
+          "description": "Stripe subscription ID"
+        },
+        "subscriptionStartDate": {
+          "type": "datetime",
+          "required": false,
+          "description": "When subscription started"
+        },
+        "subscriptionEndDate": {
+          "type": "datetime",
+          "required": false,
+          "description": "When subscription ends/ended"
+        },
+        "emailVerified": {
+          "type": "boolean",
+          "default": false,
+          "description": "Email verification status"
+        },
+        "createdAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Account creation timestamp"
+        },
+        "updatedAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Last update timestamp"
+        },
+        "lastLoginAt": {
+          "type": "datetime",
+          "required": false,
+          "description": "Last login timestamp"
+        }
+      },
+      "indexes": [
+        "email",
+        "stripeCustomerId",
+        "subscriptionStatus"
+      ]
+    },
+    {
+      "name": "Question",
+      "table": "questions",
+      "description": "Practice questions for both exams",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique question identifier"
+        },
+        "exam": {
+          "type": "enum",
+          "values": ["social-studies", "citizenship"],
+          "required": true,
+          "description": "Which exam this question belongs to"
+        },
+        "locale": {
+          "type": "enum",
+          "values": ["no", "en"],
+          "required": true,
+          "description": "Language of the question"
+        },
+        "stem": {
+          "type": "text",
+          "required": true,
+          "description": "Question text (supports markdown/rich text)"
+        },
+        "options": {
+          "type": "json",
+          "required": true,
+          "description": "Array of answer options [{text: string, id: string}]"
+        },
+        "correctAnswerId": {
+          "type": "string",
+          "required": true,
+          "description": "ID of the correct option"
+        },
+        "explanation": {
+          "type": "text",
+          "required": true,
+          "description": "Explanation of correct answer (supports markdown)"
+        },
+        "sources": {
+          "type": "json",
+          "required": false,
+          "description": "Array of citation sources [{title: string, url: string, locale: string}]"
+        },
+        "tags": {
+          "type": "array",
+          "items": "string",
+          "required": false,
+          "description": "Topic tags for categorization"
+        },
+        "difficulty": {
+          "type": "enum",
+          "values": ["easy", "medium", "hard"],
+          "required": true,
+          "description": "Question difficulty level"
+        },
+        "syllabusCategory": {
+          "type": "string",
+          "required": false,
+          "description": "Official exam syllabus category"
+        },
+        "status": {
+          "type": "enum",
+          "values": ["draft", "review", "published", "retired"],
+          "default": "draft",
+          "description": "Publication status"
+        },
+        "createdBy": {
+          "type": "uuid",
+          "foreignKey": "users.id",
+          "required": true,
+          "description": "User who created the question"
+        },
+        "reviewedBy": {
+          "type": "uuid",
+          "foreignKey": "users.id",
+          "required": false,
+          "description": "User who reviewed the question"
+        },
+        "createdAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Creation timestamp"
+        },
+        "updatedAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Last update timestamp"
+        },
+        "publishedAt": {
+          "type": "datetime",
+          "required": false,
+          "description": "Publication timestamp"
+        }
+      },
+      "indexes": [
+        "exam",
+        "locale",
+        "status",
+        "difficulty",
+        ["exam", "locale", "status"]
+      ]
+    },
+    {
+      "name": "Lesson",
+      "table": "lessons",
+      "description": "Micro-lessons and study content",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique lesson identifier"
+        },
+        "exam": {
+          "type": "enum",
+          "values": ["social-studies", "citizenship"],
+          "required": true,
+          "description": "Which exam this lesson belongs to"
+        },
+        "locale": {
+          "type": "enum",
+          "values": ["no", "en"],
+          "required": true,
+          "description": "Language of the lesson"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": "Lesson title"
+        },
+        "slug": {
+          "type": "string",
+          "unique": true,
+          "required": true,
+          "description": "URL-friendly slug"
+        },
+        "body": {
+          "type": "text",
+          "required": true,
+          "description": "Lesson content (supports markdown/rich text)"
+        },
+        "summary": {
+          "type": "text",
+          "required": false,
+          "description": "Brief lesson summary"
+        },
+        "tags": {
+          "type": "array",
+          "items": "string",
+          "required": false,
+          "description": "Topic tags"
+        },
+        "syllabusCategory": {
+          "type": "string",
+          "required": false,
+          "description": "Official exam syllabus category"
+        },
+        "relatedQuestionIds": {
+          "type": "array",
+          "items": "uuid",
+          "required": false,
+          "description": "Related practice questions"
+        },
+        "status": {
+          "type": "enum",
+          "values": ["draft", "published"],
+          "default": "draft",
+          "description": "Publication status"
+        },
+        "createdBy": {
+          "type": "uuid",
+          "foreignKey": "users.id",
+          "required": true,
+          "description": "User who created the lesson"
+        },
+        "createdAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Creation timestamp"
+        },
+        "updatedAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Last update timestamp"
+        }
+      },
+      "indexes": [
+        "exam",
+        "locale",
+        "slug",
+        "status"
+      ]
+    },
+    {
+      "name": "MockExam",
+      "table": "mock_exams",
+      "description": "Mock exam structures (3 per exam type)",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique mock exam identifier"
+        },
+        "exam": {
+          "type": "enum",
+          "values": ["social-studies", "citizenship"],
+          "required": true,
+          "description": "Which exam this mock belongs to"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": "Mock exam title (e.g., 'Mock 1', 'Mock 2')"
+        },
+        "slug": {
+          "type": "string",
+          "unique": true,
+          "required": true,
+          "description": "URL-friendly slug"
+        },
+        "questionIds": {
+          "type": "array",
+          "items": "uuid",
+          "required": true,
+          "description": "Ordered array of question IDs"
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "required": true,
+          "description": "Time limit in minutes"
+        },
+        "passingScore": {
+          "type": "integer",
+          "required": true,
+          "description": "Minimum score to pass (percentage)"
+        },
+        "isDemo": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether this is the free demo mock"
+        },
+        "status": {
+          "type": "enum",
+          "values": ["draft", "published"],
+          "default": "draft",
+          "description": "Publication status"
+        },
+        "createdAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Creation timestamp"
+        },
+        "updatedAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Last update timestamp"
+        }
+      },
+      "indexes": [
+        "exam",
+        "slug",
+        "isDemo"
+      ]
+    },
+    {
+      "name": "MockSession",
+      "table": "mock_sessions",
+      "description": "User attempts at mock exams",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique session identifier"
+        },
+        "userId": {
+          "type": "uuid",
+          "foreignKey": "users.id",
+          "required": true,
+          "description": "User taking the mock"
+        },
+        "mockExamId": {
+          "type": "uuid",
+          "foreignKey": "mock_exams.id",
+          "required": true,
+          "description": "Mock exam being taken"
+        },
+        "answers": {
+          "type": "json",
+          "required": true,
+          "description": "User answers {questionId: answerId}"
+        },
+        "score": {
+          "type": "integer",
+          "required": false,
+          "description": "Score (percentage)"
+        },
+        "correctCount": {
+          "type": "integer",
+          "required": false,
+          "description": "Number of correct answers"
+        },
+        "totalQuestions": {
+          "type": "integer",
+          "required": true,
+          "description": "Total number of questions"
+        },
+        "status": {
+          "type": "enum",
+          "values": ["in-progress", "completed", "abandoned"],
+          "default": "in-progress",
+          "description": "Session status"
+        },
+        "startedAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "When session started"
+        },
+        "completedAt": {
+          "type": "datetime",
+          "required": false,
+          "description": "When session completed"
+        },
+        "timeSpentSeconds": {
+          "type": "integer",
+          "required": false,
+          "description": "Total time spent in seconds"
+        }
+      },
+      "indexes": [
+        "userId",
+        "mockExamId",
+        ["userId", "status"]
+      ]
+    },
+    {
+      "name": "DiagnosticSession",
+      "table": "diagnostic_sessions",
+      "description": "User diagnostic quiz sessions",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique session identifier"
+        },
+        "userId": {
+          "type": "uuid",
+          "foreignKey": "users.id",
+          "required": true,
+          "description": "User taking diagnostic"
+        },
+        "exam": {
+          "type": "enum",
+          "values": ["social-studies", "citizenship"],
+          "required": true,
+          "description": "Which exam diagnostic is for"
+        },
+        "answers": {
+          "type": "json",
+          "required": true,
+          "description": "User answers {questionId: answerId}"
+        },
+        "results": {
+          "type": "json",
+          "required": false,
+          "description": "Analysis results {weakAreas: [], strongAreas: [], recommendedPlan: {}}"
+        },
+        "completedAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "When diagnostic completed"
+        }
+      },
+      "indexes": [
+        "userId",
+        "exam"
+      ]
+    },
+    {
+      "name": "UserProgress",
+      "table": "user_progress",
+      "description": "Track user progress through study plan",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique progress record identifier"
+        },
+        "userId": {
+          "type": "uuid",
+          "foreignKey": "users.id",
+          "required": true,
+          "description": "User"
+        },
+        "exam": {
+          "type": "enum",
+          "values": ["social-studies", "citizenship"],
+          "required": true,
+          "description": "Which exam"
+        },
+        "completedLessonIds": {
+          "type": "array",
+          "items": "uuid",
+          "default": "[]",
+          "description": "Lessons completed"
+        },
+        "completedQuestionIds": {
+          "type": "array",
+          "items": "uuid",
+          "default": "[]",
+          "description": "Questions answered"
+        },
+        "correctQuestionIds": {
+          "type": "array",
+          "items": "uuid",
+          "default": "[]",
+          "description": "Questions answered correctly"
+        },
+        "bookmarkedQuestionIds": {
+          "type": "array",
+          "items": "uuid",
+          "default": "[]",
+          "description": "Bookmarked questions"
+        },
+        "readinessScore": {
+          "type": "integer",
+          "default": 0,
+          "description": "Calculated readiness score (0-100)"
+        },
+        "lastActivityAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Last activity timestamp"
+        },
+        "updatedAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Last update timestamp"
+        }
+      },
+      "indexes": [
+        "userId",
+        ["userId", "exam"]
+      ],
+      "unique": [
+        ["userId", "exam"]
+      ]
+    },
+    {
+      "name": "AnalyticsEvent",
+      "table": "analytics_events",
+      "description": "User behavior and analytics events",
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primaryKey": true,
+          "description": "Unique event identifier"
+        },
+        "userId": {
+          "type": "uuid",
+          "foreignKey": "users.id",
+          "required": false,
+          "description": "User (null for anonymous)"
+        },
+        "eventName": {
+          "type": "string",
+          "required": true,
+          "description": "Event name (e.g., 'page_view', 'start_mock')"
+        },
+        "eventData": {
+          "type": "json",
+          "required": false,
+          "description": "Additional event metadata"
+        },
+        "sessionId": {
+          "type": "string",
+          "required": false,
+          "description": "Browser session ID"
+        },
+        "createdAt": {
+          "type": "datetime",
+          "default": "now()",
+          "description": "Event timestamp"
+        }
+      },
+      "indexes": [
+        "userId",
+        "eventName",
+        "createdAt",
+        ["eventName", "createdAt"]
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "mock_sessions.userId",
+      "to": "users.id",
+      "type": "many-to-one"
+    },
+    {
+      "from": "mock_sessions.mockExamId",
+      "to": "mock_exams.id",
+      "type": "many-to-one"
+    },
+    {
+      "from": "diagnostic_sessions.userId",
+      "to": "users.id",
+      "type": "many-to-one"
+    },
+    {
+      "from": "user_progress.userId",
+      "to": "users.id",
+      "type": "one-to-one per exam"
+    },
+    {
+      "from": "questions.createdBy",
+      "to": "users.id",
+      "type": "many-to-one"
+    },
+    {
+      "from": "lessons.createdBy",
+      "to": "users.id",
+      "type": "many-to-one"
+    }
+  ]
+}
+

@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+:root {
+  /* Norwegian flag–inspired palette */
+  --snow: hsl(0 0% 98%);
+  --snow-deep: hsl(210 20% 96%);
+  --ink: hsl(223 40% 12%);
+  --ink-muted: hsl(223 15% 42%);
+  --blue: hsl(223 82% 34%);
+  --blue-dark: hsl(223 82% 26%);
+  --blue-soft: hsl(223 70% 94%);
+  --red: hsl(347 90% 55%);
+  --red-dark: hsl(347 90% 45%);
+  --red-soft: hsl(347 80% 95%);
+  --green: hsl(145 60% 38%);
+  --green-soft: hsl(145 50% 93%);
+  --border: hsl(223 20% 88%);
+  --shadow-btn: 0 4px 0;
+  --radius-card: 1.25rem;
+  --radius-btn: 1rem;
+}
+
+@theme inline {
+  --color-snow: var(--snow);
+  --color-snow-deep: var(--snow-deep);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-blue: var(--blue);
+  --color-blue-dark: var(--blue-dark);
+  --color-blue-soft: var(--blue-soft);
+  --color-red: var(--red);
+  --color-red-dark: var(--red-dark);
+  --color-red-soft: var(--red-soft);
+  --color-green: var(--green);
+  --color-green-soft: var(--green-soft);
+  --color-border: var(--border);
+  --font-sans: var(--font-nunito);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--snow);
+  color: var(--ink);
+  font-family: var(--font-nunito), system-ui, sans-serif;
+}
+
+/* Soft Nordic atmosphere */
+.bg-nordic {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, hsl(223 70% 94% / 0.7), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 20%, hsl(347 80% 95% / 0.4), transparent),
+    var(--snow);
+}
+
+/* Duolingo-style 3D buttons */
+.btn-3d {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: var(--radius-btn);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  border: 2px solid transparent;
+  border-bottom-width: 5px;
+  transition: transform 80ms ease, border-bottom-width 80ms ease, filter 150ms ease;
+  cursor: pointer;
+  text-decoration: none;
+  user-select: none;
+}
+
+.btn-3d:hover {
+  filter: brightness(1.05);
+}
+
+.btn-3d:active,
+.btn-3d.is-pressed {
+  transform: translateY(3px);
+  border-bottom-width: 2px;
+}
+
+.btn-3d:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.btn-red {
+  background: var(--red);
+  color: white;
+  border-color: var(--red-dark);
+  border-bottom-color: var(--red-dark);
+}
+
+.btn-blue {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue-dark);
+  border-bottom-color: var(--blue-dark);
+}
+
+.btn-ghost {
+  background: white;
+  color: var(--ink);
+  border-color: var(--border);
+  border-bottom-color: var(--border);
+}
+
+.btn-ghost:hover {
+  background: var(--snow-deep);
+}
+
+/* Soft cards */
+.card {
+  background: white;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 1.5rem;
+}
+
+.card-soft {
+  background: var(--snow-deep);
+  border: 2px solid transparent;
+  border-radius: var(--radius-card);
+  padding: 1.5rem;
+}
+
+/* Quiz option states */
+.quiz-option {
+  width: 100%;
+  text-align: left;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  border: 2px solid var(--border);
+  border-bottom-width: 4px;
+  background: white;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 80ms ease, border-color 150ms ease, background 150ms ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+  border-color: var(--blue);
+  background: var(--blue-soft);
+}
+
+.quiz-option:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.quiz-option:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.quiz-option.is-correct {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.quiz-option.is-wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+  color: var(--red-dark);
+}
+
+.quiz-option:disabled {
+  cursor: default;
+}
+
+/* Mascot bounce */
+@keyframes mascot-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.mascot-bob {
+  animation: mascot-bob 2.4s ease-in-out infinite;
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.pop-in {
+  animation: pop-in 0.35s ease-out both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.5s ease-out both;
+}

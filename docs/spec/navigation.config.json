@@ -1,0 +1,549 @@
+{
+  "schemaVersion": "1.0",
+  "app": "KlarForNorge",
+  "description": "Navigation structure and menu configuration for all user-facing areas. Defines header, footer, and in-app navigation.",
+  "lastUpdated": "2025-10-24",
+  "navigation": {
+    "marketing": {
+      "description": "Navigation for anonymous/public marketing pages",
+      "header": {
+        "logo": {
+          "text": "KlarForNorge",
+          "link": "/:locale/"
+        },
+        "primaryNav": [
+          {
+            "label": {
+              "no": "Eksamensveiledninger",
+              "en": "Exam Guides"
+            },
+            "link": "/:locale/exam-guides",
+            "children": [
+              {
+                "label": {
+                  "no": "Samfunnskunnskap",
+                  "en": "Social Studies"
+                },
+                "link": "/:locale/exam-guides/social-studies",
+                "description": {
+                  "no": "Alt om samfunnskunnskapsprøven",
+                  "en": "Everything about the Social Studies test"
+                }
+              },
+              {
+                "label": {
+                  "no": "Statsborgerskap",
+                  "en": "Citizenship"
+                },
+                "link": "/:locale/exam-guides/citizenship",
+                "description": {
+                  "no": "Alt om statsborgerskapsprøven",
+                  "en": "Everything about the Citizenship test"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "no": "Eksempelspørsmål",
+              "en": "Sample Questions"
+            },
+            "link": "/:locale/sample-questions"
+          },
+          {
+            "label": {
+              "no": "Priser",
+              "en": "Pricing"
+            },
+            "link": "/:locale/pricing"
+          },
+          {
+            "label": {
+              "no": "FAQ",
+              "en": "FAQ"
+            },
+            "link": "/:locale/faq"
+          }
+        ],
+        "secondaryNav": [
+          {
+            "label": {
+              "no": "Logg inn",
+              "en": "Sign In"
+            },
+            "link": "/auth/sign-in",
+            "variant": "ghost"
+          },
+          {
+            "label": {
+              "no": "Kom i gang",
+              "en": "Get Started"
+            },
+            "link": "/auth/sign-up",
+            "variant": "primary"
+          }
+        ],
+        "languageToggle": {
+          "show": true,
+          "options": [
+            {
+              "code": "no",
+              "label": "Norsk"
+            },
+            {
+              "code": "en",
+              "label": "English"
+            }
+          ]
+        },
+        "mobileMenu": {
+          "breakpoint": "md",
+          "includeAll": true
+        }
+      },
+      "footer": {
+        "sections": [
+          {
+            "title": {
+              "no": "Eksamen",
+              "en": "Exams"
+            },
+            "links": [
+              {
+                "label": {
+                  "no": "Samfunnskunnskap",
+                  "en": "Social Studies"
+                },
+                "link": "/:locale/exam-guides/social-studies"
+              },
+              {
+                "label": {
+                  "no": "Statsborgerskap",
+                  "en": "Citizenship"
+                },
+                "link": "/:locale/exam-guides/citizenship"
+              },
+              {
+                "label": {
+                  "no": "Eksempelspørsmål",
+                  "en": "Sample Questions"
+                },
+                "link": "/:locale/sample-questions"
+              }
+            ]
+          },
+          {
+            "title": {
+              "no": "Selskap",
+              "en": "Company"
+            },
+            "links": [
+              {
+                "label": {
+                  "no": "Om oss",
+                  "en": "About"
+                },
+                "link": "/:locale/about"
+              },
+              {
+                "label": {
+                  "no": "Kontakt",
+                  "en": "Contact"
+                },
+                "link": "/:locale/contact"
+              },
+              {
+                "label": {
+                  "no": "FAQ",
+                  "en": "FAQ"
+                },
+                "link": "/:locale/faq"
+              }
+            ]
+          },
+          {
+            "title": {
+              "no": "Juridisk",
+              "en": "Legal"
+            },
+            "links": [
+              {
+                "label": {
+                  "no": "Personvern",
+                  "en": "Privacy"
+                },
+                "link": "/:locale/privacy"
+              },
+              {
+                "label": {
+                  "no": "Vilkår",
+                  "en": "Terms"
+                },
+                "link": "/:locale/terms"
+              },
+              {
+                "label": {
+                  "no": "Refusjon",
+                  "en": "Refunds"
+                },
+                "link": "/:locale/refunds"
+              },
+              {
+                "label": {
+                  "no": "Informasjonskapsler",
+                  "en": "Cookies"
+                },
+                "link": "/:locale/cookies"
+              }
+            ]
+          }
+        ],
+        "bottom": {
+          "copyright": {
+            "no": "© 2025 KlarForNorge. Alle rettigheter reservert.",
+            "en": "© 2025 KlarForNorge. All rights reserved."
+          },
+          "languageToggle": true
+        }
+      }
+    },
+    "app": {
+      "description": "Navigation for authenticated users in the app",
+      "header": {
+        "logo": {
+          "text": "KlarForNorge",
+          "link": "/app"
+        },
+        "primaryNav": [
+          {
+            "label": {
+              "no": "Dashboard",
+              "en": "Dashboard"
+            },
+            "link": "/app",
+            "icon": "home"
+          },
+          {
+            "label": {
+              "no": "Prøveeksamener",
+              "en": "Mock Exams"
+            },
+            "link": "/app/mocks",
+            "icon": "clipboard-list",
+            "badge": {
+              "show": true,
+              "condition": "hasUncompletedMocks",
+              "variant": "info"
+            }
+          },
+          {
+            "label": {
+              "no": "Spørsmålsbank",
+              "en": "Questions"
+            },
+            "link": "/app/questions",
+            "icon": "book-open",
+            "requiresSubscription": true
+          },
+          {
+            "label": {
+              "no": "Studieplan",
+              "en": "Study Plan"
+            },
+            "link": "/app/study-plan",
+            "icon": "calendar",
+            "requiresSubscription": true
+          },
+          {
+            "label": {
+              "no": "Fremgang",
+              "en": "Progress"
+            },
+            "link": "/app/progress",
+            "icon": "chart-bar",
+            "requiresSubscription": true
+          }
+        ],
+        "secondaryNav": [
+          {
+            "type": "languageToggle",
+            "options": [
+              {
+                "code": "no",
+                "label": "NO"
+              },
+              {
+                "code": "en",
+                "label": "EN"
+              }
+            ]
+          },
+          {
+            "type": "userMenu",
+            "trigger": {
+              "type": "avatar",
+              "fallback": "initials"
+            },
+            "items": [
+              {
+                "label": {
+                  "no": "Profil",
+                  "en": "Profile"
+                },
+                "link": "/app/settings/profile",
+                "icon": "user"
+              },
+              {
+                "label": {
+                  "no": "Fakturering",
+                  "en": "Billing"
+                },
+                "link": "/app/settings/billing",
+                "icon": "credit-card"
+              },
+              {
+                "type": "divider"
+              },
+              {
+                "label": {
+                  "no": "Logg ut",
+                  "en": "Sign Out"
+                },
+                "action": "signOut",
+                "icon": "log-out"
+              }
+            ]
+          }
+        ],
+        "mobileMenu": {
+          "breakpoint": "lg",
+          "includeAll": true,
+          "showUserInfo": true
+        }
+      },
+      "sidebar": {
+        "show": false,
+        "description": "Optional sidebar for larger screens (not in MVP)"
+      },
+      "breadcrumbs": {
+        "show": true,
+        "pages": [
+          "/app/study-plan/units/:unitId",
+          "/app/questions/:questionId",
+          "/app/mocks/:examSlug",
+          "/app/mocks/:examSlug/:mockId/start",
+          "/app/mocks/:examSlug/:sessionId/review"
+        ]
+      }
+    },
+    "admin": {
+      "description": "Navigation for admin CMS area",
+      "header": {
+        "logo": {
+          "text": "KlarForNorge Admin",
+          "link": "/admin"
+        },
+        "primaryNav": [
+          {
+            "label": {
+              "no": "Dashboard",
+              "en": "Dashboard"
+            },
+            "link": "/admin",
+            "icon": "layout-dashboard"
+          },
+          {
+            "label": {
+              "no": "Spørsmål",
+              "en": "Questions"
+            },
+            "link": "/admin/questions",
+            "icon": "help-circle"
+          },
+          {
+            "label": {
+              "no": "Leksjoner",
+              "en": "Lessons"
+            },
+            "link": "/admin/lessons",
+            "icon": "book"
+          },
+          {
+            "label": {
+              "no": "Prøveeksamener",
+              "en": "Mock Exams"
+            },
+            "link": "/admin/mocks",
+            "icon": "clipboard-list"
+          },
+          {
+            "label": {
+              "no": "Taksonomi",
+              "en": "Taxonomy"
+            },
+            "link": "/admin/taxonomy",
+            "icon": "tags"
+          },
+          {
+            "label": {
+              "no": "Analytikk",
+              "en": "Analytics"
+            },
+            "link": "/admin/analytics",
+            "icon": "bar-chart"
+          }
+        ],
+        "secondaryNav": [
+          {
+            "label": {
+              "no": "Tilbake til app",
+              "en": "Back to App"
+            },
+            "link": "/app",
+            "icon": "arrow-left"
+          },
+          {
+            "type": "userMenu",
+            "trigger": {
+              "type": "avatar",
+              "fallback": "initials"
+            },
+            "items": [
+              {
+                "label": {
+                  "no": "Profil",
+                  "en": "Profile"
+                },
+                "link": "/app/settings/profile",
+                "icon": "user"
+              },
+              {
+                "type": "divider"
+              },
+              {
+                "label": {
+                  "no": "Logg ut",
+                  "en": "Sign Out"
+                },
+                "action": "signOut",
+                "icon": "log-out"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "quickActions": {
+    "description": "Quick action buttons/FABs for common tasks",
+    "app": [
+      {
+        "label": {
+          "no": "Start prøveeksamen",
+          "en": "Start Mock Exam"
+        },
+        "link": "/app/mocks",
+        "icon": "play",
+        "variant": "primary",
+        "showOn": ["/app"]
+      }
+    ],
+    "admin": [
+      {
+        "label": {
+          "no": "Nytt spørsmål",
+          "en": "New Question"
+        },
+        "link": "/admin/questions/new",
+        "icon": "plus",
+        "variant": "primary",
+        "showOn": ["/admin", "/admin/questions"]
+      }
+    ]
+  },
+  "contextualMenus": {
+    "description": "Context-specific menus and actions",
+    "questionCard": {
+      "actions": [
+        {
+          "label": {
+            "no": "Bokmerke",
+            "en": "Bookmark"
+          },
+          "action": "toggleBookmark",
+          "icon": "bookmark",
+          "requiresSubscription": true
+        },
+        {
+          "label": {
+            "no": "Se forklaring",
+            "en": "View Explanation"
+          },
+          "action": "viewExplanation",
+          "icon": "info",
+          "requiresSubscription": true
+        }
+      ]
+    },
+    "mockExamCard": {
+      "actions": [
+        {
+          "label": {
+            "no": "Start",
+            "en": "Start"
+          },
+          "action": "startMock",
+          "icon": "play",
+          "variant": "primary"
+        },
+        {
+          "label": {
+            "no": "Se tidligere forsøk",
+            "en": "View Past Attempts"
+          },
+          "action": "viewHistory",
+          "icon": "history",
+          "condition": "hasPastAttempts"
+        }
+      ]
+    }
+  },
+  "emptyStates": {
+    "description": "Navigation/actions for empty states",
+    "noBookmarks": {
+      "title": {
+        "no": "Ingen bokmerker ennå",
+        "en": "No bookmarks yet"
+      },
+      "description": {
+        "no": "Bokmerke spørsmål for å finne dem raskt senere",
+        "en": "Bookmark questions to find them quickly later"
+      },
+      "action": {
+        "label": {
+          "no": "Utforsk spørsmål",
+          "en": "Explore Questions"
+        },
+        "link": "/app/questions"
+      }
+    },
+    "noProgress": {
+      "title": {
+        "no": "Begynn din reise",
+        "en": "Start your journey"
+      },
+      "description": {
+        "no": "Ta en prøveeksamen for å spore fremgangen din",
+        "en": "Take a mock exam to track your progress"
+      },
+      "action": {
+        "label": {
+          "no": "Start prøveeksamen",
+          "en": "Start Mock Exam"
+        },
+        "link": "/app/mocks"
+      }
+    }
+  }
+}
+

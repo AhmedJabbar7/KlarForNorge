@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "title": "KlarForNorge — Practice for the Norway citizenship & social studies exams",
+    "description": "Practice with exam-style questions, mock tests, and clear explanations. Free demo — in Norwegian and English."
+  },
+  "nav": {
+    "brand": "KlarForNorge",
+    "examGuides": "Exam guides",
+    "sampleQuestions": "Sample questions",
+    "pricing": "Pricing",
+    "cta": "Try free",
+    "langNo": "NO",
+    "langEn": "EN"
+  },
+  "hero": {
+    "headline": "Ready for Norway?",
+    "subhead": "Practice for the citizenship test and social studies exam with questions that feel like the real thing — in Norwegian and English.",
+    "cta": "Try a free practice test",
+    "trust": "Free · No card · Norwegian & English"
+  },
+  "quiz": {
+    "eyebrow": "Try it yourself",
+    "title": "Take a free mini quiz",
+    "subtitle": "Answer {count} questions and see how ready you are. Instant feedback included.",
+    "questionOf": "Question {current} of {total}",
+    "check": "Check answer",
+    "next": "Next question",
+    "seeResults": "See results",
+    "correct": "Correct!",
+    "wrong": "Not quite",
+    "explanation": "Explanation",
+    "scoreTitle": "You got {score} of {total}!",
+    "scoreGood": "Strong start! Keep practicing and you'll be ready for test day.",
+    "scoreOk": "Nice work. A bit more practice and you'll be set.",
+    "scoreLow": "No stress — that's why we practice. Let's build your knowledge.",
+    "ctaSignup": "Unlock the full 15-question demo",
+    "retry": "Try again"
+  },
+  "features": {
+    "title": "Everything you need to pass",
+    "subtitle": "Simple, clear, and built for people taking the exam.",
+    "items": [
+      {
+        "title": "Exam-aligned questions",
+        "body": "Hundreds of questions mapped to social studies and citizenship — with sources."
+      },
+      {
+        "title": "Clear explanations",
+        "body": "Understand every answer. Short explanations in plain language, in NO and EN."
+      },
+      {
+        "title": "Track your progress",
+        "body": "See how ready you are, spot weak topics, and practice where it matters."
+      }
+    ]
+  },
+  "exams": {
+    "title": "Two exams. One app.",
+    "subtitle": "A quick look at what you need to know.",
+    "social": {
+      "name": "Social Studies Exam",
+      "facts": [
+        "38 questions",
+        "At least 26 correct to pass",
+        "60 minutes",
+        "Multiple languages, including English"
+      ]
+    },
+    "citizenship": {
+      "name": "Citizenship Exam",
+      "facts": [
+        "36 questions",
+        "At least 24 correct to pass",
+        "60 minutes",
+        "In Bokmål or Nynorsk"
+      ]
+    }
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      {
+        "title": "Start free",
+        "body": "Take the mini quiz — no card, no commitment."
+      },
+      {
+        "title": "See what you know",
+        "body": "Get instant feedback and short explanations."
+      },
+      {
+        "title": "Practice more",
+        "body": "Mocks, questions, and a study plan when you're ready."
+      },
+      {
+        "title": "Pass the exam",
+        "body": "Walk into test day with more confidence."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Ready to start?",
+    "subtitle": "Take the free mini quiz now — it only takes a few minutes.",
+    "cta": "Try a free practice test"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "rights": "© {year} KlarForNorge. All rights reserved."
+  },
+  "signup": {
+    "title": "Coming soon",
+    "body": "The full 15-question demo is on the way. Thanks for your interest!",
+    "back": "Back to home"
+  },
+  "questions": [
+    {
+      "prompt": "How many questions are on the social studies exam?",
+      "options": ["28", "38", "48", "58"],
+      "correctIndex": 1,
+      "explanation": "The social studies exam has 38 questions. You need at least 26 correct to pass, and you have 60 minutes."
+    },
+    {
+      "prompt": "When is Norway's national day?",
+      "options": ["1 May", "17 May", "7 June", "25 December"],
+      "correctIndex": 1,
+      "explanation": "17 May is Norway's national day. It marks the 1814 constitution and is often celebrated as children's day."
+    },
+    {
+      "prompt": "Who can vote in Norwegian parliamentary elections?",
+      "options": [
+        "Anyone living in Norway",
+        "Norwegian citizens aged 18 or older",
+        "Only people who own a home",
+        "Only people who pay tax"
+      ],
+      "correctIndex": 1,
+      "explanation": "In parliamentary elections, Norwegian citizens aged 18 or older can vote."
+    },
+    {
+      "prompt": "What is the Storting?",
+      "options": [
+        "Norway's highest court",
+        "Norway's national parliament",
+        "The government's office",
+        "The king's council"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Storting is Norway's national parliament. Laws and the national budget are decided there."
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "schemaVersion": "1.0",
+  "app": "KlarForNorge",
+  "description": "Canonical route map for KlarForNorge MVP. Defines all pages, auth requirements, i18n, SEO, and freemium gating.",
+  "lastUpdated": "2025-10-24",
+  "i18n": {
+    "locales": ["no", "en"],
+    "defaultLocale": "no",
+    "marketingPrefixed": true,
+    "appPrefixed": false,
+    "strategy": "Marketing pages use /:locale/ prefix; app pages use in-app language toggle"
+  },
+  "routes": [
+    {
+      "id": "home",
+      "path": "/:locale(no|en)/",
+      "name": "Home",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 1.0,
+        "changefreq": "weekly"
+      },
+      "description": "Landing page with value prop, CTA, testimonials"
+    },
+    {
+      "id": "exam-guides-hub",
+      "path": "/:locale(no|en)/exam-guides",
+      "name": "Exam Guides",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.9,
+        "changefreq": "monthly"
+      },
+      "description": "Hub page listing both exam guides"
+    },
+    {
+      "id": "exam-guide-social-studies",
+      "path": "/:locale(no|en)/exam-guides/social-studies",
+      "name": "Social Studies Exam Guide",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.9,
+        "changefreq": "monthly",
+        "keywords": ["samfunnskunnskap prøve", "social studies test Norway"]
+      },
+      "description": "Comprehensive guide for Social Studies exam"
+    },
+    {
+      "id": "exam-guide-citizenship",
+      "path": "/:locale(no|en)/exam-guides/citizenship",
+      "name": "Citizenship Exam Guide",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.9,
+        "changefreq": "monthly",
+        "keywords": ["statsborgerprøven", "citizenship test Norway"]
+      },
+      "description": "Comprehensive guide for Citizenship exam"
+    },
+    {
+      "id": "sample-questions-hub",
+      "path": "/:locale(no|en)/sample-questions",
+      "name": "Sample Questions",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.8,
+        "changefreq": "weekly"
+      },
+      "description": "Free sample questions for both exams"
+    },
+    {
+      "id": "sample-questions-social-studies",
+      "path": "/:locale(no|en)/sample-questions/social-studies",
+      "name": "Social Studies Sample Questions",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.8,
+        "changefreq": "weekly"
+      },
+      "description": "Free sample questions for Social Studies"
+    },
+    {
+      "id": "sample-questions-citizenship",
+      "path": "/:locale(no|en)/sample-questions/citizenship",
+      "name": "Citizenship Sample Questions",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.8,
+        "changefreq": "weekly"
+      },
+      "description": "Free sample questions for Citizenship"
+    },
+    {
+      "id": "pricing",
+      "path": "/:locale(no|en)/pricing",
+      "name": "Pricing",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.9,
+        "changefreq": "monthly"
+      },
+      "description": "Pricing plans and subscription options"
+    },
+    {
+      "id": "faq",
+      "path": "/:locale(no|en)/faq",
+      "name": "FAQ",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.7,
+        "changefreq": "monthly",
+        "schema": "FAQPage"
+      },
+      "description": "Frequently asked questions"
+    },
+    {
+      "id": "contact",
+      "path": "/:locale(no|en)/contact",
+      "name": "Contact & Support",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.6,
+        "changefreq": "yearly"
+      },
+      "description": "Contact form and support information"
+    },
+    {
+      "id": "about",
+      "path": "/:locale(no|en)/about",
+      "name": "About",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.5,
+        "changefreq": "yearly"
+      },
+      "description": "About KlarForNorge (optional for trust)"
+    },
+    {
+      "id": "privacy",
+      "path": "/:locale(no|en)/privacy",
+      "name": "Privacy Policy",
+      "area": "legal",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.3,
+        "changefreq": "yearly"
+      },
+      "description": "Privacy policy and data handling"
+    },
+    {
+      "id": "terms",
+      "path": "/:locale(no|en)/terms",
+      "name": "Terms of Service",
+      "area": "legal",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.3,
+        "changefreq": "yearly"
+      },
+      "description": "Terms and conditions"
+    },
+    {
+      "id": "refunds",
+      "path": "/:locale(no|en)/refunds",
+      "name": "Refund & Cancellation Policy",
+      "area": "legal",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.3,
+        "changefreq": "yearly"
+      },
+      "description": "Refund and cancellation terms"
+    },
+    {
+      "id": "cookies",
+      "path": "/:locale(no|en)/cookies",
+      "name": "Cookie Policy",
+      "area": "legal",
+      "auth": "public",
+      "i18n": true,
+      "seo": {
+        "index": true,
+        "priority": 0.2,
+        "changefreq": "yearly"
+      },
+      "description": "Cookie usage and consent"
+    },
+    {
+      "id": "sign-in",
+      "path": "/auth/sign-in",
+      "name": "Sign In",
+      "area": "auth",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "User sign in page"
+    },
+    {
+      "id": "sign-up",
+      "path": "/auth/sign-up",
+      "name": "Sign Up",
+      "area": "auth",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "User registration page"
+    },
+    {
+      "id": "forgot-password",
+      "path": "/auth/forgot-password",
+      "name": "Forgot Password",
+      "area": "auth",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Password reset request"
+    },
+    {
+      "id": "reset-password",
+      "path": "/auth/reset-password",
+      "name": "Reset Password",
+      "area": "auth",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Password reset form (with token)"
+    },
+    {
+      "id": "verify-email",
+      "path": "/auth/verify-email",
+      "name": "Verify Email",
+      "area": "auth",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Email verification page"
+    },
+    {
+      "id": "magic-link",
+      "path": "/auth/magic-link",
+      "name": "Magic Link",
+      "area": "auth",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Magic link authentication (optional)"
+    },
+    {
+      "id": "dashboard",
+      "path": "/app",
+      "name": "Dashboard",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Main user dashboard with overview and quick actions"
+    },
+    {
+      "id": "exam-selector",
+      "path": "/app/exams",
+      "name": "Exam Selector",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Choose which exam to prepare for"
+    },
+    {
+      "id": "diagnostic-start",
+      "path": "/app/diagnostic/start",
+      "name": "Start Diagnostic",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Begin diagnostic quiz"
+    },
+    {
+      "id": "diagnostic-results",
+      "path": "/app/diagnostic/:sessionId/results",
+      "name": "Diagnostic Results",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "params": {
+        "sessionId": "uuid"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "View diagnostic results and recommended study plan"
+    },
+    {
+      "id": "study-plan",
+      "path": "/app/study-plan",
+      "name": "Study Plan",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "seo": {
+        "index": false
+      },
+      "description": "Personalized study plan based on diagnostic"
+    },
+    {
+      "id": "study-plan-unit",
+      "path": "/app/study-plan/units/:unitId",
+      "name": "Study Unit",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "params": {
+        "unitId": "string"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Individual study unit with lessons and practice"
+    },
+    {
+      "id": "question-bank",
+      "path": "/app/questions",
+      "name": "Question Bank",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "seo": {
+        "index": false
+      },
+      "description": "Browse and filter all questions"
+    },
+    {
+      "id": "question-search",
+      "path": "/app/questions/search",
+      "name": "Search Questions",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "seo": {
+        "index": false
+      },
+      "description": "Search questions by keyword, tag, or topic"
+    },
+    {
+      "id": "question-review",
+      "path": "/app/questions/:questionId",
+      "name": "Question Review",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "params": {
+        "questionId": "uuid"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Review individual question with answer and explanation"
+    },
+    {
+      "id": "explanation",
+      "path": "/app/explanations/:questionId",
+      "name": "Explanation",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "params": {
+        "questionId": "uuid"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Detailed explanation with sources and citations"
+    },
+    {
+      "id": "mocks-hub",
+      "path": "/app/mocks",
+      "name": "Mock Exams Hub",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Overview of all mock exams"
+    },
+    {
+      "id": "mocks-demo",
+      "path": "/app/mocks/demo",
+      "name": "Demo Mock Exam",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Free demo mock with 15 questions"
+    },
+    {
+      "id": "mocks-exam",
+      "path": "/app/mocks/:examSlug",
+      "name": "Exam Mock List",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "params": {
+        "examSlug": "social-studies|citizenship"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "List of mock exams for specific exam type"
+    },
+    {
+      "id": "mock-start",
+      "path": "/app/mocks/:examSlug/:mockId/start",
+      "name": "Start Mock Exam",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "params": {
+        "examSlug": "social-studies|citizenship",
+        "mockId": "uuid"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Begin timed mock exam"
+    },
+    {
+      "id": "mock-review",
+      "path": "/app/mocks/:examSlug/:sessionId/review",
+      "name": "Review Mock Session",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "params": {
+        "examSlug": "social-studies|citizenship",
+        "sessionId": "uuid"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Review completed mock exam with answers and explanations"
+    },
+    {
+      "id": "bookmarks",
+      "path": "/app/bookmarks",
+      "name": "Bookmarks",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "seo": {
+        "index": false
+      },
+      "description": "Saved/bookmarked questions"
+    },
+    {
+      "id": "progress",
+      "path": "/app/progress",
+      "name": "Progress",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "seo": {
+        "index": false
+      },
+      "description": "Progress tracking and statistics"
+    },
+    {
+      "id": "readiness",
+      "path": "/app/readiness",
+      "name": "Readiness Score",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "paywalled",
+      "seo": {
+        "index": false
+      },
+      "description": "Exam readiness assessment and recommendations"
+    },
+    {
+      "id": "settings-profile",
+      "path": "/app/settings/profile",
+      "name": "Profile Settings",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Edit profile and preferences"
+    },
+    {
+      "id": "settings-billing",
+      "path": "/app/settings/billing",
+      "name": "Billing Settings",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Manage subscription and payment methods"
+    },
+    {
+      "id": "billing-portal",
+      "path": "/app/billing/portal",
+      "name": "Billing Portal",
+      "area": "app",
+      "auth": "user",
+      "i18n": false,
+      "freemium": "free",
+      "seo": {
+        "index": false
+      },
+      "description": "Stripe Customer Portal redirect"
+    },
+    {
+      "id": "paywall",
+      "path": "/paywall",
+      "name": "Paywall",
+      "area": "marketing",
+      "auth": "public",
+      "i18n": false,
+      "freemium": "free",
+      "params": {
+        "from": "string?",
+        "exam": "string?"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Upgrade prompt when accessing premium features"
+    },
+    {
+      "id": "admin-dashboard",
+      "path": "/admin",
+      "name": "Admin Dashboard",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Admin overview and quick actions"
+    },
+    {
+      "id": "admin-questions",
+      "path": "/admin/questions",
+      "name": "Manage Questions",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "List and manage all questions"
+    },
+    {
+      "id": "admin-questions-new",
+      "path": "/admin/questions/new",
+      "name": "Create Question",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Create new question"
+    },
+    {
+      "id": "admin-questions-edit",
+      "path": "/admin/questions/:id",
+      "name": "Edit Question",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "params": {
+        "id": "uuid"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Edit existing question"
+    },
+    {
+      "id": "admin-lessons",
+      "path": "/admin/lessons",
+      "name": "Manage Lessons",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "List and manage all lessons"
+    },
+    {
+      "id": "admin-lessons-new",
+      "path": "/admin/lessons/new",
+      "name": "Create Lesson",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Create new lesson"
+    },
+    {
+      "id": "admin-lessons-edit",
+      "path": "/admin/lessons/:id",
+      "name": "Edit Lesson",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "params": {
+        "id": "uuid"
+      },
+      "seo": {
+        "index": false
+      },
+      "description": "Edit existing lesson"
+    },
+    {
+      "id": "admin-taxonomy",
+      "path": "/admin/taxonomy",
+      "name": "Manage Taxonomy",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Manage tags, categories, and difficulty levels"
+    },
+    {
+      "id": "admin-mocks",
+      "path": "/admin/mocks",
+      "name": "Manage Mock Exams",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Create and manage mock exam structures"
+    },
+    {
+      "id": "admin-analytics",
+      "path": "/admin/analytics",
+      "name": "Content Analytics",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "View question performance and user analytics"
+    },
+    {
+      "id": "admin-sources",
+      "path": "/admin/sources",
+      "name": "Manage Sources",
+      "area": "admin",
+      "auth": "admin",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Manage citation sources registry (optional)"
+    },
+    {
+      "id": "404",
+      "path": "/404",
+      "name": "404 Not Found",
+      "area": "system",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Page not found error"
+    },
+    {
+      "id": "500",
+      "path": "/500",
+      "name": "500 Server Error",
+      "area": "system",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "Internal server error"
+    },
+    {
+      "id": "status",
+      "path": "/status",
+      "name": "System Status",
+      "area": "system",
+      "auth": "public",
+      "i18n": false,
+      "seo": {
+        "index": false
+      },
+      "description": "System health check endpoint (optional)"
+    }
+  ],
+  "authLevels": {
+    "public": "No authentication required",
+    "user": "Authenticated user (free or paid)",
+    "subscriber": "Paid subscriber only",
+    "admin": "Admin role required"
+  },
+  "areas": {
+    "marketing": "Public-facing marketing and SEO pages",
+    "auth": "Authentication and account management",
+    "app": "Main application for authenticated users",
+    "admin": "Content management system for admins",
+    "legal": "Legal and policy pages",
+    "system": "System and utility pages"
+  }
+}
+

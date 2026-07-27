@@ -1,0 +1,478 @@
+{
+  "schemaVersion": "1.0",
+  "app": "KlarForNorge",
+  "description": "Analytics events and tracking configuration. Defines all user behavior events to track for product analytics and KPIs.",
+  "lastUpdated": "2025-10-24",
+  "provider": "Plausible or GA4",
+  "events": [
+    {
+      "name": "page_view",
+      "category": "navigation",
+      "description": "User views a page",
+      "where": "All pages",
+      "automatic": true,
+      "properties": {
+        "page_path": "string",
+        "page_title": "string",
+        "referrer": "string",
+        "locale": "no|en"
+      }
+    },
+    {
+      "name": "sign_up",
+      "category": "auth",
+      "description": "User completes registration",
+      "where": "/auth/sign-up",
+      "automatic": false,
+      "properties": {
+        "method": "email|magic-link",
+        "locale": "no|en",
+        "referrer_page": "string"
+      },
+      "kpi": "Acquisition"
+    },
+    {
+      "name": "sign_in",
+      "category": "auth",
+      "description": "User signs in",
+      "where": "/auth/sign-in",
+      "automatic": false,
+      "properties": {
+        "method": "email|magic-link",
+        "locale": "no|en"
+      }
+    },
+    {
+      "name": "email_verified",
+      "category": "auth",
+      "description": "User verifies email",
+      "where": "/auth/verify-email",
+      "automatic": false,
+      "properties": {
+        "time_to_verify_minutes": "number"
+      }
+    },
+    {
+      "name": "language_change",
+      "category": "settings",
+      "description": "User changes UI language",
+      "where": "Any page with language toggle",
+      "automatic": false,
+      "properties": {
+        "from_locale": "no|en",
+        "to_locale": "no|en",
+        "page": "string"
+      }
+    },
+    {
+      "name": "exam_selected",
+      "category": "onboarding",
+      "description": "User selects exam to prepare for",
+      "where": "/app/exams",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship"
+      }
+    },
+    {
+      "name": "start_diagnostic",
+      "category": "learning",
+      "description": "User starts diagnostic quiz",
+      "where": "/app/diagnostic/start",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "session_id": "uuid"
+      },
+      "kpi": "Activation"
+    },
+    {
+      "name": "finish_diagnostic",
+      "category": "learning",
+      "description": "User completes diagnostic quiz",
+      "where": "/app/diagnostic/:sessionId/results",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "session_id": "uuid",
+        "score": "number",
+        "time_spent_seconds": "number"
+      },
+      "kpi": "Activation"
+    },
+    {
+      "name": "view_study_plan",
+      "category": "learning",
+      "description": "User views study plan",
+      "where": "/app/study-plan",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "is_subscriber": "boolean"
+      }
+    },
+    {
+      "name": "start_mock",
+      "category": "learning",
+      "description": "User starts a mock exam",
+      "where": "/app/mocks/:examSlug/:mockId/start",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "mock_id": "uuid",
+        "is_demo": "boolean",
+        "session_id": "uuid"
+      },
+      "kpi": "Engagement"
+    },
+    {
+      "name": "finish_mock",
+      "category": "learning",
+      "description": "User completes a mock exam",
+      "where": "/app/mocks/:examSlug/:sessionId/review",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "mock_id": "uuid",
+        "is_demo": "boolean",
+        "session_id": "uuid",
+        "score": "number",
+        "correct_count": "number",
+        "total_questions": "number",
+        "time_spent_seconds": "number",
+        "passed": "boolean"
+      },
+      "kpi": "Engagement"
+    },
+    {
+      "name": "abandon_mock",
+      "category": "learning",
+      "description": "User abandons mock exam without finishing",
+      "where": "Exit from /app/mocks/:examSlug/:mockId/start",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "mock_id": "uuid",
+        "session_id": "uuid",
+        "questions_answered": "number",
+        "total_questions": "number",
+        "time_spent_seconds": "number"
+      }
+    },
+    {
+      "name": "view_question",
+      "category": "learning",
+      "description": "User views a question",
+      "where": "/app/questions/:questionId",
+      "automatic": false,
+      "properties": {
+        "question_id": "uuid",
+        "exam": "social-studies|citizenship",
+        "difficulty": "easy|medium|hard",
+        "from_context": "question-bank|mock|study-plan"
+      }
+    },
+    {
+      "name": "answer_question",
+      "category": "learning",
+      "description": "User answers a question",
+      "where": "/app/questions/:questionId",
+      "automatic": false,
+      "properties": {
+        "question_id": "uuid",
+        "exam": "social-studies|citizenship",
+        "difficulty": "easy|medium|hard",
+        "correct": "boolean",
+        "time_spent_seconds": "number"
+      },
+      "kpi": "Engagement"
+    },
+    {
+      "name": "view_explanation",
+      "category": "learning",
+      "description": "User views explanation for a question",
+      "where": "/app/explanations/:questionId",
+      "automatic": false,
+      "properties": {
+        "question_id": "uuid",
+        "exam": "social-studies|citizenship",
+        "from_context": "question-bank|mock|study-plan",
+        "user_was_correct": "boolean"
+      },
+      "kpi": "Engagement"
+    },
+    {
+      "name": "add_bookmark",
+      "category": "learning",
+      "description": "User bookmarks a question",
+      "where": "/app/questions/:questionId or mock review",
+      "automatic": false,
+      "properties": {
+        "question_id": "uuid",
+        "exam": "social-studies|citizenship"
+      }
+    },
+    {
+      "name": "remove_bookmark",
+      "category": "learning",
+      "description": "User removes a bookmark",
+      "where": "/app/bookmarks or question page",
+      "automatic": false,
+      "properties": {
+        "question_id": "uuid",
+        "exam": "social-studies|citizenship"
+      }
+    },
+    {
+      "name": "view_progress",
+      "category": "learning",
+      "description": "User views progress dashboard",
+      "where": "/app/progress",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "readiness_score": "number",
+        "questions_completed": "number",
+        "mocks_completed": "number"
+      }
+    },
+    {
+      "name": "view_readiness",
+      "category": "learning",
+      "description": "User views readiness score",
+      "where": "/app/readiness",
+      "automatic": false,
+      "properties": {
+        "exam": "social-studies|citizenship",
+        "readiness_score": "number",
+        "is_ready": "boolean"
+      }
+    },
+    {
+      "name": "paywall_view",
+      "category": "conversion",
+      "description": "User hits paywall",
+      "where": "/paywall",
+      "automatic": false,
+      "properties": {
+        "from_route": "string",
+        "exam": "social-studies|citizenship",
+        "context": "string",
+        "days_since_signup": "number"
+      },
+      "kpi": "Conversion"
+    },
+    {
+      "name": "checkout_start",
+      "category": "conversion",
+      "description": "User initiates checkout",
+      "where": "/paywall or /pricing",
+      "automatic": false,
+      "properties": {
+        "plan": "monthly|3-month",
+        "price": "number",
+        "currency": "NOK",
+        "from_page": "string"
+      },
+      "kpi": "Conversion"
+    },
+    {
+      "name": "purchase",
+      "category": "conversion",
+      "description": "User completes purchase",
+      "where": "Stripe webhook",
+      "automatic": false,
+      "properties": {
+        "plan": "monthly|3-month",
+        "price": "number",
+        "currency": "NOK",
+        "stripe_customer_id": "string",
+        "stripe_subscription_id": "string",
+        "days_since_signup": "number"
+      },
+      "kpi": "Revenue"
+    },
+    {
+      "name": "purchase_failed",
+      "category": "conversion",
+      "description": "Purchase attempt failed",
+      "where": "Stripe webhook",
+      "automatic": false,
+      "properties": {
+        "plan": "monthly|3-month",
+        "error_code": "string",
+        "error_message": "string"
+      }
+    },
+    {
+      "name": "subscription_renewed",
+      "category": "retention",
+      "description": "Subscription auto-renewed",
+      "where": "Stripe webhook",
+      "automatic": false,
+      "properties": {
+        "plan": "monthly|3-month",
+        "price": "number",
+        "billing_cycle": "number"
+      },
+      "kpi": "Retention"
+    },
+    {
+      "name": "cancel_subscription",
+      "category": "retention",
+      "description": "User cancels subscription",
+      "where": "Stripe Customer Portal",
+      "automatic": false,
+      "properties": {
+        "plan": "monthly|3-month",
+        "days_subscribed": "number",
+        "mocks_completed": "number",
+        "reason": "string"
+      },
+      "kpi": "Churn"
+    },
+    {
+      "name": "subscription_expired",
+      "category": "retention",
+      "description": "Subscription expired (not renewed)",
+      "where": "Stripe webhook",
+      "automatic": false,
+      "properties": {
+        "plan": "monthly|3-month",
+        "total_days_subscribed": "number",
+        "total_revenue": "number"
+      },
+      "kpi": "Churn"
+    },
+    {
+      "name": "refund_requested",
+      "category": "retention",
+      "description": "User requests refund",
+      "where": "Support or Stripe",
+      "automatic": false,
+      "properties": {
+        "plan": "monthly|3-month",
+        "days_subscribed": "number",
+        "amount": "number",
+        "reason": "string"
+      }
+    },
+    {
+      "name": "search_questions",
+      "category": "learning",
+      "description": "User searches question bank",
+      "where": "/app/questions/search",
+      "automatic": false,
+      "properties": {
+        "query": "string",
+        "results_count": "number",
+        "exam": "social-studies|citizenship"
+      }
+    },
+    {
+      "name": "contact_form_submit",
+      "category": "support",
+      "description": "User submits contact form",
+      "where": "/contact",
+      "automatic": false,
+      "properties": {
+        "topic": "string",
+        "is_subscriber": "boolean"
+      }
+    },
+    {
+      "name": "error_occurred",
+      "category": "system",
+      "description": "Application error occurred",
+      "where": "Any page",
+      "automatic": true,
+      "properties": {
+        "error_type": "string",
+        "error_message": "string",
+        "page": "string",
+        "user_id": "uuid?"
+      }
+    }
+  ],
+  "kpis": {
+    "acquisition": {
+      "description": "User acquisition metrics",
+      "events": ["sign_up"],
+      "metrics": [
+        "Total signups",
+        "Signups by source",
+        "Signups by locale"
+      ]
+    },
+    "activation": {
+      "description": "User activation metrics",
+      "events": ["start_diagnostic", "finish_diagnostic"],
+      "metrics": [
+        "% users completing diagnostic",
+        "Time to first diagnostic",
+        "Diagnostic completion rate"
+      ]
+    },
+    "engagement": {
+      "description": "User engagement metrics",
+      "events": ["start_mock", "finish_mock", "answer_question", "view_explanation"],
+      "metrics": [
+        "Sessions per week",
+        "Mocks per user",
+        "Questions answered per session",
+        "Time spent per session",
+        "Mock completion rate"
+      ]
+    },
+    "conversion": {
+      "description": "Free to paid conversion metrics",
+      "events": ["paywall_view", "checkout_start", "purchase"],
+      "metrics": [
+        "Free to paid conversion rate",
+        "Time to conversion (days)",
+        "Conversion by plan type",
+        "Paywall conversion rate"
+      ]
+    },
+    "revenue": {
+      "description": "Revenue metrics",
+      "events": ["purchase", "subscription_renewed"],
+      "metrics": [
+        "MRR (Monthly Recurring Revenue)",
+        "ARPU (Average Revenue Per User)",
+        "Revenue by plan",
+        "LTV (Lifetime Value)"
+      ]
+    },
+    "retention": {
+      "description": "User retention metrics",
+      "events": ["subscription_renewed", "cancel_subscription", "subscription_expired"],
+      "metrics": [
+        "Churn rate",
+        "Retention rate by cohort",
+        "Days subscribed (avg)",
+        "Cancellation reasons"
+      ]
+    }
+  },
+  "implementation": {
+    "client": {
+      "library": "plausible-tracker or gtag.js",
+      "initialization": "Initialize on app mount with user properties",
+      "userProperties": [
+        "user_id",
+        "subscription_status",
+        "subscription_tier",
+        "locale",
+        "days_since_signup"
+      ]
+    },
+    "server": {
+      "webhooks": [
+        "Stripe webhooks for purchase, renewal, cancellation events"
+      ],
+      "database": "Store events in analytics_events table for internal analysis"
+    }
+  }
+}
+

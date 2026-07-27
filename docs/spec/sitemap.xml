@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  KlarForNorge — SEO Sitemap Template
+  
+  This is a TEMPLATE for the production sitemap.xml.
+  Replace {DOMAIN} with actual domain when deploying.
+  
+  Generation:
+  - Auto-generate from routes.manifest.json where seo.index === true
+  - Update changefreq and priority based on route metadata
+  - Include both /no/ and /en/ versions of localized pages
+  - Add <xhtml:link rel="alternate"> for language variants
+  
+  Tools: next-sitemap, @next/sitemap, or custom script
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- ============================================ -->
+  <!-- HOME PAGES (NO/EN) -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://{DOMAIN}/no/" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://{DOMAIN}/no/" />
+  </url>
+
+  <!-- ============================================ -->
+  <!-- EXAM GUIDES -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/exam-guides</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/exam-guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/exam-guides" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/exam-guides</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/exam-guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/exam-guides" />
+  </url>
+
+  <url>
+    <loc>https://{DOMAIN}/no/exam-guides/social-studies</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/exam-guides/social-studies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/exam-guides/social-studies" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/exam-guides/social-studies</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/exam-guides/social-studies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/exam-guides/social-studies" />
+  </url>
+
+  <url>
+    <loc>https://{DOMAIN}/no/exam-guides/citizenship</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/exam-guides/citizenship" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/exam-guides/citizenship" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/exam-guides/citizenship</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/exam-guides/citizenship" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/exam-guides/citizenship" />
+  </url>
+
+  <!-- ============================================ -->
+  <!-- SAMPLE QUESTIONS -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/sample-questions</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/sample-questions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/sample-questions" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/sample-questions</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/sample-questions" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/sample-questions" />
+  </url>
+
+  <url>
+    <loc>https://{DOMAIN}/no/sample-questions/social-studies</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/sample-questions/social-studies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/sample-questions/social-studies" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/sample-questions/social-studies</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/sample-questions/social-studies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/sample-questions/social-studies" />
+  </url>
+
+  <url>
+    <loc>https://{DOMAIN}/no/sample-questions/citizenship</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/sample-questions/citizenship" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/sample-questions/citizenship" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/sample-questions/citizenship</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/sample-questions/citizenship" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/sample-questions/citizenship" />
+  </url>
+
+  <!-- ============================================ -->
+  <!-- PRICING -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/pricing</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/pricing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/pricing" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/pricing</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/pricing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/pricing" />
+  </url>
+
+  <!-- ============================================ -->
+  <!-- FAQ -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/faq</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/faq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/faq" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/faq</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/faq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/faq" />
+  </url>
+
+  <!-- ============================================ -->
+  <!-- CONTACT -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/contact</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/contact" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/contact</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/contact" />
+  </url>
+
+  <!-- ============================================ -->
+  <!-- ABOUT -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/about</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/about" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/about</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/about" />
+  </url>
+
+  <!-- ============================================ -->
+  <!-- LEGAL PAGES -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://{DOMAIN}/no/privacy</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/privacy" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/privacy</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/privacy" />
+  </url>
+
+  <url>
+    <loc>https://{DOMAIN}/no/terms</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/terms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/terms" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/terms</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/terms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/terms" />
+  </url>
+
+  <url>
+    <loc>https://{DOMAIN}/no/refunds</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/refunds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/refunds" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/refunds</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/refunds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/refunds" />
+  </url>
+
+  <url>
+    <loc>https://{DOMAIN}/no/cookies</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/cookies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/cookies" />
+  </url>
+  
+  <url>
+    <loc>https://{DOMAIN}/en/cookies</loc>
+    <lastmod>2025-10-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="no" href="https://{DOMAIN}/no/cookies" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://{DOMAIN}/en/cookies" />
+  </url>
+
+</urlset>
+

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KlarForNorge — Landing Page Wireframe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-bg: #ffffff;
+            --color-text: #1d1d1f;
+            --color-text-secondary: #6e6e73;
+            --color-accent: #8f6400;
+            --color-accent-hover: #ad811c;
+            --color-border: #d2d2d7;
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 24px;
+            --spacing-lg: 48px;
+            --spacing-xl: 80px;
+            --spacing-xxl: 120px;
+            --font-primary: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+            --max-width: 980px;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            color: var(--color-text);
+            background: var(--color-bg);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid var(--color-border);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: var(--spacing-sm) var(--spacing-md);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            color: var(--color-text);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: var(--spacing-md);
+            align-items: center;
+        }
+
+        .nav-link {
+            color: var(--color-text);
+            text-decoration: none;
+            font-size: 14px;
+            transition: opacity 0.2s;
+        }
+
+        .nav-link:hover {
+            opacity: 0.7;
+        }
+
+        .lang-toggle {
+            padding: 6px 12px;
+            border: 1px solid var(--color-border);
+            border-radius: 20px;
+            font-size: 12px;
+            background: transparent;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .lang-toggle:hover {
+            background: #f5f5f7;
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: var(--spacing-xxl) var(--spacing-md) var(--spacing-xl);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 6vw, 64px);
+            font-weight: 600;
+            letter-spacing: -1.5px;
+            line-height: 1.1;
+            margin-bottom: var(--spacing-md);
+            background: linear-gradient(135deg, #1d1d1f 0%, #4a4a4f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: clamp(18px, 2.5vw, 24px);
+            color: var(--color-text-secondary);
+            max-width: 700px;
+            margin: 0 auto var(--spacing-lg);
+            line-height: 1.5;
+        }
+
+        /* Email Capture Form */
+        .email-form {
+            max-width: 500px;
+            margin: 0 auto var(--spacing-md);
+            display: flex;
+            gap: var(--spacing-xs);
+            padding: 4px;
+            background: #f5f5f7;
+            border-radius: 12px;
+        }
+
+        .email-input {
+            flex: 1;
+            padding: 14px 20px;
+            border: none;
+            background: transparent;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .email-input::placeholder {
+            color: var(--color-text-secondary);
+        }
+
+        .cta-button {
+            padding: 14px 28px;
+            background: var(--color-accent);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .cta-button:hover {
+            background: var(--color-accent-hover);
+            transform: scale(1.02);
+        }
+
+        .trust-signal {
+            font-size: 13px;
+            color: var(--color-text-secondary);
+            margin-top: var(--spacing-sm);
+        }
+
+        /* Feature Cards */
+        .features {
+            max-width: var(--max-width);
+            margin: var(--spacing-xl) auto;
+            padding: 0 var(--spacing-md);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .feature-card {
+            background: #f5f5f7;
+            border-radius: 18px;
+            padding: var(--spacing-lg);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--color-accent);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .feature-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+            letter-spacing: -0.5px;
+        }
+
+        .feature-card p {
+            font-size: 15px;
+            color: var(--color-text-secondary);
+            line-height: 1.6;
+        }
+
+        /* Stats Section */
+        .stats {
+            max-width: var(--max-width);
+            margin: var(--spacing-xl) auto;
+            padding: var(--spacing-xl) var(--spacing-md);
+            text-align: center;
+            background: linear-gradient(135deg, #f5f5f7 0%, #e8e8ed 100%);
+            border-radius: 24px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .stat-item h4 {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--color-accent);
+            letter-spacing: -1px;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .stat-item p {
+            font-size: 16px;
+            color: var(--color-text-secondary);
+        }
+
+        /* How It Works */
+        .how-it-works {
+            max-width: var(--max-width);
+            margin: var(--spacing-xl) auto;
+            padding: 0 var(--spacing-md);
+            text-align: center;
+        }
+
+        .how-it-works h2 {
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 600;
+            letter-spacing: -1px;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .step {
+            position: relative;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: var(--color-accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            margin: 0 auto var(--spacing-sm);
+        }
+
+        .step h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .step p {
+            font-size: 15px;
+            color: var(--color-text-secondary);
+        }
+
+        /* Final CTA */
+        .final-cta {
+            max-width: 600px;
+            margin: var(--spacing-xxl) auto;
+            padding: var(--spacing-xl) var(--spacing-md);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 600;
+            letter-spacing: -1px;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .final-cta p {
+            font-size: 18px;
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--color-border);
+            padding: var(--spacing-lg) var(--spacing-md);
+            margin-top: var(--spacing-xxl);
+        }
+
+        .footer-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--spacing-md);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: var(--spacing-md);
+            flex-wrap: wrap;
+        }
+
+        .footer-link {
+            color: var(--color-text-secondary);
+            text-decoration: none;
+            font-size: 13px;
+            transition: opacity 0.2s;
+        }
+
+        .footer-link:hover {
+            opacity: 0.7;
+        }
+
+        .copyright {
+            font-size: 13px;
+            color: var(--color-text-secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: var(--spacing-sm);
+            }
+
+            .nav-link {
+                font-size: 12px;
+            }
+
+            .email-form {
+                flex-direction: column;
+                padding: var(--spacing-xs);
+            }
+
+            .cta-button {
+                width: 100%;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-md);
+            }
+
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Annotations for wireframe */
+        .annotation {
+            position: relative;
+        }
+
+        .annotation::after {
+            content: attr(data-note);
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ff3b30;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s;
+        }
+
+        .annotation:hover::after {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Klar for Norge</div>
+            <div class="nav-links">
+                <a href="#" class="nav-link">Exam Guides</a>
+                <a href="#" class="nav-link">Sample Questions</a>
+                <a href="#" class="nav-link">Pricing</a>
+                <button class="lang-toggle">EN / NO</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Pass Your Norwegian Citizenship Test</h1>
+        <p>Practice with real exam questions. Get your free demo mock exam and start preparing today.</p>
+        
+        <form class="email-form">
+            <input type="email" class="email-input" placeholder="Enter your email" required>
+            <button type="submit" class="cta-button">Get Free Demo</button>
+        </form>
+        
+        <p class="trust-signal">✓ No credit card required • 15 free questions • Available in NO & EN</p>
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">📝</div>
+            <h3>Real Exam Questions</h3>
+            <p>Practice with 400+ questions aligned with official Social Studies and Citizenship exams.</p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">💡</div>
+            <h3>Detailed Explanations</h3>
+            <p>Understand every answer with clear explanations and authoritative sources.</p>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Track Your Progress</h3>
+            <p>Monitor your readiness with personalized progress tracking and study plans.</p>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <h2 style="font-size: 32px; font-weight: 600; letter-spacing: -0.5px; margin-bottom: 8px;">Join thousands preparing for success</h2>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h4>600+</h4>
+                <p>Practice Questions</p>
+            </div>
+            <div class="stat-item">
+                <h4>6</h4>
+                <p>Full Mock Exams</p>
+            </div>
+            <div class="stat-item">
+                <h4>80%</h4>
+                <p>Pass Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <h2>How it works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Sign Up Free</h3>
+                <p>Enter your email and get instant access to your demo exam.</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Take Diagnostic</h3>
+                <p>Complete a quick quiz to assess your knowledge level.</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Practice & Learn</h3>
+                <p>Study with mock exams, questions, and personalized plans.</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Pass Your Exam</h3>
+                <p>Feel confident and ready on test day.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <h2>Ready to get started?</h2>
+        <p>Join thousands of immigrants preparing for their Norwegian citizenship test.</p>
+        
+        <form class="email-form">
+            <input type="email" class="email-input" placeholder="Enter your email" required>
+            <button type="submit" class="cta-button">Get Free Demo</button>
+        </form>
+        
+        <p class="trust-signal">Start practicing in minutes. No credit card required.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="copyright">© 2025 KlarForNorge. All rights reserved.</div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy</a>
+                <a href="#" class="footer-link">Terms</a>
+                <a href="#" class="footer-link">Contact</a>
+                <a href="#" class="footer-link">FAQ</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

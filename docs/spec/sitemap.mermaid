@@ -1,0 +1,243 @@
+%% KlarForNorge — Visual Sitemap (MVP)
+%% View this diagram at: https://mermaid.live
+
+flowchart TB
+  %% ============================================
+  %% MARKETING / SEO PAGES (Anonymous)
+  %% ============================================
+  subgraph Marketing["🌐 Marketing & SEO (/[locale]/)"]
+    direction TB
+    M0["🏠 Home<br/>/no/ | /en/"]
+    
+    M1["📚 Exam Guides<br/>/[locale]/exam-guides"]
+    M1a["📖 Social Studies Guide<br/>/[locale]/exam-guides/social-studies"]
+    M1b["📖 Citizenship Guide<br/>/[locale]/exam-guides/citizenship"]
+    
+    M2["❓ Sample Questions<br/>/[locale]/sample-questions"]
+    M2a["❓ Social Studies Samples<br/>/[locale]/sample-questions/social-studies"]
+    M2b["❓ Citizenship Samples<br/>/[locale]/sample-questions/citizenship"]
+    
+    M3["💰 Pricing<br/>/[locale]/pricing"]
+    M4["❔ FAQ<br/>/[locale]/faq"]
+    M5["📧 Contact<br/>/[locale]/contact"]
+    M6["ℹ️ About<br/>/[locale]/about"]
+    
+    M8["🔒 Privacy<br/>/[locale]/privacy"]
+    M9["📄 Terms<br/>/[locale]/terms"]
+    M10["💳 Refunds<br/>/[locale]/refunds"]
+    M11["🍪 Cookies<br/>/[locale]/cookies"]
+
+    M0 --> M1
+    M1 --> M1a
+    M1 --> M1b
+    M0 --> M2
+    M2 --> M2a
+    M2 --> M2b
+    M0 --> M3
+    M0 --> M4
+    M0 --> M5
+    M0 --> M6
+    M0 --> M8
+    M0 --> M9
+    M0 --> M10
+    M0 --> M11
+  end
+
+  %% ============================================
+  %% AUTH PAGES
+  %% ============================================
+  subgraph Auth["🔐 Authentication"]
+    direction TB
+    A1["🔑 Sign In<br/>/auth/sign-in"]
+    A2["✍️ Sign Up<br/>/auth/sign-up"]
+    A3["🔓 Forgot Password<br/>/auth/forgot-password"]
+    A4["🔄 Reset Password<br/>/auth/reset-password"]
+    A5["✉️ Verify Email<br/>/auth/verify-email"]
+    A6["✨ Magic Link<br/>/auth/magic-link"]
+  end
+
+  %% ============================================
+  %% APP (Authenticated Users)
+  %% ============================================
+  subgraph App["📱 App (Authenticated)"]
+    direction TB
+    
+    D0["🏠 Dashboard<br/>/app"]
+    E0["🎯 Exam Selector<br/>/app/exams"]
+    
+    subgraph Diagnostic["🔍 Diagnostic"]
+      DG0["▶️ Start Diagnostic<br/>/app/diagnostic/start"]
+      DG1["📊 Results<br/>/app/diagnostic/:sessionId/results"]
+    end
+    
+    subgraph StudyPlan["📅 Study Plan (Premium)"]
+      SP0["📋 Study Plan<br/>/app/study-plan"]
+      SP1["📖 Study Unit<br/>/app/study-plan/units/:unitId"]
+    end
+    
+    subgraph Questions["📚 Questions (Premium)"]
+      Q0["📚 Question Bank<br/>/app/questions"]
+      Q1["🔍 Search<br/>/app/questions/search"]
+      Q2["❓ Question Review<br/>/app/questions/:questionId"]
+      EX0["💡 Explanation<br/>/app/explanations/:questionId"]
+    end
+    
+    subgraph Mocks["📝 Mock Exams"]
+      Mx0["📝 Mocks Hub<br/>/app/mocks"]
+      Mx1["📋 Exam Mocks<br/>/app/mocks/:examSlug"]
+      Mx2["▶️ Start Mock<br/>/app/mocks/:examSlug/:mockId/start"]
+      Mx3["📊 Review Session<br/>/app/mocks/:examSlug/:sessionId/review"]
+    end
+    
+    subgraph Progress["📈 Progress (Premium)"]
+      B0["🔖 Bookmarks<br/>/app/bookmarks"]
+      P0["📊 Progress<br/>/app/progress"]
+      R0["✅ Readiness<br/>/app/readiness"]
+    end
+    
+    subgraph Settings["⚙️ Settings"]
+      S0["👤 Profile<br/>/app/settings/profile"]
+      S1["💳 Billing<br/>/app/settings/billing"]
+      CP["💰 Billing Portal<br/>/app/billing/portal"]
+    end
+
+    D0 --> E0
+    D0 --> Diagnostic
+    D0 --> Mocks
+    D0 --> Questions
+    D0 --> StudyPlan
+    D0 --> Progress
+    D0 --> Settings
+    
+    DG0 --> DG1
+    DG1 --> SP0
+    SP0 --> SP1
+    
+    Q0 --> Q1
+    Q0 --> Q2
+    Q2 --> EX0
+    
+    Mx0 --> Mx1
+    Mx1 --> Mx2
+    Mx2 --> Mx3
+    
+    S1 --> CP
+  end
+
+  %% ============================================
+  %% FREEMIUM & PAYWALL
+  %% ============================================
+  subgraph Freemium["🎁 Freemium & Paywall"]
+    direction TB
+    F0["🆓 Demo Mock<br/>/app/mocks/demo<br/>(15 questions, free)"]
+    F1["🔒 Paywall<br/>/paywall?from=..."]
+  end
+
+  %% ============================================
+  %% ADMIN (CMS)
+  %% ============================================
+  subgraph Admin["⚙️ Admin CMS (Role-based)"]
+    direction TB
+    ADM0["🏠 Admin Dashboard<br/>/admin"]
+    
+    subgraph AdminQuestions["❓ Questions"]
+      QADM0["📋 List Questions<br/>/admin/questions"]
+      QADM1["➕ New Question<br/>/admin/questions/new"]
+      QADM2["✏️ Edit Question<br/>/admin/questions/:id"]
+    end
+    
+    subgraph AdminLessons["📚 Lessons"]
+      LADM0["📋 List Lessons<br/>/admin/lessons"]
+      LADM1["➕ New Lesson<br/>/admin/lessons/new"]
+      LADM2["✏️ Edit Lesson<br/>/admin/lessons/:id"]
+    end
+    
+    TADM["🏷️ Taxonomy<br/>/admin/taxonomy"]
+    MADM["📝 Mock Exams<br/>/admin/mocks"]
+    CADM["📊 Analytics<br/>/admin/analytics"]
+    SADM["📎 Sources<br/>/admin/sources"]
+    
+    ADM0 --> AdminQuestions
+    ADM0 --> AdminLessons
+    ADM0 --> TADM
+    ADM0 --> MADM
+    ADM0 --> CADM
+    ADM0 --> SADM
+  end
+
+  %% ============================================
+  %% SYSTEM / UTILITY
+  %% ============================================
+  subgraph System["🔧 System & Utility"]
+    direction TB
+    U404["❌ 404 Not Found<br/>/404"]
+    U500["⚠️ 500 Error<br/>/500"]
+    UST["✅ Status<br/>/status"]
+    SM["🗺️ Sitemap<br/>/sitemap.xml"]
+    RB["🤖 Robots<br/>/robots.txt"]
+    WH["🔗 Stripe Webhook<br/>/api/webhooks/stripe"]
+    UN["📧 Unsubscribe<br/>/unsubscribe"]
+  end
+
+  %% ============================================
+  %% KEY USER FLOWS
+  %% ============================================
+  
+  %% Anonymous to Sign Up
+  M0 -.->|"Get Started"| A2
+  M3 -.->|"Choose Plan"| A2
+  
+  %% Sign Up to Onboarding
+  A2 ==>|"After signup"| A5
+  A5 ==>|"Email verified"| D0
+  
+  %% Sign In
+  M0 -.->|"Sign In"| A1
+  A1 ==>|"Authenticated"| D0
+  
+  %% Onboarding Flow
+  D0 ==>|"First time"| E0
+  E0 ==>|"Select exam"| DG0
+  DG0 ==>|"Complete"| DG1
+  DG1 ==>|"View plan"| SP0
+  
+  %% Free User Flow
+  D0 ==>|"Try demo"| F0
+  F0 ==>|"Complete demo"| F1
+  
+  %% Paywall Flow
+  SP0 -.->|"Not subscribed"| F1
+  Q0 -.->|"Not subscribed"| F1
+  Mx1 -.->|"Not subscribed"| F1
+  F1 -.->|"Upgrade"| M3
+  M3 -.->|"Checkout"| S1
+  
+  %% Subscriber Flow
+  D0 ==>|"Subscriber"| Mx0
+  Mx0 ==> Mx1
+  Mx1 ==> Mx2
+  Mx2 ==> Mx3
+  Mx3 -.->|"Review wrong"| Q2
+  Q2 ==> EX0
+  
+  %% Progress Tracking
+  D0 ==>|"Check progress"| P0
+  P0 ==> R0
+  
+  %% Admin Access
+  D0 -.->|"Admin role"| ADM0
+  
+  %% Billing
+  S1 ==> CP
+
+  %% ============================================
+  %% LEGEND
+  %% ============================================
+  classDef freeAccess fill:#d4edda,stroke:#28a745,stroke-width:2px
+  classDef premiumAccess fill:#fff3cd,stroke:#ffc107,stroke-width:2px
+  classDef adminAccess fill:#f8d7da,stroke:#dc3545,stroke-width:2px
+  
+  class D0,E0,DG0,DG1,Mx0,F0,S0,S1,CP freeAccess
+  class SP0,SP1,Q0,Q1,Q2,EX0,Mx1,Mx2,Mx3,B0,P0,R0 premiumAccess
+  class ADM0,QADM0,QADM1,QADM2,LADM0,LADM1,LADM2,TADM,MADM,CADM,SADM adminAccess
+
