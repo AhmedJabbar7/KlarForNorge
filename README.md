@@ -30,13 +30,16 @@ Open [http://localhost:3000](http://localhost:3000) (redirects to `/no`).
 ### Database (Supabase)
 
 1. Create a project in **eu-north-1 (Stockholm)**.
-2. Copy `.env.example` → `.env.local` and fill API keys.
-3. Apply `supabase/migrations/0001_init.sql`, `0002_rls.sql`, then `0003_grants.sql`.
+2. Copy `.env.example` → `.env.local` and fill API keys (+ Stripe for payments).
+3. Apply `supabase/migrations/0001_init.sql`, `0002_rls.sql`, `0003_grants.sql`, then `0004_entitlements_checkout_unique.sql`.
 4. Seed content: `npm run db:seed`
 5. Create a user in Authentication, then promote: `update profiles set role = 'admin' where id = '…';`
-6. Log in on the site with that **email + password** (dev `admin`/`admin` is removed).
+6. Log in on the site with that **email + password**.
 
-Full steps: [supabase/README.md](supabase/README.md) and [docs/SUPABASE_ENV_SETUP.md](docs/SUPABASE_ENV_SETUP.md).
+Payments (Stripe): see [docs/STRIPE_PAYWALL.md](docs/STRIPE_PAYWALL.md).  
+Goal checklist: [docs/GOAL_MONETIZABLE_BETA.md](docs/GOAL_MONETIZABLE_BETA.md) — run `npm run setup:stripe`.
+
+Full Supabase steps: [supabase/README.md](supabase/README.md) and [docs/SUPABASE_ENV_SETUP.md](docs/SUPABASE_ENV_SETUP.md).
 
 ### Useful paths
 

@@ -14,6 +14,7 @@ import {
   isValidExamDate,
   toIsoDate,
 } from "@/lib/pricing";
+import type { PaidPlanId } from "@/lib/plans";
 
 function BenefitList({ items, compact }: { items: string[]; compact?: boolean }) {
   return (
@@ -54,6 +55,8 @@ export function Pricing() {
   const t = useTranslations("pricing");
   const locale = useLocale();
   const [examDate, setExamDate] = useState("");
+  const [loadingPlan, setLoadingPlan] = useState<PaidPlanId | null>(null);
+  const [error, setError] = useState("");
 
   const today = useMemo(() => new Date(), []);
   const minDate = toIsoDate(today);
@@ -76,6 +79,54 @@ export function Pricing() {
         })
       : null;
 
+  function loginWithPlan(plan: PaidPlanId) {
+    const next = encodeURIComponent(`/#pricing`);
+    const planQ = encodeURIComponent(plan);
+    const examQ =
+      plan === "exam_package" && examDate
+        ? `&examDate=${encodeURIComponent(examDate)}`
+        : "";
+    window.location.href = `/${locale}/login?next=${next}&plan=${planQ}${examQ}`;
+  }
+
+  async function startCheckout(plan: PaidPlanId) {
+    setError("");
+    if (plan === "exam_package" && !examValid) {
+      setError(t("exam.dateError"));
+      return;
+    }
+
+    setLoadingPlan(plan);
+    try {
+      // Hit the API first — client getUser() can hang (esp. on LAN IP / blocked Supabase).
+      const res = await fetch("/api/stripe/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          plan,
+          examDate: plan === "exam_package" ? examDate : undefined,
+          locale,
+        }),
+      });
+      const data = (await res.json()) as { url?: string; error?: string };
+
+      if (res.status === 401) {
+        loginWithPlan(plan);
+        return;
+      }
+
+      if (!res.ok || !data.url) {
+        setError(data.error || t("checkoutError"));
+        return;
+      }
+      window.location.href = data.url;
+    } catch {
+      setError(t("checkoutError"));
+    } finally {
+      setLoadingPlan(null);
+    }
+  }
+
   return (
     <section id="pricing" className="scroll-mt-24 px-4 py-16 sm:px-6">
       <div className="mx-auto max-w-6xl text-center">
@@ -83,9 +134,16 @@ export function Pricing() {
           {t("title")}
         </h2>
         <p className="mt-3 font-semibold text-[var(--ink-muted)]">{t("subtitle")}</p>
+        {error && (
+          <p
+            className="mt-4 rounded-xl bg-[var(--red-soft)] px-3 py-2 text-sm font-bold text-[var(--red-dark)]"
+            role="alert"
+          >
+            {error}
+          </p>
+        )}
 
         <div className="mt-14 grid gap-5 lg:grid-cols-3 lg:items-stretch">
-          {/* 10 days */}
           <article className="card order-2 flex h-full flex-col border-b-4 border-[var(--blue)] text-left shadow-[0_6px_0_var(--border)] lg:order-1">
             <h3 className="text-2xl font-extrabold text-[var(--ink)]">{t("days10.title")}</h3>
             <p className="mt-1 font-semibold text-[var(--ink-muted)]">{t("days10.tagline")}</p>
@@ -95,13 +153,17 @@ export function Pricing() {
             <p className="mt-1 text-sm font-bold text-[var(--ink-muted)]">{t("oneTime")}</p>
             <BenefitList items={[...sharedBenefits, ...days10Extras]} />
             <div className="mt-auto pt-6">
-              <Link href="/signup" className="btn-3d btn-ghost inline-flex w-full">
-                {t("days10.cta")}
-              </Link>
+              <button
+                type="button"
+                className="btn-3d btn-ghost inline-flex w-full"
+                disabled={loadingPlan !== null}
+                onClick={() => void startCheckout("days_10")}
+              >
+                {loadingPlan === "days_10" ? t("checkoutLoading") : t("days10.cta")}
+              </button>
             </div>
           </article>
 
-          {/* Until exam — most popular */}
           <article className="relative order-1 flex h-full flex-col rounded-[var(--radius-card)] border-2 border-[var(--blue)] bg-white p-5 pt-7 text-left shadow-[0_8px_0_var(--blue-dark)] lg:order-2 lg:z-10">
             <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[var(--blue)] px-4 py-1 text-xs font-extrabold uppercase tracking-wide text-white shadow-[0_3px_0_var(--blue-dark)]">
               {t("exam.badge")}
@@ -159,13 +221,17 @@ export function Pricing() {
             </div>
 
             <div className="mt-auto pt-4">
-              <Link href="/signup" className="btn-3d btn-red inline-flex w-full">
-                {t("exam.cta")}
-              </Link>
+              <button
+                type="button"
+                className="btn-3d btn-red inline-flex w-full"
+                disabled={loadingPlan !== null}
+                onClick={() => void startCheckout("exam_package")}
+              >
+                {loadingPlan === "exam_package" ? t("checkoutLoading") : t("exam.cta")}
+              </button>
             </div>
           </article>
 
-          {/* 30 days */}
           <article className="card order-3 flex h-full flex-col border-b-4 border-[var(--blue)] text-left shadow-[0_6px_0_var(--border)]">
             <h3 className="text-2xl font-extrabold text-[var(--ink)]">{t("days30.title")}</h3>
             <p className="mt-1 font-semibold text-[var(--ink-muted)]">{t("days30.tagline")}</p>
@@ -175,12 +241,24 @@ export function Pricing() {
             <p className="mt-1 text-sm font-bold text-[var(--ink-muted)]">{t("oneTime")}</p>
             <BenefitList items={[...sharedBenefits, ...days30Extras]} />
             <div className="mt-auto pt-6">
-              <Link href="/signup" className="btn-3d btn-ghost inline-flex w-full">
-                {t("days30.cta")}
-              </Link>
+              <button
+                type="button"
+                className="btn-3d btn-ghost inline-flex w-full"
+                disabled={loadingPlan !== null}
+                onClick={() => void startCheckout("days_30")}
+              >
+                {loadingPlan === "days_30" ? t("checkoutLoading") : t("days30.cta")}
+              </button>
             </div>
           </article>
         </div>
+
+        <p className="mt-8 text-sm font-semibold text-[var(--ink-muted)]">
+          {t("alreadyPaid")}{" "}
+          <Link href="/classroom" className="font-extrabold text-[var(--blue)] hover:underline">
+            {t("goClassroom")}
+          </Link>
+        </p>
       </div>
     </section>
   );

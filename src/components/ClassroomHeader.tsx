@@ -26,6 +26,7 @@ export function ClassroomHeader() {
     { href: "/classroom/topics" as const, label: t("navRead") },
     { href: "/classroom/practice" as const, label: t("navPractice") },
     { href: "/classroom/exams" as const, label: t("navExam") },
+    { href: "/billing" as const, label: t("navBilling") },
   ];
 
   function isActive(href: string) {

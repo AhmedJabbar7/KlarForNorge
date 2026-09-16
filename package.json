@@ -7,6 +7,13 @@
     "build": "next build",
     "build:questions": "python scripts/question_bank/compile.py",
     "db:seed": "tsx scripts/db/seed-content.ts",
+    "test:plans": "tsx scripts/test-plans.ts",
+    "test:entitlement": "tsx scripts/test-entitlement-grant.ts",
+    "test:webhook": "tsx scripts/test-webhook-signed.ts",
+    "test:checkout": "tsx scripts/test-checkout-sessions.ts",
+    "verify:paywall": "tsx scripts/verify-paywall.ts",
+    "setup:stripe": "tsx scripts/setup-stripe.ts",
+    "stripe:listen": "node scripts/stripe-listen.mjs",
     "start": "next start",
     "lint": "eslint"
   },
@@ -17,7 +24,8 @@
     "next-intl": "^4.13.4",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "stripe": "^22.6.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

@@ -9,7 +9,12 @@ export function AppChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isClassroom = pathname === "/classroom" || pathname.startsWith("/classroom/");
   const isTry = pathname === "/try" || pathname.startsWith("/try/");
-  const isAuth = pathname === "/login" || pathname === "/signup";
+  const isAuth =
+    pathname === "/login" ||
+    pathname === "/signup" ||
+    pathname === "/forgot-password" ||
+    pathname === "/reset-password" ||
+    pathname.startsWith("/billing/");
 
   if (isClassroom) {
     return (

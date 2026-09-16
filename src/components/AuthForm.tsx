@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
+import { useSearchParams } from "next/navigation";
 import { Link, useRouter } from "@/i18n/navigation";
 import { createClient } from "@/lib/supabase/client";
+import { isPaidPlanId } from "@/lib/plans";
 
 export type AuthMode = "login" | "signup";
 
@@ -44,6 +46,7 @@ export function AuthForm({
   const t = useTranslations("auth");
   const locale = useLocale();
   const router = useRouter();
+  const searchParams = useSearchParams();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
@@ -55,9 +58,34 @@ export function AuthForm({
 
   const isLogin = mode === "login";
 
+  async function resumeCheckoutIfNeeded() {
+    const plan = searchParams.get("plan");
+    if (!plan || !isPaidPlanId(plan)) return false;
+    const examDate = searchParams.get("examDate") ?? undefined;
+    const res = await fetch("/api/stripe/checkout", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ plan, examDate, locale }),
+    });
+    const data = (await res.json()) as { url?: string };
+    if (res.ok && data.url) {
+      window.location.href = data.url;
+      return true;
+    }
+    return false;
+  }
+
   async function finishSuccess() {
     if (onSuccess) {
       onSuccess();
+      return;
+    }
+    if (await resumeCheckoutIfNeeded()) {
+      return;
+    }
+    const next = searchParams.get("next");
+    if (next && next.startsWith("/")) {
+      window.location.href = `/${locale}${next === "/" ? "" : next}`;
       return;
     }
     router.push("/classroom");
@@ -233,13 +261,12 @@ export function AuthForm({
       </button>
 
       {isLogin && (
-        <button
-          type="button"
+        <Link
+          href="/forgot-password"
           className="text-sm font-extrabold text-[var(--blue)] hover:underline"
-          onClick={() => setNotice(t("forgotSoon"))}
         >
           {t("forgot")}
-        </button>
+        </Link>
       )}
 
       {!isLogin && (

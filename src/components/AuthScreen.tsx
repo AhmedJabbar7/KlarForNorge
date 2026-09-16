@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { AuthForm, type AuthMode } from "./AuthForm";
@@ -20,7 +21,9 @@ export async function AuthScreen({ mode }: AuthScreenProps) {
           ×
         </Link>
         <div className="card border-b-4 px-5 py-8 sm:px-8">
-          <AuthForm mode={mode} />
+          <Suspense fallback={<div className="h-40 animate-pulse rounded-xl bg-[var(--border)]" />}>
+            <AuthForm mode={mode} />
+          </Suspense>
         </div>
       </div>
     </section>
