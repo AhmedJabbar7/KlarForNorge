@@ -10,17 +10,13 @@ export function SiteHeader() {
   const t = useTranslations("nav");
   const [open, setOpen] = useState(false);
 
-  const links = [
-    { href: "#exams" as const, label: t("examGuides") },
-    { href: "#quiz" as const, label: t("sampleQuestions") },
-    { href: "#features" as const, label: t("pricing") },
-  ];
+  const links = [{ href: "#exams" as const, label: t("examGuides") }];
 
   return (
     <header className="sticky top-0 z-50 border-b-2 border-[var(--border)] bg-[var(--snow)]/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <Link href="/" className="flex items-center gap-2 font-extrabold text-[var(--blue)]">
-          <VikingMascot size={36} className="shrink-0" />
+          <VikingMascot size={40} className="shrink-0" />
           <span className="text-lg tracking-tight">{t("brand")}</span>
         </Link>
 
@@ -35,9 +31,12 @@ export function SiteHeader() {
             </a>
           ))}
           <LanguageToggle />
-          <a href="#quiz" className="btn-3d btn-red !px-4 !py-2 !text-sm">
+          <Link href="/login" className="btn-3d btn-ghost !px-4 !py-2 !text-sm">
+            {t("signIn")}
+          </Link>
+          <Link href="/try" className="btn-3d btn-red !px-4 !py-2 !text-sm">
             {t("cta")}
-          </a>
+          </Link>
         </nav>
 
         <div className="flex items-center gap-2 md:hidden">
@@ -70,13 +69,20 @@ export function SiteHeader() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="#quiz"
-              className="btn-3d btn-red mt-2"
+            <Link
+              href="/login"
+              className="btn-3d btn-ghost mt-2"
+              onClick={() => setOpen(false)}
+            >
+              {t("signIn")}
+            </Link>
+            <Link
+              href="/try"
+              className="btn-3d btn-red"
               onClick={() => setOpen(false)}
             >
               {t("cta")}
-            </a>
+            </Link>
           </nav>
         </div>
       )}

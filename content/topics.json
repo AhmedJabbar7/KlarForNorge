@@ -1,0 +1,474 @@
+[
+  {
+    "id": "school-education",
+    "categoryId": "education-work",
+    "title": {
+      "no": "Skole og utdanning",
+      "en": "School and education"
+    },
+    "summary": {
+      "no": "Hvordan det norske utdanningssystemet er bygget opp, fra barnehage og grunnskole til videregående og høyere utdanning.",
+      "en": "How the Norwegian education system is structured, from kindergarten and primary school to upper secondary and higher education."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/school-and-education.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Opplæringsloven (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2023-06-09-30"
+      },
+      {
+        "label": "Utdanningsdirektoratet",
+        "url": "https://www.udir.no/"
+      },
+      {
+        "label": "Lånekassen",
+        "url": "https://lanekassen.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Skole og utdanning\n\nUtdanning er en sentral del av norsk samfunnsliv. Både samfunnskunnskapsprøven og statsborgerprøven forventer at du kjenner hovedtrekkene i systemet: hvem som har rett til hva, hva som er gratis, og hvordan skole og hjem samarbeider.\n\n### Barnehage og grunnskole\n\nMange barn går i **barnehage** før skolestart. Kommunene har et ansvar for barnehagetilbud. Barnehage er ikke det samme som skole, men den er en viktig del av oppveksten for mange familier.\n\n**Grunnskolen** er tiårig og består av barneskole (1.–7. trinn) og ungdomsskole (8.–10. trinn). Barn har både **rett og plikt** til grunnskoleopplæring. Offentlig grunnskole er **gratis**. De fleste barn går på offentlig skole nær der de bor. Det finnes også private skoler, men de er et mindretall.\n\nBarn starter vanligvis på skolen det året de fyller seks. Skolen skal gi et likeverdig tilbud uavhengig av familiens økonomi, kjønn eller bakgrunn. Elever som trenger ekstra støtte, har rett til tilpasset opplæring.\n\n### Videregående og høyere utdanning\n\nEtter grunnskolen har ungdom rett til **videregående opplæring**. Offentlig videregående skole er i hovedsak gratis. Elevene velger mellom studieforberedende og yrkesfaglige løp. Studieforberedende gir generelt studiekompetanse til universitet og høyskole. Yrkesfag leder ofte til fagbrev og arbeid, men kan også gi veier videre til høyere utdanning.\n\n**Høyere utdanning** ved offentlige universiteter og høyskoler har vanligvis ikke skolepenger som i mange andre land, men studentene betaler semesteravgift og må dekke egne bokostnader. Mange får støtte gjennom **Lånekassen** (statens lånekasse for utdanning).\n\n### Verdier og samarbeid\n\nNorsk skole bygger blant annet på likeverd, demokrati og respekt. Foreldre forventes å følge opp barnas skolegang og samarbeide med skolen. Opplæringen skal også gi digitale ferdigheter og evne til å vurdere informasjon.\n\nVoksne som mangler grunnskole eller videregående, kan ha rett til opplæring for voksne. Kommuner og fylkeskommuner har roller her. Mange nyankomne tar også norsk og samfunnskunnskap som del av introduksjonsprogram eller annen opplæring.\n\n### Tilpasset opplæring og likeverd\n\nNorsk skole skal være inkluderende. Elever med funksjonsnedsettelse eller særskilte behov har rett til tilrettelegging. Det er ikke vanlig med egne spesialskoler for de fleste; målet er at flest mulig går på nærskolen.\n\nKarakterer gis vanligvis fra ungdomsskolen. Karakterskalaen går fra 1 til 6, der 6 er best. Karakterene brukes blant annet ved søknad til videregående. Nasjonale prøver og eksamener brukes for å følge elevenes utvikling, men den daglige vurderingen skjer i klasserommet.\n\nUtdanningssystemet skal også bygge demokratisk deltakelse: elevråd, medbestemmelse og respekt for ulike meninger. Religions- og livssynsundervisning finnes i skolen, med regler for fritak. Skolen skal ikke drive forkynnelse, men gi kunnskap og fremme kritisk tenkning.\n\nFor voksne innvandrere er det viktig å vite at medbrakt utdanning kan vurderes, og at det finnes veier til godkjenning eller realkompetansevurdering. Sjekk NOKUT og fylkeskommunen for prosedyrer som gjelder deg.\n\n### Det du bør huske\n\n- Grunnskolen er tiårig, gratis og både rett og plikt\n- Offentlig videregående er i hovedsak gratis\n- Høyere utdanning har ofte lave semesteravgifter; Lånekassen kan gi støtte\n- Kommunen har ansvar for barnehage og grunnskole; fylkeskommunen for videregående\n- Skole–hjem-samarbeid er viktig",
+      "en": "## School and education\n\nEducation is central to Norwegian society. Both the social studies test and the citizenship test expect you to know the main structure: who has a right to what, what is free, and how school and home cooperate.\n\n### Kindergarten and primary school\n\nMany children attend **kindergarten** before school starts. Municipalities are responsible for kindergarten provision. Kindergarten is not the same as school, but it is an important part of childhood for many families.\n\n**Primary and lower secondary school** lasts ten years: primary (years 1–7) and lower secondary (years 8–10). Children have both a **right and a duty** to this education. Public primary and lower secondary school is **free**. Most children attend a public school near where they live. Private schools exist, but they are a minority.\n\nChildren usually start school the year they turn six. Schools should offer equal education regardless of family income, gender, or background. Pupils who need extra support have a right to adapted education.\n\n### Upper secondary and higher education\n\nAfter lower secondary school, young people have a right to **upper secondary education**. Public upper secondary school is mainly free. Pupils choose between general studies and vocational programmes. General studies typically lead to university admission. Vocational programmes often lead to a trade certificate and work, with pathways to higher education as well.\n\n**Higher education** at public universities and university colleges usually does not charge tuition the way many countries do, but students pay a semester fee and cover living costs. Many receive support through the **Norwegian State Educational Loan Fund (Lånekassen)**.\n\n### Values and cooperation\n\nNorwegian schools are built on values such as equality, democracy, and respect. Parents are expected to follow up on schooling and cooperate with the school. Education should also build digital skills and the ability to evaluate information.\n\nAdults who lack primary/lower secondary or upper secondary education may have a right to adult education. Municipalities and county authorities have roles here. Many newcomers also take Norwegian and social studies as part of an introduction programme or other training.\n\n### Adapted education and equality\n\nNorwegian schools should be inclusive. Pupils with disabilities or special needs have a right to adaptation. Separate special schools are not the norm for most children; the goal is that as many as possible attend their local school.\n\nGrades are usually given from lower secondary school. The scale runs from 1 to 6, where 6 is best. Grades are used when applying to upper secondary school. National tests and exams track development, but daily assessment happens in the classroom.\n\nThe education system should also build democratic participation: pupil councils, co-determination, and respect for different opinions. Religion and ethics teaching exists in school, with rules for exemption. School must not preach, but provide knowledge and promote critical thinking.\n\nFor adult immigrants it matters that prior education can be assessed, and that there are paths to recognition or prior learning assessment. Check NOKUT and the county authority for procedures that apply to you.\n\n### What to remember\n\n- Primary/lower secondary school is ten years, free, and both a right and a duty\n- Public upper secondary is mainly free\n- Higher education often has low semester fees; Lånekassen can help\n- Municipalities handle kindergarten and primary school; counties handle upper secondary\n- School–home cooperation matters"
+    }
+  },
+  {
+    "id": "working-life",
+    "categoryId": "education-work",
+    "title": {
+      "no": "Arbeidsliv",
+      "en": "Working life"
+    },
+    "summary": {
+      "no": "Rettigheter og plikter i arbeidslivet, fagforeninger, skatt og NAVs rolle i velferden.",
+      "en": "Rights and duties at work, unions, tax, and NAV’s role in the welfare system."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/working-life.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Arbeidsmiljøloven (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2005-06-17-62"
+      },
+      {
+        "label": "NAV",
+        "url": "https://www.nav.no/"
+      },
+      {
+        "label": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Arbeidsliv\n\nI Norge er det et mål at flest mulig voksne skal være i arbeid. Arbeid gir inntekt, fellesskap og skatteinntekter som finansierer velferden. På prøvene er det nyttig å kjenne til arbeidsmiljø, fagorganisering, skatt og NAV.\n\n### Rettigheter og plikter på jobb\n\n**Arbeidsmiljøloven** beskytter arbeidstakere. Den handler blant annet om arbeidstid, ferie, permisjon, sikkerhet og et forsvarlig arbeidsmiljø. Arbeidsgiver har plikt til å følge loven. Arbeidstaker har plikt til å gjøre jobben, følge sikkerhetsregler og bidra til et godt arbeidsmiljø.\n\nMange arbeidsforhold er regulert gjennom **tariffavtaler** mellom arbeidsgiverorganisasjoner og fagforeninger. Fagforeninger forhandler lønn og vilkår, og kan hjelpe medlemmer i konflikter. Det er lovlig å være medlem i en fagforening.\n\n### Skatt og velferd\n\nNår du jobber, betaler du vanligvis **skatt** av inntekten. Skatt og avgifter finansierer blant annet skole, helse, politi og trygdeordninger. Norge har et progressivt skattesystem: høyere inntekt kan gi høyere skattesats. Eksakte satser endres over tid, så husk prinsippet heller enn tall.\n\nNorge kalles ofte en **velferdsstat**: offentlige ordninger skal gi trygghet ved sykdom, arbeidsledighet, alderdom og omsorg for barn. Velferden avhenger av at mange arbeider og betaler skatt.\n\n### NAV\n\n**NAV** (Arbeids- og velferdsforvaltningen) hjelper blant annet med arbeid, sykepenger, dagpenger, foreldrepenger, pensjon og andre ytelser. Hver kommune har et NAV-kontor. NAV vurderer om vilkårene for en ytelse er oppfylt. Beløp og detaljerte regler endres, så bruk alltid offisiell informasjon for din egen sak.\n\n### Å finne og beholde jobb\n\nJobber utlyses ofte digitalt. CV, attest, språk og formell kompetanse teller. Diskriminering i arbeidslivet er forbudt. Mange yrker krever dokumentert kompetanse eller autorisasjon. Introduksjonsprogram og norskopplæring kan hjelpe nyankomne inn i arbeid.\n\n### Den norske arbeidslivsmodellen\n\nNorge beskrives ofte med en trepartssamarbeid-modell: staten, arbeidsgiverorganisasjoner og fagforeninger samarbeider om viktige spørsmål. Dette har bidratt til relativt stabile arbeidsforhold og forutsigbare lønnsforhandlinger, selv om det også finnes konflikter og streikerett.\n\nArbeidstid er regulert. Mange har rett til ferie med lønn. Ved sykdom kan du ha rett til sykepenger etter vilkår. Ved permittering eller ledighet kan dagpenger være aktuelt. Alle slike ordninger har krav til medlemskap i folketrygden, botid eller inntekt — derfor må du sjekke NAV for din situasjon.\n\nUtenlandske arbeidstakere har også rettigheter. Ulovlig arbeid, sosial dumping og utnytting er problemer myndighetene bekjemper. Arbeidstilsynet fører tilsyn med arbeidsmiljøet. Hvis du mistenker brudd på loven, kan du søke råd hos fagforening, Arbeidstilsynet eller rettshjelp.\n\nSkatteetaten og Altinn er viktige digitale innganger for skattemelding og arbeidsgiverforhold. Hold orden på kontrakt, lønnsslipp og skattekort.\n\n### Det du bør huske\n\n- Arbeidsmiljøloven beskytter arbeidstakere\n- Fagforeninger og tariffavtaler er vanlige\n- Skatt finansierer velferd\n- NAV hjelper med arbeid og mange trygdeytelser\n- Diskriminering på jobb er forbudt",
+      "en": "## Working life\n\nIn Norway the goal is that as many adults as possible should work. Work provides income, community, and tax revenue that funds welfare. For the exams it helps to know workplace rules, unions, tax, and NAV.\n\n### Rights and duties at work\n\nThe **Working Environment Act** protects employees. It covers working hours, holiday, leave, safety, and a sound working environment. Employers must follow the law. Employees must do their job, follow safety rules, and contribute to a good workplace.\n\nMany jobs are regulated by **collective agreements** between employer organisations and trade unions. Unions negotiate pay and conditions and can support members in disputes. Membership in a trade union is legal.\n\n### Tax and welfare\n\nWhen you work, you usually pay **tax** on income. Taxes and fees fund school, health care, police, and social benefits. Norway has a progressive tax system: higher income can mean a higher tax rate. Exact rates change over time, so remember the principle rather than figures.\n\nNorway is often called a **welfare state**: public schemes should provide security in illness, unemployment, old age, and childcare. Welfare depends on many people working and paying tax.\n\n### NAV\n\n**NAV** (the Norwegian Labour and Welfare Administration) helps with work, sick pay, unemployment benefits, parental benefits, pensions, and other benefits. Every municipality has a NAV office. NAV checks whether the conditions for a benefit are met. Amounts and detailed rules change, so always use official information for your own case.\n\n### Finding and keeping a job\n\nJobs are often advertised online. CVs, references, language skills, and formal qualifications matter. Discrimination at work is illegal. Many occupations require documented competence or authorisation. Introduction programmes and Norwegian language training can help newcomers into work.\n\n### The Norwegian labour market model\n\nNorway is often described with a tripartite model: the state, employer organisations, and trade unions cooperate on important issues. This has contributed to relatively stable working conditions and predictable wage bargaining, even though conflicts and the right to strike also exist.\n\nWorking hours are regulated. Many people have a right to paid holiday. In illness you may be entitled to sick pay under conditions. In layoffs or unemployment, unemployment benefit may apply. All such schemes have requirements about National Insurance membership, residence, or income — so check NAV for your situation.\n\nForeign workers also have rights. Illegal work, social dumping, and exploitation are problems the authorities combat. The Labour Inspection Authority supervises the working environment. If you suspect breaches of the law, seek advice from a union, the Labour Inspection Authority, or legal aid.\n\nThe Tax Administration and Altinn are important digital gateways for tax returns and employer matters. Keep your contract, payslips, and tax deduction card in order.\n\n### What to remember\n\n- The Working Environment Act protects employees\n- Unions and collective agreements are common\n- Tax funds welfare\n- NAV helps with work and many social benefits\n- Discrimination at work is illegal"
+    }
+  },
+  {
+    "id": "critical-thinking",
+    "categoryId": "education-work",
+    "title": {
+      "no": "Kritisk tenkning og digital dømmekraft",
+      "en": "Critical thinking and digital judgement"
+    },
+    "summary": {
+      "no": "Hvordan vurdere informasjon, kilder og digitale tjenester trygt i det norske samfunnet.",
+      "en": "How to evaluate information, sources, and digital services safely in Norwegian society."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/critical-thinking-and-digital-judgement.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Norges nasjonale strategi for kunstig intelligens / Digdir",
+        "url": "https://www.digdir.no/"
+      },
+      {
+        "label": "Datatilsynet",
+        "url": "https://www.datatilsynet.no/"
+      },
+      {
+        "label": "Norges Domstoler / politiet om nettsvindel",
+        "url": "https://www.politiet.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Kritisk tenkning og digital dømmekraft\n\nEt moderne demokrati krever at innbyggere kan vurdere informasjon. På prøvene handler dette om å skille fakta fra mening, sjekke kilder og bruke digitale tjenester på en trygg måte.\n\n### Hva er kritisk tenkning?\n\n**Kritisk tenkning** betyr å stille spørsmål: Hvem sier dette? Hva er hensikten? Er påstanden støttet av fakta? Stemmer det med andre pålitelige kilder? Du skal ikke tro på noe bare fordi det står på nettet, i en chat eller i en reklame.\n\nI norsk samfunnsliv møter du både offisiell informasjon (kommune, NAV, Skatteetaten, politi) og uoffisielle meninger. Offisielle nettsider er vanligvis beste sted for regler som gjelder deg.\n\n### Digitale tjenester i Norge\n\nMange offentlige tjenester er digitale: bank-ID, Altinn, helsenorge.no, NAV og kommunale portaler. Du trenger ofte **elektronisk ID** for å logge inn. Passord, BankID og personopplysninger må beskyttes. Ikke del koder eller PIN med andre.\n\nPersonvern er viktig. **Personopplysninger** skal behandles etter lov. Du har rettigheter knyttet til egne data, og offentlige organer har plikter. Datatilsynet er tilsynsmyndighet for personvern.\n\n### Desinformasjon, reklame og svindel\n\nFalske nyheter, manipulert innhold og svindel forsøk er vanlige. Vær ekstra forsiktig med:\n- meldinger som ber deg klikke raskt eller betale\n- «venner» som ber om penger på uvanlig måte\n- tilbud som høres for gode ut til å være sanne\n\nSjekk avsender, adresse og kontaktinformasjon. Ved mistanke om svindel kan du kontakte banken og politiet. Ved akutte nødsituasjoner brukes de vanlige nødnumrene.\n\n### Medborgerskap\n\nKritisk tenkning handler også om demokrati: å kunne diskutere, lytte og respektere andres rett til meninger uten å akseptere hat eller ulovlige handlinger. Ytringsfrihet er sterk i Norge, men den er ikke uten grenser (for eksempel trusler og diskriminering).\n\n### Offentlig informasjon og medier\n\nNorge har en fri presse. Journalister skal kunne grave i maktmisbruk, men må også følge presseetikk. Som leser bør du skille mellom nyheter, kommentarer og reklame. Flere uavhengige kilder gir bedre bilde enn én viral video.\n\nOffentlige myndigheter skal gi informasjon etter offentlighetsloven, med unntak for taushetsbelagte opplysninger. Du kan ofte be om innsyn i dokumenter. Samtidig har du taushetsplikt i noen roller, for eksempel i helse- og barnevernssaker.\n\nKunstig intelligens og algoritmer påvirker hva du ser på nett. Vær bevisst på at anbefalingssystemer kan forsterke fordommer. Når du bruker offentlige digitale tjenester, logg ut på delte maskiner og vær varsom med vedlegg i e-post.\n\nBarn og unge har særlig behov for digital trygghet. Foreldre og skole deler ansvar for opplæring i nettvett, men den enkelte må også øve dømmekraft.\n\n### Det du bør huske\n\n- Still spørsmål til kilder og hensikt\n- Bruk offisielle nettsider for regler som gjelder deg\n- Beskytt BankID, passord og personopplysninger\n- Vær skeptisk til raske pengekrav og «for gode» tilbud\n- Ytringsfrihet gjelder, men hat og trusler er ikke tillatt",
+      "en": "## Critical thinking and digital judgement\n\nA modern democracy needs people who can evaluate information. For the exams this means separating facts from opinions, checking sources, and using digital services safely.\n\n### What is critical thinking?\n\n**Critical thinking** means asking questions: Who is saying this? What is the purpose? Is the claim backed by facts? Does it match other reliable sources? Do not believe something only because it appears online, in a chat, or in an advert.\n\nIn Norwegian society you meet both official information (municipality, NAV, the Tax Administration, the police) and unofficial opinions. Official websites are usually the best place for rules that apply to you.\n\n### Digital services in Norway\n\nMany public services are digital: BankID, Altinn, helsenorge.no, NAV, and municipal portals. You often need **electronic ID** to log in. Passwords, BankID, and personal data must be protected. Never share codes or PINs with others.\n\nPrivacy matters. **Personal data** must be processed according to law. You have rights over your own data, and public bodies have duties. The Norwegian Data Protection Authority supervises privacy rules.\n\n### Disinformation, advertising, and fraud\n\nFake news, manipulated content, and fraud attempts are common. Be especially careful with:\n- messages that push you to click or pay quickly\n- “friends” asking for money in unusual ways\n- offers that sound too good to be true\n\nCheck the sender, address, and contact details. If you suspect fraud, contact your bank and the police. In real emergencies use the normal emergency numbers.\n\n### Citizenship\n\nCritical thinking is also about democracy: being able to discuss, listen, and respect others’ right to opinions without accepting hate or illegal acts. Freedom of expression is strong in Norway, but it is not unlimited (for example threats and discrimination).\n\n### Public information and the media\n\nNorway has a free press. Journalists should be able to investigate abuse of power, but must also follow press ethics. As a reader you should separate news, comment, and advertising. Several independent sources give a better picture than one viral video.\n\nPublic authorities must provide information under the Freedom of Information Act, with exceptions for confidential data. You can often request access to documents. At the same time you may have a duty of confidentiality in some roles, for example in health and child welfare cases.\n\nArtificial intelligence and algorithms affect what you see online. Be aware that recommendation systems can reinforce prejudice. When using public digital services, log out on shared devices and be careful with email attachments.\n\nChildren and young people especially need digital safety. Parents and schools share responsibility for teaching online judgement, but each person must also practise it.\n\n### What to remember\n\n- Question sources and motives\n- Use official websites for rules that apply to you\n- Protect BankID, passwords, and personal data\n- Be sceptical of urgent money requests and “too good” offers\n- Free speech applies, but hate and threats are not allowed"
+    }
+  },
+  {
+    "id": "new-in-norway",
+    "categoryId": "family-health",
+    "title": {
+      "no": "Ny i Norge",
+      "en": "New in Norway"
+    },
+    "summary": {
+      "no": "Praktiske sider ved å etablere seg: kommune, ID-nummer, bolig, språk og introduksjon.",
+      "en": "Practical sides of settling in: municipality, ID numbers, housing, language, and introduction."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/new-in-norway.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "IMDi",
+        "url": "https://www.imdi.no/"
+      },
+      {
+        "label": "UDI",
+        "url": "https://www.udi.no/"
+      },
+      {
+        "label": "Skatteetaten – folkeregister",
+        "url": "https://www.skatteetaten.no/person/folkeregister/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Ny i Norge\n\nÅ komme til Norge betyr ofte å lære nye regler, systemer og forventninger. Temaet «Ny i Norge» handler om praktisk samfunnskunnskap: hvor du hører hjemme administrativt, hvilke papirer som trengs, og hvordan hverdagen er organisert.\n\n### Kommune og offentlig kontakt\n\nNorge er delt inn i **kommuner** og **fylker**. Kommunen er nærmeste offentlige myndighet for mange tjenester: barnehage, grunnskole, sosialhjelp, lokal helse og planlegging. Du bør vite hvilken kommune du bor i, og bruke kommunens nettsider eller servicesenter.\n\nMange offentlige tjenester krever **fødselsnummer** eller **D-nummer**. Disse brukes blant annet til skatt, bank, helse og NAV. Opplysninger om deg føres i folkeregisteret. Hold adressen oppdatert.\n\n### Bolig, økonomi og hverdag\n\nDe fleste leier eller eier bolig. Leiekontrakter er vanlige, og både leietaker og utleier har rettigheter og plikter. Strøm, internett og forsikring er typiske tilleggskostnader. Norge har høye levekostnader sammenliknet med mange land, og mange husstander har to inntekter.\n\nBankkonto krever vanligvis norsk identifikasjonsnummer. Lønn og ytelser utbetales som regel til konto. Digitale betalingsløsninger er svært vanlige.\n\n### Språk, arbeid og introduksjon\n\nNorsk språk åpner dører til arbeid, utdanning og sosialt liv. Mange har rett eller plikt til opplæring i norsk og samfunnskunnskap etter integreringsregelverket. **Introduksjonsprogram** kan omfatte språk, samfunnskunnskap og tiltak mot arbeid eller utdanning. Reglene avhenger av oppholdsgrunnlag og alder — sjekk IMDi, UDI og kommunen for din situasjon.\n\n### Normer i hverdagen\n\nPunktlighet, likeverd og respekt for lover er sterke forventninger. Det er vanlig at både kvinner og menn deltar i arbeidslivet. Offentlige ansatte skal behandle folk likt. Du kan klage på mange offentlige vedtak etter faste regler.\n\n### Helse, skole og nærmiljø for nyankomne\n\nNår du er ny, er det lurt å registrere deg hos fastlege, finne nærmeste skole eller barnehage, og lære hvordan søppel, kollektivtrafikk og brannvern fungerer lokalt. Kommunen og frivillige organisasjoner tilbyr ofte språkkafé, aktivitetsgrupper og veiledning.\n\nBoligmarkedet kan være krevende. Les leiekontrakten, forstå depositum og oppsigelsestid, og vær forsiktig med avtaler uten skriftlighet. Husleietvistutvalget kan hjelpe i noen konflikter mellom leietaker og utleier.\n\nOppholdstillatelse, statsborgerskap og familiegjenforening følger egne regler hos UDI. Denne leksjonen erstatter ikke juridisk rådgivning. Bruk UDI, politiets utlendingsenhet og kommunen for sakene dine, og vær kritisk til betalte «agenter» som lover snarveier.\n\nSosialt nettverk tar tid. Mange får venner gjennom jobb, skole, idrettslag og dugnad. Likestilling og respekt for personlige grenser er forventet i møte med kolleger og naboer.\n\n### Det du bør huske\n\n- Kommunen er viktig for lokale tjenester\n- Fødselsnummer eller D-nummer trengs til mange tjenester\n- Adresse i folkeregisteret bør være oppdatert\n- Norsk språk og introduksjonsopplæring hjelper integrering\n- Rettigheter og plikter avhenger av oppholdsgrunnlag — sjekk offisielle kilder",
+      "en": "## New in Norway\n\nMoving to Norway often means learning new rules, systems, and expectations. “New in Norway” is practical civic knowledge: where you belong administratively, which documents you need, and how everyday life is organised.\n\n### Municipality and public contact\n\nNorway is divided into **municipalities** and **counties**. The municipality is the closest public authority for many services: kindergarten, primary school, social assistance, local health, and planning. Know which municipality you live in, and use its website or service centre.\n\nMany public services require a **national identity number** or a **D-number**. These are used for tax, banking, health, and NAV, among other things. Your details are recorded in the National Population Register. Keep your address up to date.\n\n### Housing, money, and daily life\n\nMost people rent or own a home. Tenancy contracts are common, and both tenants and landlords have rights and duties. Electricity, internet, and insurance are typical extra costs. Norway has high living costs compared with many countries, and many households have two incomes.\n\nA bank account usually requires a Norwegian identity number. Wages and benefits are normally paid into an account. Digital payments are very common.\n\n### Language, work, and introduction\n\nNorwegian opens doors to work, education, and social life. Many people have a right or a duty to Norwegian language and social studies training under the Integration Act framework. An **introduction programme** may include language, social studies, and measures toward work or education. Rules depend on residence basis and age — check IMDi, UDI, and your municipality for your situation.\n\n### Everyday norms\n\nPunctuality, equality, and respect for the law are strong expectations. It is common for both women and men to take part in working life. Public employees must treat people equally. You can appeal many public decisions under set rules.\n\n### Health, school, and local life for newcomers\n\nWhen you are new, it helps to register with a GP, find the nearest school or kindergarten, and learn how waste, public transport, and fire safety work locally. Municipalities and voluntary organisations often offer language cafés, activity groups, and guidance.\n\nThe housing market can be demanding. Read the tenancy contract, understand the deposit and notice period, and be careful with agreements that are not in writing. The Rent Disputes Tribunal can help in some conflicts between tenant and landlord.\n\nResidence permits, citizenship, and family immigration follow separate rules at UDI. This lesson does not replace legal advice. Use UDI, the police immigration unit, and the municipality for your cases, and be critical of paid agents who promise shortcuts.\n\nA social network takes time. Many people make friends through work, school, sports clubs, and dugnad. Equality and respect for personal boundaries are expected with colleagues and neighbours.\n\n### What to remember\n\n- The municipality matters for local services\n- A national ID number or D-number is needed for many services\n- Keep your Population Register address updated\n- Norwegian language and introduction training support integration\n- Rights and duties depend on residence status — check official sources"
+    }
+  },
+  {
+    "id": "families",
+    "categoryId": "family-health",
+    "title": {
+      "no": "Familier",
+      "en": "Families"
+    },
+    "summary": {
+      "no": "Familieformer, likestilling, barns rettigheter og foreldreansvar i Norge.",
+      "en": "Family forms, equality, children’s rights, and parental responsibility in Norway."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/families.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Barneloven (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/1981-04-08-7"
+      },
+      {
+        "label": "Likestillings- og diskrimineringsloven (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2017-06-16-51"
+      },
+      {
+        "label": "Barneombudet",
+        "url": "https://www.barneombudet.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Familier\n\nFamilielivet i Norge kan se ulikt ut, men noen verdier går igjen: barns rettigheter, likestilling mellom kjønnene, og at vold i nære relasjoner er forbudt.\n\n### Ulike familieformer\n\nMange lever i ekteskap, samboerskap eller som aleneforeldre. **Samboere** er vanlige, og mange får barn uten å være gift. Likekjønnede par kan gifte seg. Familien er privat, men staten setter rammer gjennom lover om ekteskap, barn, arv og barnevern.\n\nMyndighetsalderen er **18 år**. Da kan du blant annet stemme ved valg (hvis du har stemmerett), inngå de fleste avtaler selv og ta førerkort etter reglene.\n\n### Likestilling og omsorg\n\n**Likestilling** mellom kvinner og menn er en sentral verdi. Begge forventes ofte å delta i både arbeid og omsorg for barn. Foreldrepermisjon finnes for å gjøre det mulig å være hjemme med barn i en periode. Ordningene har detaljerte regler om deling og vilkår; sjekk NAV for aktuelle regler.\n\nHusarbeid og omsorg er fortsatt ujevnt fordelt i praksis i mange hjem, men normen er at ansvaret skal deles.\n\n### Barns rettigheter\n\nBarn har egne rettigheter. De har rett til omsorg, utdanning og beskyttelse mot vold og omsorgssvikt. Foreldre har **foreldreansvar**: plikt til å sørge for barnet og rett til å ta viktige beslutninger. Ved samlivsbrudd skal barnets beste veie tungt.\n\nHvis barn farer ille, kan barnevernet gripe inn. Målet er å beskytte barnet. Familien kan også få hjelpetiltak. Vold mot barn og partner er straffbart.\n\n### Skole og hjem\n\nForeldre forventes å følge opp barnehage og skole. Samarbeid mellom hjem og skole er en del av norsk oppvekstkultur. Barn skal ikke brukes som tolk i alvorlige offentlige saker når det finnes alternativer.\n\n### Samlivsbrudd, arv og økonomisk trygghet\n\nVed samlivsbrudd skal foreldre samarbeide om barnas bosted, samvær og forsørgelse. Hvis de ikke blir enige, kan familievernkontor, mekling og domstol bli aktuelle. Barn har rett til å bli hørt i saker som gjelder dem, tilpasset alder og modenhet.\n\nØkonomisk er det vanlig at begge voksne har egen inntekt og egen konto, samtidig som familien deler fellesutgifter. Barnetrygd er ment å bidra til barnets forsørgelse. Ved behov kan det finnes andre støtter via NAV, etter vilkår.\n\nEkteskap og samboerskap har ulike rettsvirkninger for arv og bolig. Det er lurt å sette seg inn i forskjellene, særlig ved felles bolig og felles barn. Advokat eller offentlige informasjonssider kan forklare uten at du trenger å huske alle detaljer til prøven.\n\nHomofile og lesbiske har samme rett til ekteskap som andre. Diskriminering på grunn av seksuell orientering er forbudt.\n\n### Det du bør huske\n\n- Likestilling er en sentral verdi i familielivet\n- Myndighetsalder er 18 år\n- Barn har rett til omsorg, utdanning og beskyttelse\n- Vold i nære relasjoner er forbudt\n- Barnevernet kan gripe inn for å beskytte barn",
+      "en": "## Families\n\nFamily life in Norway can look different from family to family, but some values recur: children’s rights, gender equality, and a ban on domestic violence.\n\n### Different family forms\n\nMany people live in marriage, cohabitation, or as single parents. **Cohabiting partners** are common, and many have children without marrying. Same-sex couples can marry. The family is private, but the state sets a framework through laws on marriage, children, inheritance, and child welfare.\n\nThe age of majority is **18**. Then you can, among other things, vote in elections (if you have the right to vote), enter most contracts yourself, and take a driving test under the rules.\n\n### Equality and care\n\n**Equality** between women and men is a core value. Both are often expected to take part in work and in caring for children. Parental leave exists so parents can stay home with a child for a period. Schemes have detailed rules on sharing and conditions; check NAV for current rules.\n\nHousework and care are still uneven in practice in many homes, but the norm is that responsibility should be shared.\n\n### Children’s rights\n\nChildren have their own rights. They have a right to care, education, and protection from violence and neglect. Parents have **parental responsibility**: a duty to care for the child and a right to make important decisions. After a break-up, the child’s best interests weigh heavily.\n\nIf a child is at risk, the child welfare service can intervene. The goal is to protect the child. Families may also receive supportive measures. Violence against children and partners is a criminal offence.\n\n### School and home\n\nParents are expected to follow up kindergarten and school. Cooperation between home and school is part of Norwegian childhood culture. Children should not be used as interpreters in serious public matters when alternatives exist.\n\n### Break-ups, inheritance, and economic security\n\nAfter a break-up, parents must cooperate on children’s residence, contact, and support. If they cannot agree, the family counselling office, mediation, and the courts may become relevant. Children have a right to be heard in matters that affect them, adapted to age and maturity.\n\nFinancially it is common for both adults to have their own income and account, while the family shares joint expenses. Child benefit is meant to help support the child. Other NAV supports may exist depending on conditions.\n\nMarriage and cohabitation have different legal effects for inheritance and housing. It is wise to learn the differences, especially with a shared home and shared children. A lawyer or official information pages can explain without you needing every detail for the exam.\n\nGay and lesbian people have the same right to marry as others. Discrimination based on sexual orientation is illegal.\n\n### What to remember\n\n- Equality is a core value in family life\n- The age of majority is 18\n- Children have a right to care, education, and protection\n- Domestic violence is illegal\n- Child welfare services can intervene to protect children"
+    }
+  },
+  {
+    "id": "leisure",
+    "categoryId": "family-health",
+    "title": {
+      "no": "Fritidsaktiviteter",
+      "en": "Leisure activities"
+    },
+    "summary": {
+      "no": "Fritid, friluftsliv, idrett, dugnad og merkedager som 17. mai.",
+      "en": "Leisure, outdoor life, sports, voluntary work, and celebration days such as 17 May."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/leisure-activities.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Miljødirektoratet – allemannsretten",
+        "url": "https://www.miljodirektoratet.no/"
+      },
+      {
+        "label": "Stortinget – 17. mai / grunnloven",
+        "url": "https://www.stortinget.no/"
+      },
+      {
+        "label": "Frivillighet Norge",
+        "url": "https://www.frivillighetnorge.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Fritidsaktiviteter\n\nFritid er viktig i norsk kultur. Mange bruker tid på idrett, friluftsliv, foreningsliv og frivillig arbeid. På prøvene dukker ofte **allemannsretten**, **dugnad** og **17. mai** opp.\n\n### Friluftsliv og allemannsretten\n\n**Friluftsliv** betyr å være ute i naturen: gå tur, ski, fiske eller bare være ute. **Allemannsretten** gir rett til å ferdes og oppholde seg i utmark, med plikt til å vise hensyn til natur, dyr og grunneiere. Du skal ikke etterlate søppel, og det gjelder begrensninger nær hus og dyrket mark. Reglene er mer detaljerte enn slagordet «alle kan gå overalt».\n\n### Idrett, kultur og foreninger\n\nIdrettslag, kor, speidergrupper og kulturskoler er vanlige. Barn og unge deltar ofte i organiserte aktiviteter. Mange aktiviteter drives av frivillige. Det er vanlig å betale medlemskontingent.\n\nBibliotek er offentlige og gratis å bruke for lån av bøker. Kulturtilbud varierer mellom kommuner.\n\n### Dugnad og frivillighet\n\n**Dugnad** er frivillig, felles innsats for et lag, en skole, et borettslag eller et nabolag — for eksempel å rydde, male eller arrangere en aktivitet. Dugnad bygger fellesskap og holder kostnader nede. Det er en sterk kulturell forventning i mange miljøer, men det er ikke en lovpålagt straff hvis du ikke deltar.\n\n### Merkedager\n\n**17. mai** er Norges nasjonaldag og feirer grunnloven fra 1814. Dagen markeres med tog, flagg, bunad eller finere klær, og barn står sentralt i feiringen. Andre merkedager inkluderer blant annet 1. mai (arbeiderbevegelsen) og 8. mai (frigjøringsdagen etter andre verdenskrig).\n\nReligion og livssyn er frie. Folk feirer ulike høytider, og det offentlige skal være nøytralt i den forstand at alle har religionsfrihet.\n\n### Kultur, inkludering og nærmiljø\n\nFritidsaktiviteter er også en vei inn i samfunnet for nyankomne. Mange idrettslag og kulturlag ønsker nye medlemmer. Noen kommuner har tilskudd eller utstyrslån som gjør det billigere for barn å delta. Spør lokalidretten eller kulturskolen.\n\nFriluftsliv krever kunnskap om vær og sikkerhet, særlig i fjellet. Redningstjenesten og turforeninger gir råd. Allemannsretten fritar deg ikke fra ansvar hvis du etterlater spor eller forstyrrer dyr i sårbare perioder.\n\nFestdager og merkedager skaper felles referanser. Samtidig er Norge et mangfoldig samfunn: ikke alle feirer det samme, og det er greit. Respekt for andres tro og tradisjoner er en del av fritidskulturen.\n\nAlkoholsalg er regulert, og aldersgrenser gjelder. Narkotika er forbudt. Rus kan påvirke både helse og fritidsliv, og hjelpetilbud finnes via kommunen og spesialisthelsetjenesten.\n\n### Det du bør huske\n\n- Allemannsretten gir rettigheter og plikter i naturen\n- Idrett og foreningsliv er vanlige fritidsformer\n- Dugnad er frivillig fellesinnsats\n- 17. mai er nasjonaldagen og knyttes til 1814\n- Religionsfrihet gjelder",
+      "en": "## Leisure activities\n\nLeisure matters in Norwegian culture. Many people spend time on sports, outdoor life, clubs, and voluntary work. On the exams you often meet **everyman’s right (allemannsretten)**, **dugnad**, and **17 May**.\n\n### Outdoor life and everyman’s right\n\n**Outdoor life (friluftsliv)** means being outdoors: hiking, skiing, fishing, or simply being outside. **Allemannsretten** gives a right to roam and stay in uncultivated land, with a duty to respect nature, animals, and landowners. Do not leave litter, and there are limits near houses and cultivated land. The rules are more detailed than “anyone can go anywhere.”\n\n### Sports, culture, and clubs\n\nSports clubs, choirs, scouts, and municipal music/culture schools are common. Children and young people often join organised activities. Many activities are run by volunteers. Membership fees are common.\n\nLibraries are public and free to use for borrowing books. Cultural offers vary between municipalities.\n\n### Dugnad and volunteering\n\n**Dugnad** is voluntary joint work for a club, school, housing cooperative, or neighbourhood — for example cleaning, painting, or organising an event. Dugnad builds community and keeps costs down. It is a strong cultural expectation in many settings, but it is not a legal punishment if you do not take part.\n\n### Celebration days\n\n**17 May** is Norway’s national day and celebrates the 1814 constitution. The day is marked with parades, flags, bunad or smarter clothes, and children are central to the celebration. Other days include 1 May (the labour movement) and 8 May (Liberation Day after World War II).\n\nReligion and belief are free. People celebrate different holidays, and the public sector must respect freedom of religion.\n\n### Culture, inclusion, and local community\n\nLeisure activities are also a way into society for newcomers. Many sports and cultural clubs welcome new members. Some municipalities offer grants or equipment loans that make it cheaper for children to take part. Ask local sports clubs or the culture school.\n\nOutdoor life requires knowledge of weather and safety, especially in the mountains. Rescue services and hiking associations give advice. Everyman’s right does not free you from responsibility if you leave traces or disturb animals in vulnerable periods.\n\nCelebration days create shared references. At the same time Norway is diverse: not everyone celebrates the same things, and that is fine. Respect for others’ beliefs and traditions is part of leisure culture.\n\nAlcohol sales are regulated, and age limits apply. Illegal drugs are prohibited. Substance use can affect both health and leisure, and help is available through the municipality and specialist services.\n\n### What to remember\n\n- Allemannsretten gives rights and duties in nature\n- Sports and clubs are common leisure forms\n- Dugnad is voluntary joint effort\n- 17 May is the national day and links to 1814\n- Freedom of religion applies"
+    }
+  },
+  {
+    "id": "health",
+    "categoryId": "family-health",
+    "title": {
+      "no": "Helse",
+      "en": "Health"
+    },
+    "summary": {
+      "no": "Fastlege, legevakt, sykehus, egenandel og viktige nødnumre.",
+      "en": "GPs, emergency clinics, hospitals, co-payments, and key emergency numbers."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/health.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Helsenorge",
+        "url": "https://www.helsenorge.no/"
+      },
+      {
+        "label": "Helsedirektoratet",
+        "url": "https://www.helsedirektoratet.no/"
+      },
+      {
+        "label": "Nødnummer – politiet/helse",
+        "url": "https://www.politiet.no/rad/nodsituasjoner/nodnumrene/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Helse\n\nNorge har en offentlig helsetjeneste. Målet er at alle skal få nødvendig helsehjelp, uavhengig av økonomi. Du bør kjenne til fastlege, legevakt, sykehus og nødnumre.\n\n### Fastlegeordningen\n\nAlle som bor i Norge har i utgangspunktet rett til en **fastlege**. Fastlegen er vanligvis første kontakt ved sykdom. Du bestiller time, og legen kan henvise til spesialist eller sykehus ved behov. Du kan bytte fastlege, men det finnes begrensninger på hvor ofte.\n\nBarn og voksne bruker fastlegeordningen. Mye informasjon finnes på **helsenorge.no**.\n\n### Legevakt og nødsituasjoner\n\nNår fastlegen er stengt og du trenger hjelp samme dag, kontakter du **legevakt**. Det nasjonale nummeret for legevakt er **116 117**.\n\nVed **akutt fare for liv og helse** ringer du **113** (medisinsk nødtelefon). **112** er politi, **110** er brann. Ring 113 ved alvorlig sykdom eller skade, og gi tydelig informasjon om hvem du er, hva som har skjedd og hvor du er.\n\n### Sykehus og betaling\n\nOffentlig **sykehusbehandling** er i hovedsak gratis for pasienter i den offentlige ordningen. Hos fastlege og enkelte andre tjenester betaler du ofte **egenandel**. Når du har betalt egenandeler opp til en årlig grense, kan du få frikort. Eksakte beløp endres — sjekk helsenorge.no for aktuelle satser.\n\nDet finnes også private helsetjenester som du betaler selv.\n\n### Psykisk helse og forebygging\n\nPsykisk helse er en del av helsetjenesten. Fastlegen kan være inngang til hjelp. Kommunen har ofte lavterskeltilbud. Forebygging — kosthold, aktivitet, søvn og rusfrihet — er tema i folkehelsearbeid.\n\n### Folkehelse, tannhelse og pasientrettigheter\n\nKommunen har ansvar for mange lokale helsetjenester, mens staten organiserer spesialisthelsetjenesten. Du har pasientrettigheter: rett til informasjon, medvirkning og i mange tilfeller rett til fornyet vurdering. Klageordninger finnes hvis du er uenig i et vedtak.\n\nTannhelse for voksne er i større grad privat betalt enn fastlegebesøk, men barn og unge har offentlige tannhelsetilbud. Gravide, eldre og enkelte grupper kan ha særordninger — sjekk helsenorge.no.\n\nVaksinasjonsprogram for barn er en del av forebyggende helsearbeid. Apotek selger reseptfrie legemidler, mens sterkere medisiner krever resept. Misbruk av legemidler og rusmidler er et folkehelseproblem.\n\nHelsepersonell har taushetsplikt. Det skaper trygghet til å søke hjelp. Ved mistanke om alvorlig omsorgssvikt overfor barn, gjelder egne meldeplikter for enkelte yrkesgrupper.\n\n### Det du bør huske\n\n- Fastlegen er vanligvis første kontakt\n- Legevakt: 116 117\n- Akutt medisinsk nød: 113 (politi 112, brann 110)\n- Offentlig sykehusbehandling er i hovedsak gratis; egenandel er vanlig hos fastlege\n- Bruk helsenorge.no for oppdatert pasientinformasjon",
+      "en": "## Health\n\nNorway has a public health service. The goal is that everyone should get necessary care, regardless of income. You should know about GPs, emergency clinics, hospitals, and emergency numbers.\n\n### The regular GP scheme\n\nEveryone living in Norway generally has a right to a **regular GP (fastlege)**. The GP is usually the first contact when you are ill. You book an appointment, and the doctor can refer you to a specialist or hospital if needed. You can change GP, but there are limits on how often.\n\nChildren and adults use the GP scheme. Much information is available on **helsenorge.no**.\n\n### Emergency clinic and emergencies\n\nWhen your GP is closed and you need help the same day, contact the **emergency clinic (legevakt)**. The national number for the emergency clinic is **116 117**.\n\nIn **acute danger to life and health**, call **113** (medical emergency). **112** is the police, **110** is the fire service. Call 113 for serious illness or injury, and clearly say who you are, what happened, and where you are.\n\n### Hospitals and payment\n\nPublic **hospital treatment** is mainly free for patients in the public system. At the GP and some other services you often pay a **co-payment (egenandel)**. When your co-payments reach an annual limit, you can get an exemption card. Exact amounts change — check helsenorge.no for current rates.\n\nPrivate health services also exist and are paid by the patient.\n\n### Mental health and prevention\n\nMental health is part of the health service. The GP can be an entry point to help. Municipalities often have low-threshold services. Prevention — diet, activity, sleep, and avoiding harmful substance use — is part of public health work.\n\n### Public health, dental care, and patient rights\n\nThe municipality is responsible for many local health services, while the state organises specialist health care. You have patient rights: information, participation, and in many cases a right to a second opinion. Complaint procedures exist if you disagree with a decision.\n\nDental care for adults is more often privately paid than GP visits, but children and young people have public dental services. Pregnant people, older people, and some groups may have special schemes — check helsenorge.no.\n\nChildhood vaccination programmes are part of preventive health work. Pharmacies sell over-the-counter medicines, while stronger medicines require a prescription. Misuse of medicines and drugs is a public health problem.\n\nHealth personnel have a duty of confidentiality. That creates safety to seek help. When serious neglect of children is suspected, some professions have a duty to report.\n\n### What to remember\n\n- The GP is usually the first contact\n- Emergency clinic: 116 117\n- Acute medical emergency: 113 (police 112, fire 110)\n- Public hospital care is mainly free; co-payments are common at the GP\n- Use helsenorge.no for up-to-date patient information"
+    }
+  },
+  {
+    "id": "personal-finances",
+    "categoryId": "family-health",
+    "title": {
+      "no": "Personlig økonomi",
+      "en": "Personal finances"
+    },
+    "summary": {
+      "no": "Inntekt, utgifter, budsjett, lån, skatt og barnestøtte på et overordnet nivå.",
+      "en": "Income, expenses, budgets, loans, tax, and child-related support at a high level."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/personal-finances.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/"
+      },
+      {
+        "label": "Finanstilsynet / Forbrukertilsynet",
+        "url": "https://www.forbrukertilsynet.no/"
+      },
+      {
+        "label": "NAV – familietjenester",
+        "url": "https://www.nav.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Personlig økonomi\n\nPersonlig økonomi handler om inntekter, utgifter, sparing og lån. På prøvene er det viktigere å forstå prinsippene enn å huske kroner-beløp, fordi satser endres.\n\n### Inntekter og utgifter\n\n**Inntekt** kan være lønn, trygd, stipend eller andre overføringer. **Utgifter** er husleie eller boliglån, mat, strøm, transport, mobil, forsikring og fritid. I mange familier jobber begge voksne for å få økonomien til å gå rundt.\n\nEt **budsjett** er en plan for inntekter og utgifter i en periode. Det hjelper deg å se om pengene strekker til, og å sette av noe til sparing eller uforutsette utgifter.\n\n### Bank, lån og kreditt\n\nDe fleste voksne har bankkonto. Lønn og ytelser kommer vanligvis inn på konto. For å kjøpe bolig eller bil tar mange **lån**. Da betaler du renter og avdrag. Å låne mer enn du klarer å betjene kan føre til alvorlige problemer.\n\nKredittkort og forbrukslån er dyre hvis du ikke betaler i tide. Les avtalen før du signerer. Ved økonomiske problemer kan du søke råd hos kommunen, NAV eller gjeldsrådgivning.\n\n### Skatt og offentlige støtteordninger\n\nSkatt trekkes ofte direkte fra lønn. En gang i året får du skatteoppgjør. Behold oversikt over fradrag og oppgaver via Skatteetaten.\n\nFamilier med barn kan ha rett til **barnetrygd** og eventuelt andre ordninger, avhengig av situasjonen. Kontantstøtte og andre satser har egne vilkår. Bruk NAV og Skatteetaten for aktuelle beløp — ikke stol på gamle tall fra øvingsmateriell.\n\n### Forbrukerrettigheter\n\nNår du handler, har du rettigheter knyttet til reklamasjon og angrerett i mange tilfeller. Markedsføring skal ikke være villedende. Ved tvister kan Forbrukertilsynet og Forbrukerrådet være nyttige innganger.\n\n### Forsikring, sparing og digitale betalinger\n\nMange tegner innboforsikring, reiseforsikring og bilforsikring. Forsikring flytter risiko, men du må lese vilkårene. Boliglån er ofte den største økonomiske forpliktelsen i et livsløp. Banken vurderer betjeningsevne før lån innvilges.\n\nSparing, inkludert pensjonssparing, påvirker trygghet på lang sikt. Folketrygden gir grunnsikring, men mange har også tjenestepensjon via arbeidsgiver. Eksakte pensjonsbeløp avhenger av inntekt og opptjening — bruk NAV og pensjonskalkulatorer for egne tall.\n\nDigitale betalinger (kort, Vipps og nettbank) er hverdagen. Det gjør deg sårbar for svindel hvis du deler koder. Lær å gjenkjenne phishing. Ved uautoriserte trekk: kontakt banken raskt.\n\nØkonomisk likestilling i parforhold handler om innsyn og felles planlegging. Skjult gjeld og økonomisk kontroll kan være en form for vold. Hjelp finnes.\n\n### Det du bør huske\n\n- Budsjett gir oversikt over inntekter og utgifter\n- Lån må kunne betjenes; rente og avdrag koster\n- Skatt finansierer fellesgoder\n- Barnetrygd og andre ytelser har vilkår — sjekk NAV\n- Unngå å bruke utdaterte kroner-beløp på prøven; husk prinsippene",
+      "en": "## Personal finances\n\nPersonal finances are about income, expenses, saving, and loans. For the exams it is more important to understand principles than to memorise kroner amounts, because rates change.\n\n### Income and expenses\n\n**Income** can be wages, benefits, grants, or other transfers. **Expenses** include rent or a mortgage, food, electricity, transport, phone, insurance, and leisure. In many families both adults work to make ends meet.\n\nA **budget** is a plan for income and expenses over a period. It helps you see whether the money is enough and to set something aside for saving or unexpected costs.\n\n### Banks, loans, and credit\n\nMost adults have a bank account. Wages and benefits usually go into the account. To buy a home or a car, many people take a **loan**. Then you pay interest and instalments. Borrowing more than you can repay can cause serious problems.\n\nCredit cards and consumer loans are expensive if you do not pay on time. Read the contract before you sign. If you have money problems, you can seek advice from the municipality, NAV, or debt counselling.\n\n### Tax and public support\n\nTax is often deducted directly from wages. Once a year you receive a tax settlement. Keep track of deductions and forms via the Tax Administration.\n\nFamilies with children may be entitled to **child benefit** and possibly other schemes, depending on the situation. Cash-for-care and other rates have their own conditions. Use NAV and the Tax Administration for current amounts — do not rely on old figures from practice materials.\n\n### Consumer rights\n\nWhen you shop, you have rights linked to complaints and, in many cases, a right of withdrawal. Marketing must not be misleading. In disputes, the Consumer Authority and the Consumer Council can be useful starting points.\n\n### Insurance, saving, and digital payments\n\nMany people take out home contents insurance, travel insurance, and car insurance. Insurance shifts risk, but you must read the terms. A mortgage is often the largest financial commitment in a lifetime. Banks assess ability to repay before granting a loan.\n\nSaving, including pension saving, affects long-term security. The National Insurance scheme provides basic security, but many also have occupational pensions through their employer. Exact pension amounts depend on income and accrual — use NAV and pension calculators for your own figures.\n\nDigital payments (cards, Vipps, and online banking) are everyday life. That makes you vulnerable to fraud if you share codes. Learn to recognise phishing. For unauthorised charges: contact the bank quickly.\n\nFinancial equality in couples is about transparency and joint planning. Hidden debt and economic control can be a form of violence. Help is available.\n\n### What to remember\n\n- A budget gives an overview of income and expenses\n- Loans must be repayable; interest and instalments cost money\n- Tax funds shared public goods\n- Child benefit and other benefits have conditions — check NAV\n- Avoid outdated kroner amounts in the exam; remember the principles"
+    }
+  },
+  {
+    "id": "free-independent-life",
+    "categoryId": "family-health",
+    "title": {
+      "no": "Retten til et fritt og selvstendig liv",
+      "en": "The right to a free and independent life"
+    },
+    "summary": {
+      "no": "Personlig frihet, tvangsekteskap, kjønnslemlestelse, vold og retten til å bestemme over eget liv.",
+      "en": "Personal freedom, forced marriage, genital mutilation, violence, and the right to decide over your own life."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/the-right-to-a-free-and-independent-life.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Straffeloven (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2005-05-20-28"
+      },
+      {
+        "label": "Bufdir – negativ sosial kontroll",
+        "url": "https://www.bufdir.no/"
+      },
+      {
+        "label": "Politiet – vold og overgrep",
+        "url": "https://www.politiet.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Retten til et fritt og selvstendig liv\n\nI Norge har alle rett til å bestemme over eget liv innenfor lovens rammer. Dette temaet handler om personlig frihet, beskyttelse mot vold og forbud mot skadelige praksiser.\n\n### Personlig frihet\n\nDu har rett til å velge utdanning, jobb, venner, religion eller livssyn, og om og hvem du vil gifte deg med — så lenge det skjer frivillig og lovlig. Foreldre og familie kan gi råd, men voksne skal ikke tvinges.\n\n**Negativ sosial kontroll** er når familie eller miljø begrenser friheten din på en skadelig måte, for eksempel gjennom trusler, isolasjon eller overvåking. Dette kan være ulovlig, og du kan søke hjelp.\n\n### Tvangsekteskap og kjønnslemlestelse\n\n**Tvangsekteskap** er forbudt. Ekteskap skal bygge på frivillig samtykke. Å true eller presse noen til ekteskap er straffbart.\n\n**Kjønnslemlestelse** av jenter og kvinner er forbudt i Norge, også hvis inngrepet skjer i utlandet. Det er en alvorlig forbrytelse. Du kan få hjelp og beskyttelse.\n\n### Vold og overgrep\n\nAll vold er forbudt, også i hjemmet. Det gjelder fysisk vold, seksuelle overgrep, trusler og alvorlig psykisk vold. Offeret er ikke skyld. Du kan kontakte politiet (**112** i akutte tilfeller) eller hjelpetelefoner og krisesentre.\n\nBarn har et særlig vern. Voksne som mistenker at barn utsettes for vold eller omsorgssvikt, kan kontakte barnevern eller politi.\n\n### Likhet for loven\n\nLoven gjelder alle, uavhengig av kjønn, bakgrunn, religion eller seksuell orientering. Diskriminering er forbudt. Du kan få informasjon og bistand fra offentlige tjenester, politi og organisasjoner som arbeider mot vold og tvang.\n\n### Hjelpetilbud og grenser for familiemakt\n\nHvis du er utsatt for tvang, trusler eller vold, kan du få beskyttelse. Krisesentre tar imot personer som trenger et trygt sted. Politiet kan vurdere besøksforbud og andre tiltak. Du trenger ikke «bevise alt» før du ber om hjelp.\n\nSkolen, helsestasjonen og fastlegen kan være trygge voksne å snakke med for unge. Det finnes også hjelpetelefoner for barn og voksne. Du kan ringe uten å oppgi fullt navn i første kontakt i mange tilfeller.\n\nÆresrelatert vold og negativ sosial kontroll kan skje i alle samfunnslag. Norsk lov setter grenser for hva familien kan bestemme. Kjønnsidentitet og seksuell orientering er private valg; trusler mot LHBT+-personer er ulovlige.\n\nÅ leve fritt betyr også plikt til å respektere andres frihet. Din rett stopper der andres rettigheter begynner.\n\n### Det du bør huske\n\n- Voksne har rett til å bestemme over eget liv innenfor loven\n- Tvangsekteskap er forbudt\n- Kjønnslemlestelse er forbudt\n- Vold i hjemmet er straffbart\n- Hjelp finnes via politi, krisesenter og hjelpetelefoner",
+      "en": "## The right to a free and independent life\n\nIn Norway everyone has the right to decide over their own life within the law. This topic is about personal freedom, protection from violence, and bans on harmful practices.\n\n### Personal freedom\n\nYou have the right to choose education, work, friends, religion or belief, and whether and whom to marry — as long as it is voluntary and legal. Parents and family may give advice, but adults must not be forced.\n\n**Negative social control** is when family or a community limits your freedom in a harmful way, for example through threats, isolation, or surveillance. This can be illegal, and you can seek help.\n\n### Forced marriage and genital mutilation\n\n**Forced marriage** is illegal. Marriage must be based on free consent. Threatening or pressuring someone into marriage is a criminal offence.\n\n**Female genital mutilation** is illegal in Norway, including if the procedure is carried out abroad. It is a serious crime. You can get help and protection.\n\n### Violence and abuse\n\nAll violence is illegal, including in the home. This covers physical violence, sexual abuse, threats, and serious psychological violence. The victim is not to blame. You can contact the police (**112** in emergencies) or helplines and crisis centres.\n\nChildren have special protection. Adults who suspect that a child is exposed to violence or neglect can contact child welfare services or the police.\n\n### Equality before the law\n\nThe law applies to everyone, regardless of gender, background, religion, or sexual orientation. Discrimination is illegal. You can get information and support from public services, the police, and organisations that work against violence and coercion.\n\n### Support services and limits to family power\n\nIf you are exposed to coercion, threats, or violence, you can get protection. Crisis centres receive people who need a safe place. The police can consider restraining orders and other measures. You do not need to prove everything before asking for help.\n\nSchool, the health clinic, and the GP can be safe adults for young people to talk to. There are also helplines for children and adults. In many cases you can call without giving your full name at first contact.\n\nHonour-related violence and negative social control can occur in all social groups. Norwegian law sets limits on what a family may decide. Gender identity and sexual orientation are private choices; threats against LGBT+ people are illegal.\n\nLiving freely also means a duty to respect others’ freedom. Your rights end where others’ rights begin.\n\n### What to remember\n\n- Adults have the right to decide over their own life within the law\n- Forced marriage is illegal\n- Female genital mutilation is illegal\n- Domestic violence is a criminal offence\n- Help is available through the police, crisis centres, and helplines"
+    }
+  },
+  {
+    "id": "this-is-norway",
+    "categoryId": "norway-then-now",
+    "title": {
+      "no": "Dette er Norge",
+      "en": "This is Norway"
+    },
+    "summary": {
+      "no": "Geografi, befolkning, språk, styresett på overflaten og hvordan landet er organisert.",
+      "en": "Geography, population, language, a high-level look at government, and how the country is organised."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/this-is-norway.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "SSB",
+        "url": "https://www.ssb.no/"
+      },
+      {
+        "label": "Kartverket / Norge.no",
+        "url": "https://www.norge.no/"
+      },
+      {
+        "label": "Språkrådet",
+        "url": "https://www.sprakradet.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Dette er Norge\n\nNorge er et land i Nord-Europa med lange kyster, fjorder, fjell og store naturkontraster. Dette temaet gir oversikten du trenger før du går dypere inn i historie, demokrati og bærekraft.\n\n### Geografi\n\nNorge grenser til **Sverige**, **Finland** og **Russland**. I sør ligger Skagerrak mot Danmark. **Oslo** er hovedstad. Andre store byer inkluderer Bergen, Trondheim, Stavanger og Tromsø.\n\nLangs kysten finner du fjorder og øyer. Innlandet har daler, skog og fjell. Klimaet er mildere langs kysten enn innlandet. I nord opplever man midnattssol om sommeren og mørketid om vinteren.\n\nNorge har også øygrupper: Svalbard og Jan Mayen har særlige forvaltningsordninger. På prøven er det vanligvis nok å vite at Norge strekker seg langt nord og har store naturressurser.\n\n### Befolkning og språk\n\nBefolkningen er ujevnt fordelt: flest bor i sør og langs kysten. Norge er et flerkulturelt samfunn med innbyggere fra mange land.\n\nNorsk har to skriftlige målformer: **bokmål** og **nynorsk**. Samiske språk har offisiell status i samiske områder. Engelsk brukes mye i arbeidsliv og utdanning, men offentlig informasjon og statsborgerprøven er på norsk.\n\n### Styresett i korte trekk\n\nNorge er et **konstitusjonelt monarki** og et demokrati. Kongen er statsoverhode med i praksis seremoniell rolle. **Stortinget** er nasjonalforsamlingen. **Regjeringen** har den utøvende makten. Domstolene er uavhengige.\n\nLokalt styres landet gjennom kommuner og fylkeskommuner. De har ansvar for mange tjenester nær innbyggerne.\n\n### Natur og ressurser\n\nOlje og gass, fisk, vannkraft og skog har vært viktige for økonomien. Naturen er også en del av kulturen gjennom friluftsliv. Samtidig stiller klima og miljø krav til hvordan ressursene brukes — mer om dette under bærekraft.\n\n### Samfunnsøkonomi og regional variasjon\n\nNorge er et høykostland med høyt lønnsnivå sammenliknet med mange land, men også høye bolig- og matpriser. Offentlig sektor er stor, og mange jobber i helse, skole og omsorg. Privat næringsliv er viktig i energi, sjømat, industri, teknologi og tjenester.\n\nDet er forskjeller mellom by og bygd. Distriktspolitikk handler om å opprettholde bosetting, samferdsel og tjenester utenfor de største byene. Vær, avstander og infrastruktur preger hverdagen i nord og i distriktene.\n\nSametinget er et folkevalgt organ for samer. Samisk kultur og språk er en del av Norges mangfold. Nasjonale minoriteter har også vern etter internasjonale forpliktelser.\n\nÅ forstå «Dette er Norge» er å se landet som mer enn fjorder: et organisert demokrati med velferd, høye forventninger til tillit, og et samfunn i endring gjennom innvandring, teknologi og klima.\n\n### Det du bør huske\n\n- Oslo er hovedstad; Norge grenser til Sverige, Finland og Russland\n- Fjorder, kyst og fjell preger landet\n- Bokmål og nynorsk er skriftlige målformer; samisk har særstatus\n- Konstitusjonelt monarki med Storting, regjering og uavhengige domstoler\n- Kommuner og fylker leverer lokale tjenester",
+      "en": "## This is Norway\n\nNorway is a Northern European country with long coasts, fjords, mountains, and strong contrasts in nature. This topic gives the overview you need before going deeper into history, democracy, and sustainability.\n\n### Geography\n\nNorway borders **Sweden**, **Finland**, and **Russia**. To the south, the Skagerrak separates Norway from Denmark. **Oslo** is the capital. Other major cities include Bergen, Trondheim, Stavanger, and Tromsø.\n\nAlong the coast you find fjords and islands. Inland there are valleys, forests, and mountains. The climate is milder on the coast than inland. In the north there is midnight sun in summer and polar night in winter.\n\nNorway also includes island territories: Svalbard and Jan Mayen have special administrative arrangements. For the exam it is usually enough to know that Norway stretches far north and has major natural resources.\n\n### Population and language\n\nThe population is unevenly distributed: most people live in the south and along the coast. Norway is a multicultural society with residents from many countries.\n\nNorwegian has two written forms: **Bokmål** and **Nynorsk**. Sámi languages have official status in Sámi areas. English is widely used in work and education, but public information and the citizenship test are in Norwegian.\n\n### Government in brief\n\nNorway is a **constitutional monarchy** and a democracy. The king is head of state with a mainly ceremonial role in practice. The **Storting** is the national parliament. The **government** holds executive power. The courts are independent.\n\nLocally the country is governed through municipalities and county authorities. They are responsible for many services close to residents.\n\n### Nature and resources\n\nOil and gas, fish, hydropower, and forests have been important to the economy. Nature is also part of the culture through outdoor life. At the same time, climate and the environment set demands on how resources are used — more under sustainability.\n\n### The economy and regional variation\n\nNorway is a high-cost country with a high wage level compared with many countries, but also high housing and food prices. The public sector is large, and many people work in health, schools, and care. Private business is important in energy, seafood, industry, technology, and services.\n\nThere are differences between cities and rural areas. Regional policy is about maintaining settlement, transport, and services outside the largest cities. Weather, distances, and infrastructure shape daily life in the north and in rural districts.\n\nThe Sámediggi (Sámi Parliament) is an elected body for the Sámi. Sámi culture and languages are part of Norway’s diversity. National minorities also have protection under international commitments.\n\nUnderstanding “This is Norway” means seeing the country as more than fjords: an organised democracy with welfare, high expectations of trust, and a society changing through immigration, technology, and climate.\n\n### What to remember\n\n- Oslo is the capital; Norway borders Sweden, Finland, and Russia\n- Fjords, coast, and mountains shape the country\n- Bokmål and Nynorsk are written forms; Sámi has special status\n- Constitutional monarchy with Storting, government, and independent courts\n- Municipalities and counties deliver local services"
+    }
+  },
+  {
+    "id": "history",
+    "categoryId": "norway-then-now",
+    "title": {
+      "no": "Historie",
+      "en": "History"
+    },
+    "summary": {
+      "no": "Fra vikingtid og unioner til 1814, 1905, andre verdenskrig og etterkrigstidens velferd.",
+      "en": "From the Viking Age and unions to 1814, 1905, World War II, and post-war welfare."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/history.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Stortinget – grunnloven 1814",
+        "url": "https://www.stortinget.no/"
+      },
+      {
+        "label": "Regjeringen.no – historiske tema",
+        "url": "https://www.regjeringen.no/"
+      },
+      {
+        "label": "Norges Hjemmefrontmuseum / Arkivet",
+        "url": "https://www.forsvaretsmuseer.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Historie\n\nNorgeshistorie på prøvene handler om noen nøkkelår og utviklingstrekk: unioner, selvstendighet, krig og velferdsstat — ikke om å kunne alle konger utenat.\n\n### Tidlige tider og unioner\n\nI **vikingtiden** (ca. 800–1050) var Norge knyttet til sjøfart, handel og bosetting. Senere ble kristendommen innført, og riket ble mer samlet.\n\nI flere hundre år sto Norge i **union med Danmark**. Etter Napoleonskrigene ble Danmark svekket. I **1814** fikk Norge sin egen **grunnlov** på Eidsvoll. Samme år ble Norge likevel satt i **union med Sverige**. Grunnloven ble et varig symbol på selvstendighet og folkestyre. **17. mai** feirer denne dagen.\n\n### Selvstendighet i 1905\n\nUnionen med Sverige ble oppløst i **1905**. Norge ble et selvstendig kongerike og valgte sin egen konge. Parlamentarismen — at regjeringen må ha støtte i Stortinget — ble styrket gjennom 1800- og 1900-tallet.\n\n### Andre verdenskrig\n\n9. april **1940** ble Norge angrepet og **okkupert av Nazi-Tyskland**. Okkupasjonen varte til **1945**. Det fantes både motstandskamp og samarbeid med okkupasjonsmakten. Etter krigen ble demokrati og rettsstat gjenreist. **8. mai** markeres som frigjøringsdag.\n\n### Etterkrigstid og velferd\n\nEtter 1945 bygde Norge ut velferdsordninger, utdanning og helsetjenester. Norge ble medlem av **NATO** og FN-systemet. Oljevirksomhet fra 1970-årene endret økonomien. Samfunnet har blitt mer urbanisert og flerkulturelt.\n\nTerrorangrepene **22. juli 2011** er en del av nyere historie og minnes som angrep på demokrati og ungdom.\n\n### Demokratiets utvikling og minnekultur\n\nGjennom 1800-tallet ble stemmeretten gradvis utvidet. Kvinner fikk allmenn stemmerett til Stortinget i 1913. Dette er et viktig punkt i likestillingshistorien.\n\nEtterkrigstiden handlet ikke bare om økonomi, men om å bygge tillit til demokratiske institusjoner etter okkupasjonen. Rettsoppgjøret etter krigen er fortsatt tema i historieundervisning.\n\nInnvandring etter 1970-årene har endret befolkningssammensetningen. Norge har gått fra et mer homogent samfunn til et mer mangfoldig, med debatter om integrering, religion og ytringsfrihet.\n\nÅ huske historien handler også om å lære av den: okkupasjon, holocausts ringvirkninger i Europa, og terroren 22. juli understreker hvor sårbart demokrati er hvis ekstremisme får grobunn. Merkedager og museer holder minnet levende.\n\n### Det du bør huske\n\n- 1814: grunnlov på Eidsvoll (feires 17. mai)\n- 1905: unionsoppløsning med Sverige\n- 1940–1945: tysk okkupasjon\n- Etterkrigstid: velferd, NATO/FN-samarbeid\n- Historie forklarer dagens institusjoner og merkedager",
+      "en": "## History\n\nNorwegian history on the exams is about key years and developments: unions, independence, war, and the welfare state — not memorising every king.\n\n### Early times and unions\n\nIn the **Viking Age** (c. 800–1050) Norway was linked to seafaring, trade, and settlement. Christianity was later introduced, and the realm became more unified.\n\nFor several centuries Norway was in **union with Denmark**. After the Napoleonic Wars Denmark was weakened. In **1814** Norway got its own **constitution** at Eidsvoll. The same year Norway was still placed in **union with Sweden**. The constitution became a lasting symbol of independence and popular rule. **17 May** celebrates that day.\n\n### Independence in 1905\n\nThe union with Sweden ended in **1905**. Norway became an independent kingdom and chose its own king. Parliamentarism — that the government must have support in the Storting — was strengthened through the 19th and 20th centuries.\n\n### World War II\n\nOn 9 April **1940** Norway was attacked and **occupied by Nazi Germany**. The occupation lasted until **1945**. There was both resistance and collaboration with the occupying power. After the war, democracy and the rule of law were restored. **8 May** is marked as Liberation Day.\n\n### Post-war years and welfare\n\nAfter 1945 Norway expanded welfare schemes, education, and health services. Norway joined **NATO** and the UN system. Oil activity from the 1970s changed the economy. Society has become more urban and multicultural.\n\nThe terrorist attacks of **22 July 2011** are part of recent history and are remembered as attacks on democracy and young people.\n\n### Democratic development and remembrance\n\nThrough the 19th century the right to vote was gradually expanded. Women gained universal suffrage for the Storting in 1913. This is an important point in the history of equality.\n\nThe post-war era was not only about the economy, but about rebuilding trust in democratic institutions after occupation. The legal purge after the war is still a topic in history teaching.\n\nImmigration after the 1970s changed the population. Norway has moved from a more homogeneous society to a more diverse one, with debates about integration, religion, and free speech.\n\nRemembering history is also about learning from it: occupation, the wider impact of the Holocaust in Europe, and the 22 July terror show how vulnerable democracy is if extremism takes root. Remembrance days and museums keep memory alive.\n\n### What to remember\n\n- 1814: constitution at Eidsvoll (celebrated on 17 May)\n- 1905: end of the union with Sweden\n- 1940–1945: German occupation\n- Post-war: welfare, NATO/UN cooperation\n- History explains today’s institutions and remembrance days"
+    }
+  },
+  {
+    "id": "human-rights-democracy",
+    "categoryId": "norway-then-now",
+    "title": {
+      "no": "Menneskerettigheter og demokrati",
+      "en": "Human rights and democracy"
+    },
+    "summary": {
+      "no": "Storting, regjering, valg, rettsstat, menneskerettigheter og plikter som innbygger.",
+      "en": "Parliament, government, elections, the rule of law, human rights, and duties as a resident."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/human-rights-and-democracy.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Grunnloven (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"
+      },
+      {
+        "label": "Stortinget",
+        "url": "https://www.stortinget.no/"
+      },
+      {
+        "label": "Valgdirektoratet",
+        "url": "https://www.valg.no/"
+      },
+      {
+        "label": "Likestillings- og diskrimineringsloven (Lovdata)",
+        "url": "https://lovdata.no/dokument/NL/lov/2017-06-16-51"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Menneskerettigheter og demokrati\n\nDette er et av de viktigste temaene på begge prøver. Du må kjenne maktfordeling, valg og grunnleggende rettigheter — og at rettigheter henger sammen med plikter.\n\n### Demokrati og maktfordeling\n\nNorge er et **parlamentarisk demokrati** og et **konstitusjonelt monarki**. **Stortinget** er nasjonalforsamlingen: det vedtar lover og statsbudsjettet. **Regjeringen** leder den utøvende makten. Statsministeren er regjeringssjef. Kongen er statsoverhode, men har i praksis en seremoniell rolle.\n\n**Domstolene** er uavhengige. Det betyr at politiske organer ikke skal bestemme utfallet i konkrete rettssaker. Maktfordeling skal hindre maktmisbruk.\n\n### Valg og stemmerett\n\nVed **stortingsvalg** kan norske statsborgere som er **18 år eller eldre** stemme. Ved kommunestyre- og fylkestingsvalg kan også mange utenlandske borgere med botid stemme, etter egne regler. Stemmegivning er hemmelig, og valgene er frie.\n\nPolitiske partier konkurrerer om velgernes støtte. Du kan være uenig, demonstrere fredelig og ytre deg — innenfor loven.\n\n### Menneskerettigheter\n\nGrunnloven og menneskerettsloven vernet blant annet **ytringsfrihet**, **religionsfrihet**, rettferdig rettergang og vern mot diskriminering. **Diskriminering** er forbudt. Alle er like for loven.\n\nRettigheter gjelder i utgangspunktet alle som er underlagt norsk jurisdiksjon, men noen rettigheter (som stemmerett ved stortingsvalg) krever statsborgerskap.\n\n### Plikter\n\nInnbyggere har også plikter: følge lover, betale skatt når man er skattepliktig, og respektere andres rettigheter. Foreldre har plikter overfor barn. Vitneplikt og andre rettslige plikter kan gjelde i bestemte situasjoner.\n\nDu kan klage på mange offentlige vedtak. Rettssikkerhet betyr at makten er bundet av lov.\n\n### Kommunalt demokrati og påvirkning\n\nDemokrati skjer ikke bare på Stortinget. Kommunestyre og fylkesting bestemmer mye som påvirker hverdagen: skole, eldreomsorg, veier og kultur. Du kan møte i åpne møter, sende innspill og engasjere deg i partier eller organisasjoner.\n\nGrunnloven vernet menneskerettigheter sterkere etter moderniseringer, og internasjonale konvensjoner er gjort til norsk lov gjennom menneskerettsloven. Domstolene kan prøve om lover og vedtak er i tråd med grunnleggende rettigheter.\n\nPressefrihet, organisasjonsfrihet og forsamlingsfrihet gjør det mulig å kritisere makten. Samtidig skal politiet beskytte lov og orden. Fredelige demonstrasjoner er tillatt; vold og hatefulle ytringer kan være straffbare.\n\nStatsborgerskap gir fulle politiske rettigheter, inkludert stemmerett ved stortingsvalg. Veien til statsborgerskap har vilkår om opphold, språk og samfunnskunnskap — sjekk UDI for aktuelle krav.\n\n### Det du bør huske\n\n- Stortinget vedtar lover; regjeringen styrer; domstolene er uavhengige\n- Stemmerett ved stortingsvalg: norske borgere 18+\n- Ytrings- og religionsfrihet er grunnleggende\n- Diskriminering er forbudt\n- Rettigheter og plikter hører sammen; skatt finansierer fellesgoder",
+      "en": "## Human rights and democracy\n\nThis is one of the most important topics for both exams. You need to know the separation of powers, elections, and basic rights — and that rights come with duties.\n\n### Democracy and separation of powers\n\nNorway is a **parliamentary democracy** and a **constitutional monarchy**. The **Storting** is the national parliament: it passes laws and the national budget. The **government** holds executive power. The prime minister leads the government. The king is head of state, but in practice has a ceremonial role.\n\nThe **courts** are independent. Political bodies must not decide the outcome of specific court cases. Separation of powers is meant to prevent abuse of power.\n\n### Elections and voting rights\n\nIn **parliamentary elections**, Norwegian citizens aged **18 or older** can vote. In municipal and county elections, many foreign nationals with residence time can also vote, under separate rules. Voting is secret, and elections are free.\n\nPolitical parties compete for voters’ support. You may disagree, demonstrate peacefully, and speak out — within the law.\n\n### Human rights\n\nThe Constitution and human rights legislation protect, among other things, **freedom of expression**, **freedom of religion**, fair trial, and protection against discrimination. **Discrimination** is illegal. Everyone is equal before the law.\n\nRights generally apply to everyone under Norwegian jurisdiction, but some rights (such as voting in parliamentary elections) require citizenship.\n\n### Duties\n\nResidents also have duties: follow the law, pay tax when liable, and respect others’ rights. Parents have duties toward children. Witness duties and other legal duties may apply in specific situations.\n\nYou can appeal many public decisions. The rule of law means power is bound by law.\n\n### Local democracy and influence\n\nDemocracy is not only the Storting. Municipal and county councils decide much that affects daily life: schools, elderly care, roads, and culture. You can attend open meetings, submit input, and engage in parties or organisations.\n\nThe Constitution strengthened human rights protections through modernisation, and international conventions are incorporated into Norwegian law through the Human Rights Act. Courts can review whether laws and decisions respect fundamental rights.\n\nFreedom of the press, association, and assembly make it possible to criticise power. At the same time the police must protect law and order. Peaceful demonstrations are allowed; violence and hate speech can be criminal.\n\nCitizenship gives full political rights, including voting in parliamentary elections. The path to citizenship has conditions on residence, language, and social studies — check UDI for current requirements.\n\n### What to remember\n\n- The Storting passes laws; the government governs; the courts are independent\n- Voting in parliamentary elections: Norwegian citizens 18+\n- Freedom of expression and religion are fundamental\n- Discrimination is illegal\n- Rights and duties belong together; tax funds shared public goods"
+    }
+  },
+  {
+    "id": "sustainability",
+    "categoryId": "norway-then-now",
+    "title": {
+      "no": "Bærekraft",
+      "en": "Sustainability"
+    },
+    "summary": {
+      "no": "Miljø, klima, ressursbruk og hvordan Norge jobber med bærekraftig utvikling.",
+      "en": "Environment, climate, resource use, and how Norway works with sustainable development."
+    },
+    "officialUrl": "https://samfunnskunnskap.no/en/sustainability.html",
+    "lastVerified": "2026-09-06",
+    "sources": [
+      {
+        "label": "Læreplan i samfunnskunnskap (Lovdata)",
+        "url": "https://lovdata.no/dokument/SF/forskrift/2021-06-20-2054"
+      },
+      {
+        "label": "Miljødirektoratet",
+        "url": "https://www.miljodirektoratet.no/"
+      },
+      {
+        "label": "FN-sambandet – bærekraftsmålene",
+        "url": "https://fn.no/om-fn/fns-baerekraftsmaal"
+      },
+      {
+        "label": "Regjeringen.no – klima og miljø",
+        "url": "https://www.regjeringen.no/"
+      }
+    ],
+    "bodyMarkdown": {
+      "no": "## Bærekraft\n\n**Bærekraftig utvikling** betyr å møte dagens behov uten å ødelegge mulighetene for kommende generasjoner. Temaet kobler miljø, økonomi og sosiale forhold.\n\n### Klima og miljø\n\nKlimaendringer påvirker vær, natur og samfunn. Norge har forpliktet seg internasjonalt til å kutte klimagassutslipp, blant annet gjennom avtaler under FN-systemet. Samtidig er Norge en produsent av olje og gass. Denne spenningen — klimamål versus petroleumsøkonomi — er en del av den offentlige debatten.\n\nLokalt handler miljø om ren luft og vann, vern av natur, avfallshåndtering og biologisk mangfold. Kommuner og staten har ansvar for regelverk og tiltak.\n\n### Ressurser og forbruk\n\nNorge har rike naturressurser: vannkraft, fisk, skog og mineraler. **Vannkraft** har gjort elektrisitetsforsyningen mer fornybar enn i mange land, men forbruk og kraftpriser er fortsatt politiske temaer.\n\nSom innbygger påvirker du miljøet gjennom transport, mat, energi og avfall. Kildesortering, kollektivtrafikk og energisparing er vanlige bidrag. Detaljerte kommunale regler varierer.\n\n### Sosiale og økonomiske sider\n\nBærekraft handler også om rettferdighet: anstendig arbeid, utdanning, helse og mindre ulikhet. FNs **bærekraftsmål** er en internasjonal ramme mange land bruker, inkludert Norge.\n\nUrfolks rettigheter, særlig for samer, er knyttet til land, kultur og naturbruk. Konflikter om utbygging, reindrift og naturvern dukker opp i norsk politikk.\n\n### Demokrati og ansvar\n\nMiljøpolitikk besluttes gjennom demokratiske organer: Storting, regjering og kommuner. Innbyggere kan påvirke gjennom valg, organisasjoner og høringssvar. Bedrifter har også ansvar for miljø og arbeidsforhold.\n\nUnngå å lære inn midlertidige tall for utslippsmål uten å sjekke dato. På prøven er prinsippene viktigst: klima, fornybar energi, forbruk og generasjonsansvar.\n\n### Fra globalt til lokalt ansvar\n\nKlima og miljø er både internasjonalt og lokalt. Norge deltar i internasjonale forhandlinger, men tiltak skjer også i kommuner: kollektivtrafikk, byggestandarder, avfallsplaner og vern av turområder.\n\nSirkulærøkonomi handler om å reparere, dele og gjenvinne heller enn å kaste. Forbrukermakt betyr at etterspørsel påvirker hva som produseres. Samtidig kan ikke individet alene løse klimakrisen; politiske rammer og næringslivets omstilling er nødvendige.\n\nNaturfarer som skred, flom og ekstremvær er relevante i Norge. Beredskap og klimatilpasning er del av bærekraft. Samfunnssikkerhet kobles stadig oftere til klima.\n\nNår du leser til prøven: husk at bærekraft ikke bare er «å være snill mot naturen», men et system av lover, økonomi, teknologi og rettferdighet mellom generasjoner og grupper.\n\n### Det du bør huske\n\n- Bærekraft = hensyn til miljø, økonomi og samfunn over tid\n- Klimaendringer og utslippskutt er sentrale temaer\n- Norge har mye vannkraft, men også olje- og gassvirksomhet\n- Innbyggere påvirker gjennom forbruk, avfall og politisk deltakelse\n- FNs bærekraftsmål er en vanlig internasjonal referanse",
+      "en": "## Sustainability\n\n**Sustainable development** means meeting today’s needs without destroying opportunities for future generations. The topic links environment, economy, and social conditions.\n\n### Climate and environment\n\nClimate change affects weather, nature, and society. Norway has international commitments to cut greenhouse gas emissions, including through UN agreements. At the same time Norway produces oil and gas. This tension — climate goals versus a petroleum economy — is part of public debate.\n\nLocally, the environment is about clean air and water, nature protection, waste management, and biodiversity. Municipalities and the state are responsible for rules and measures.\n\n### Resources and consumption\n\nNorway has rich natural resources: hydropower, fish, forests, and minerals. **Hydropower** has made the electricity supply more renewable than in many countries, but consumption and power prices remain political issues.\n\nAs a resident you affect the environment through transport, food, energy, and waste. Sorting waste, using public transport, and saving energy are common contributions. Detailed municipal rules vary.\n\n### Social and economic sides\n\nSustainability is also about fairness: decent work, education, health, and less inequality. The UN **Sustainable Development Goals** are an international framework many countries use, including Norway.\n\nIndigenous rights, especially for the Sámi, are linked to land, culture, and use of nature. Conflicts about development, reindeer herding, and nature protection appear in Norwegian politics.\n\n### Democracy and responsibility\n\nEnvironmental policy is decided through democratic bodies: the Storting, the government, and municipalities. Residents can influence through elections, organisations, and consultations. Companies also have responsibilities for the environment and working conditions.\n\nAvoid memorising temporary emissions targets without checking the date. For the exam, principles matter most: climate, renewable energy, consumption, and responsibility to future generations.\n\n### From global to local responsibility\n\nClimate and the environment are both international and local. Norway takes part in international negotiations, but measures also happen in municipalities: public transport, building standards, waste plans, and protection of outdoor areas.\n\nA circular economy is about repairing, sharing, and recycling rather than throwing away. Consumer power means demand affects what is produced. At the same time individuals alone cannot solve the climate crisis; political frameworks and business transition are necessary.\n\nNatural hazards such as landslides, floods, and extreme weather are relevant in Norway. Preparedness and climate adaptation are part of sustainability. Civil protection is increasingly linked to climate.\n\nWhen you study for the exam: remember that sustainability is not only being kind to nature, but a system of laws, economy, technology, and fairness between generations and groups.\n\n### What to remember\n\n- Sustainability = environment, economy, and society over time\n- Climate change and emission cuts are central themes\n- Norway has much hydropower, but also oil and gas activity\n- Residents influence through consumption, waste, and political participation\n- The UN Sustainable Development Goals are a common international reference"
+    }
+  }
+]

@@ -22,7 +22,7 @@ export function ExamInfo() {
 
   return (
     <section id="exams" className="scroll-mt-24 px-4 py-16 sm:px-6">
-      <div className="mx-auto max-w-5xl text-center">
+      <div className="mx-auto max-w-6xl text-center">
         <h2 className="text-3xl font-extrabold tracking-tight text-[var(--blue)] sm:text-4xl">
           {t("title")}
         </h2>

@@ -70,7 +70,7 @@ export function QuizTeaser() {
 
   return (
     <section id="quiz" className="scroll-mt-24 px-4 py-16 sm:px-6">
-      <div className="mx-auto max-w-2xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <p className="text-sm font-extrabold uppercase tracking-wider text-[var(--red)]">
           {t("eyebrow")}
         </p>
@@ -82,10 +82,10 @@ export function QuizTeaser() {
         </p>
       </div>
 
-      <div className="card mx-auto mt-10 max-w-xl shadow-[0_8px_0_var(--border)]">
+      <div className="card mx-auto mt-10 max-w-2xl shadow-[0_8px_0_var(--border)]">
         {done ? (
           <div className="pop-in text-center">
-            <VikingMascot size={120} className="mx-auto" />
+            <VikingMascot size={132} className="mx-auto" />
             <h3 className="mt-4 text-2xl font-extrabold text-[var(--blue)]">
               {t("scoreTitle", { score, total })}
             </h3>

@@ -1,7 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/Hero";
-import { QuizTeaser } from "@/components/QuizTeaser";
 import { Features } from "@/components/Features";
+import { Pricing } from "@/components/Pricing";
 import { ExamInfo } from "@/components/ExamInfo";
 import { HowItWorks } from "@/components/HowItWorks";
 import { FinalCta } from "@/components/FinalCta";
@@ -17,7 +17,7 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <Hero />
-      <QuizTeaser />
+      <Pricing />
       <Features />
       <ExamInfo />
       <HowItWorks />

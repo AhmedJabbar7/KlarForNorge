@@ -39,6 +39,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 110%;
 }
 
 body {
@@ -220,4 +221,49 @@ body {
 
 .fade-up {
   animation: fade-up 0.5s ease-out both;
+}
+
+.pricing-date {
+  padding: 0.875rem 1rem;
+  border-radius: 1rem;
+  border: 2px solid var(--border);
+  background: white;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--ink);
+  font-family: inherit;
+}
+
+.pricing-date-compact {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+.pricing-date:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+  border-color: var(--blue);
+}
+
+.auth-input {
+  width: 100%;
+  padding: 1rem 1.125rem;
+  border-radius: 1rem;
+  border: 2px solid var(--border);
+  background: var(--snow-deep);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--ink);
+  font-family: inherit;
+}
+
+.auth-input::placeholder {
+  color: var(--ink-muted);
+  font-weight: 700;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: var(--blue);
+  background: white;
 }

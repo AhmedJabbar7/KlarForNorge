@@ -4,8 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Nunito } from "next/font/google";
 import { routing } from "@/i18n/routing";
-import { SiteHeader } from "@/components/SiteHeader";
-import { SiteFooter } from "@/components/SiteFooter";
+import { AppChrome } from "@/components/AppChrome";
 import "../globals.css";
 
 const nunito = Nunito({
@@ -64,9 +63,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     <html lang={locale} className={`${nunito.variable} h-full antialiased`}>
       <body className="bg-nordic flex min-h-full flex-col font-sans">
         <NextIntlClientProvider messages={messages}>
-          <SiteHeader />
-          <main className="flex-1">{children}</main>
-          <SiteFooter />
+          <AppChrome>{children}</AppChrome>
         </NextIntlClientProvider>
       </body>
     </html>

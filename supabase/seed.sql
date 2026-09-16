@@ -1,0 +1,5 @@
+-- Optional tiny fixtures for local smoke tests.
+-- Full question bank: npm run db:seed (scripts/db/seed-content.ts)
+--
+-- After creating your Auth user in the dashboard:
+--   update public.profiles set role = 'admin' where id = '<your-auth-user-uuid>';
