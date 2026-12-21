@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { Link, useRouter } from "@/i18n/navigation";
+import { authCallbackUrl } from "@/lib/auth-redirect";
 import { createClient } from "@/lib/supabase/client";
 import { isPaidPlanId } from "@/lib/plans";
 
@@ -57,15 +58,22 @@ export function AuthForm({
   const [needsConfirm, setNeedsConfirm] = useState(false);
 
   const isLogin = mode === "login";
+  const authLinkError = searchParams.get("error") === "auth";
 
   async function resumeCheckoutIfNeeded() {
     const plan = searchParams.get("plan");
     if (!plan || !isPaidPlanId(plan)) return false;
+    if (searchParams.get("consent") !== "1") return false;
     const examDate = searchParams.get("examDate") ?? undefined;
     const res = await fetch("/api/stripe/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ plan, examDate, locale }),
+      body: JSON.stringify({
+        plan,
+        examDate,
+        locale,
+        immediateAccessConsent: true,
+      }),
     });
     const data = (await res.json()) as { url?: string };
     if (res.ok && data.url) {
@@ -132,6 +140,10 @@ export function AuthForm({
         email: email.trim(),
         password,
         options: {
+          emailRedirectTo: authCallbackUrl(
+            window.location.origin,
+            `/${locale}/classroom`,
+          ),
           data: {
             display_name: name.trim(),
             locale,
@@ -245,9 +257,9 @@ export function AuthForm({
         </button>
       </div>
 
-      {error && (
+      {(error || (isLogin && authLinkError)) && (
         <p className="rounded-xl bg-[var(--red-soft)] px-3 py-2 text-sm font-bold text-[var(--red-dark)]" role="alert">
-          {error}
+          {error || t("errorAuthLink")}
         </p>
       )}
       {notice && (
@@ -271,7 +283,18 @@ export function AuthForm({
 
       {!isLogin && (
         <p className="text-center text-xs font-semibold text-[var(--ink-muted)]">
-          {t("terms")}
+          {t.rich("terms", {
+            terms: (chunks) => (
+              <Link href="/terms" className="font-extrabold text-[var(--blue)] hover:underline">
+                {chunks}
+              </Link>
+            ),
+            privacy: (chunks) => (
+              <Link href="/privacy" className="font-extrabold text-[var(--blue)] hover:underline">
+                {chunks}
+              </Link>
+            ),
+          })}
         </p>
       )}
 

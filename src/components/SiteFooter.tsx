@@ -9,11 +9,13 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   const links = [
-    { href: "/signup", label: t("privacy") },
-    { href: "/signup", label: t("terms") },
-    { href: "/signup", label: t("contact") },
-    { href: "/signup", label: t("faq") },
-  ] as const;
+    { href: "/faq" as const, label: t("faq") },
+    { href: "/contact" as const, label: t("contact") },
+    { href: "/privacy" as const, label: t("privacy") },
+    { href: "/terms" as const, label: t("terms") },
+    { href: "/refunds" as const, label: t("refunds") },
+    { href: "/cookies" as const, label: t("cookies") },
+  ];
 
   return (
     <footer className="mt-8 border-t-2 border-[var(--border)] bg-white">
@@ -25,7 +27,7 @@ export function SiteFooter() {
         <nav className="flex flex-wrap justify-center gap-5" aria-label="Footer">
           {links.map((link) => (
             <Link
-              key={link.label}
+              key={link.href}
               href={link.href}
               className="text-sm font-bold text-[var(--ink-muted)] hover:text-[var(--blue)]"
             >

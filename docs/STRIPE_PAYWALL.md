@@ -42,6 +42,8 @@ Authentication → URL Configuration:
 Password reset uses:  
 `/auth/callback?next=/{locale}/reset-password`
 
+Checkout also requires the buyer to confirm immediate Classroom delivery, which is stored on the Stripe session as `immediate_access_consent=true`.
+
 ## SQL (if not applied)
 
 Run `supabase/migrations/0004_entitlements_checkout_unique.sql` so duplicate webhook deliveries don’t double-grant.

@@ -26,11 +26,19 @@ export async function POST(request: Request) {
       plan?: string;
       examDate?: string;
       locale?: string;
+      immediateAccessConsent?: boolean;
     };
 
     const plan = body.plan;
     if (!plan || !isPaidPlanId(plan)) {
       return NextResponse.json({ error: "Invalid plan" }, { status: 400 });
+    }
+
+    if (body.immediateAccessConsent !== true) {
+      return NextResponse.json(
+        { error: "Immediate access consent is required" },
+        { status: 400 },
+      );
     }
 
     if (plan === "exam_package") {
@@ -92,6 +100,7 @@ export async function POST(request: Request) {
         plan,
         exam_date: plan === "exam_package" ? (body.examDate ?? "") : "",
         locale,
+        immediate_access_consent: "true",
       },
       payment_intent_data: {
         metadata: {
