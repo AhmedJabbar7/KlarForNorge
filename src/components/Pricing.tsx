@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import {
@@ -32,31 +32,14 @@ function BenefitList({ items, compact }: { items: string[]; compact?: boolean })
   );
 }
 
-function ShieldIcon() {
-  return (
-    <svg viewBox="0 0 24 24" className="mt-0.5 h-5 w-5 shrink-0" aria-hidden>
-      <path
-        d="M12 3 5 6.5v5.2c0 4.4 2.9 8.3 7 9.3 4.1-1 7-4.9 7-9.3V6.5L12 3Z"
-        fill="hsl(145 60% 38%)"
-      />
-      <path
-        d="M8.5 12.2 11 14.7l4.5-5"
-        fill="none"
-        stroke="white"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
 export function Pricing() {
   const t = useTranslations("pricing");
   const locale = useLocale();
   const [examDate, setExamDate] = useState("");
   const [loadingPlan, setLoadingPlan] = useState<PaidPlanId | null>(null);
   const [error, setError] = useState("");
+  const [consent, setConsent] = useState(false);
+  const consentRef = useRef<HTMLInputElement>(null);
 
   const today = useMemo(() => new Date(), []);
   const minDate = toIsoDate(today);
@@ -86,11 +69,17 @@ export function Pricing() {
       plan === "exam_package" && examDate
         ? `&examDate=${encodeURIComponent(examDate)}`
         : "";
-    window.location.href = `/${locale}/login?next=${next}&plan=${planQ}${examQ}`;
+    window.location.href = `/${locale}/login?next=${next}&plan=${planQ}${examQ}&consent=1`;
   }
 
   async function startCheckout(plan: PaidPlanId) {
     setError("");
+    if (!consent) {
+      setError(t("consentError"));
+      consentRef.current?.focus();
+      consentRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
     if (plan === "exam_package" && !examValid) {
       setError(t("exam.dateError"));
       return;
@@ -106,6 +95,7 @@ export function Pricing() {
           plan,
           examDate: plan === "exam_package" ? examDate : undefined,
           locale,
+          immediateAccessConsent: true,
         }),
       });
       const data = (await res.json()) as { url?: string; error?: string };
@@ -134,16 +124,48 @@ export function Pricing() {
           {t("title")}
         </h2>
         <p className="mt-3 font-semibold text-[var(--ink-muted)]">{t("subtitle")}</p>
+
         {error && (
           <p
-            className="mt-4 rounded-xl bg-[var(--red-soft)] px-3 py-2 text-sm font-bold text-[var(--red-dark)]"
+            id="pricing-consent-error"
+            className="mx-auto mt-6 max-w-2xl rounded-xl bg-[var(--red-soft)] px-3 py-2 text-sm font-bold text-[var(--red-dark)]"
             role="alert"
           >
             {error}
           </p>
         )}
 
-        <div className="mt-14 grid gap-5 lg:grid-cols-3 lg:items-stretch">
+        <label className="mx-auto mt-6 flex max-w-2xl items-start gap-3 text-left text-sm font-semibold text-[var(--ink)]">
+          <input
+            ref={consentRef}
+            id="pricing-consent"
+            type="checkbox"
+            className="mt-1 h-4 w-4 shrink-0 accent-[var(--blue)]"
+            checked={consent}
+            aria-invalid={Boolean(error) && !consent}
+            aria-describedby={error ? "pricing-consent-error" : undefined}
+            onChange={(e) => {
+              setConsent(e.target.checked);
+              if (e.target.checked) setError("");
+            }}
+          />
+          <span>
+            {t.rich("consent", {
+              terms: (chunks) => (
+                <Link href="/terms" className="font-extrabold text-[var(--blue)] hover:underline">
+                  {chunks}
+                </Link>
+              ),
+              refunds: (chunks) => (
+                <Link href="/refunds" className="font-extrabold text-[var(--blue)] hover:underline">
+                  {chunks}
+                </Link>
+              ),
+            })}
+          </span>
+        </label>
+
+        <div className="mt-10 grid gap-5 lg:grid-cols-3 lg:items-stretch">
           <article className="card order-2 flex h-full flex-col border-b-4 border-[var(--blue)] text-left shadow-[0_6px_0_var(--border)] lg:order-1">
             <h3 className="text-2xl font-extrabold text-[var(--ink)]">{t("days10.title")}</h3>
             <p className="mt-1 font-semibold text-[var(--ink-muted)]">{t("days10.tagline")}</p>
@@ -175,19 +197,6 @@ export function Pricing() {
             </p>
 
             <BenefitList items={sharedBenefits} compact />
-
-            <div className="mt-3 rounded-xl bg-[var(--green-soft)] px-3 py-2.5">
-              <div className="flex items-start gap-2">
-                <ShieldIcon />
-                <p className="text-sm font-semibold text-[var(--ink)]">
-                  <span className="font-extrabold text-[var(--green)]">
-                    {t("exam.guaranteeTitle")}:{" "}
-                  </span>
-                  {t("exam.guaranteeBody")}{" "}
-                  <span className="font-bold text-[var(--ink-muted)]">{t("exam.guaranteeTerms")}</span>
-                </p>
-              </div>
-            </div>
 
             <div className="mt-3">
               <div className="flex items-center gap-3">

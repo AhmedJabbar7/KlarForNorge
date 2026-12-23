@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { createClient } from "@/lib/supabase/client";
@@ -13,6 +13,51 @@ export function ResetPasswordForm() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
+  const [sessionReady, setSessionReady] = useState(false);
+  const [hasSession, setHasSession] = useState(false);
+
+  useEffect(() => {
+    let unsubscribe = () => {};
+
+    try {
+      const supabase = createClient();
+
+      async function checkSession() {
+        try {
+          const {
+            data: { user },
+          } = await supabase.auth.getUser();
+          setHasSession(Boolean(user));
+        } catch {
+          setHasSession(false);
+        } finally {
+          setSessionReady(true);
+        }
+      }
+
+      void checkSession();
+
+      const {
+        data: { subscription },
+      } = supabase.auth.onAuthStateChange((event, session) => {
+        if (event === "PASSWORD_RECOVERY" || session?.user) {
+          setHasSession(Boolean(session?.user));
+          setSessionReady(true);
+        }
+      });
+
+      unsubscribe = () => {
+        subscription.unsubscribe();
+      };
+    } catch {
+      setHasSession(false);
+      setSessionReady(true);
+    }
+
+    return () => {
+      unsubscribe();
+    };
+  }, []);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -43,6 +88,24 @@ export function ResetPasswordForm() {
     } finally {
       setLoading(false);
     }
+  }
+
+  if (!sessionReady) {
+    return (
+      <div className="h-24 animate-pulse rounded-xl bg-[var(--border)]" aria-hidden />
+    );
+  }
+
+  if (!hasSession) {
+    return (
+      <div className="text-center">
+        <h1 className="text-2xl font-extrabold text-[var(--ink)]">{t("resetTitle")}</h1>
+        <p className="mt-3 font-semibold text-[var(--ink-muted)]">{t("resetNeedLink")}</p>
+        <Link href="/forgot-password" className="btn-3d btn-red mt-6 inline-flex">
+          {t("forgotCta")}
+        </Link>
+      </div>
+    );
   }
 
   if (done) {

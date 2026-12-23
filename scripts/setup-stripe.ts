@@ -54,7 +54,7 @@ if (!cli) {
   console.log("  (winget install Stripe.StripeCli)\n");
 }
 
-Console.log("Then run:");
+console.log("Then run:");
 console.log("  npm run stripe:listen");
 console.log("  # or: stripe listen --forward-to localhost:3000/api/stripe/webhook");
 console.log("  npm run verify:paywall");
